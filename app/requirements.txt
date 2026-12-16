@@ -1,0 +1,7 @@
+# Light install for Streamlit Community Cloud (it reads the requirements file next to the app first).
+# The app only reads the processed parquet and the premiums table, so no modelling libraries are needed.
+pandas>=2.2
+numpy>=1.26
+pyarrow>=14
+plotly>=5.20
+streamlit>=1.40

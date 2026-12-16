@@ -1,0 +1,5 @@
+model,MAE ($),MdAPE,R2 (log)
+role median,27542.7922,0.1781,0.3751
+Ridge (controls only),26590.8709,0.1720,0.4161
+Ridge (controls + skills),26063.9737,0.1656,0.4360
+LightGBM (controls + skills),25764.2279,0.1624,0.4510

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it as below, and cite the underlying dataset by Luke Barousse."
+title: "Which data skills are in demand, and which pay? Skill premiums from 785k data job postings"
+authors:
+  - alias: rajomkar1
+type: software
+license: MIT
+version: 0.1.0
+date-released: 2026-12-16
+keywords:
+  - job market
+  - skills
+  - hedonic regression
+  - salary
+  - shap
+  - india
+references:
+  - type: data
+    title: "data_jobs"
+    authors:
+      - name: "Luke Barousse"
+    url: "https://huggingface.co/datasets/lukebarousse/data_jobs"
+    license: Apache-2.0

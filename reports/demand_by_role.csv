@@ -1,0 +1,3578 @@
+skills,n,n_postings,share,country,role
+sql,765,1446,0.52905,India,Business Analyst
+excel,661,1446,0.45712,India,Business Analyst
+tableau,419,1446,0.28976,India,Business Analyst
+python,382,1446,0.26418,India,Business Analyst
+power bi,326,1446,0.22545,India,Business Analyst
+r,192,1446,0.13278,India,Business Analyst
+sas,190,1446,0.13140,India,Business Analyst
+powerpoint,181,1446,0.12517,India,Business Analyst
+azure,140,1446,0.09682,India,Business Analyst
+word,121,1446,0.08368,India,Business Analyst
+flow,112,1446,0.07746,India,Business Analyst
+oracle,112,1446,0.07746,India,Business Analyst
+aws,110,1446,0.07607,India,Business Analyst
+sap,101,1446,0.06985,India,Business Analyst
+alteryx,99,1446,0.06846,India,Business Analyst
+go,95,1446,0.06570,India,Business Analyst
+jira,86,1446,0.05947,India,Business Analyst
+sql server,70,1446,0.04841,India,Business Analyst
+snowflake,63,1446,0.04357,India,Business Analyst
+dax,62,1446,0.04288,India,Business Analyst
+vba,61,1446,0.04219,India,Business Analyst
+spark,58,1446,0.04011,India,Business Analyst
+java,54,1446,0.03734,India,Business Analyst
+looker,53,1446,0.03665,India,Business Analyst
+qlik,50,1446,0.03458,India,Business Analyst
+hadoop,47,1446,0.03250,India,Business Analyst
+outlook,46,1446,0.03181,India,Business Analyst
+redshift,45,1446,0.03112,India,Business Analyst
+visio,45,1446,0.03112,India,Business Analyst
+sheets,41,1446,0.02835,India,Business Analyst
+ssis,40,1446,0.02766,India,Business Analyst
+sharepoint,35,1446,0.02420,India,Business Analyst
+ssrs,32,1446,0.02213,India,Business Analyst
+javascript,31,1446,0.02144,India,Business Analyst
+confluence,30,1446,0.02075,India,Business Analyst
+gcp,29,1446,0.02006,India,Business Analyst
+databricks,26,1446,0.01798,India,Business Analyst
+windows,26,1446,0.01798,India,Business Analyst
+bigquery,25,1446,0.01729,India,Business Analyst
+linux,25,1446,0.01729,India,Business Analyst
+mysql,25,1446,0.01729,India,Business Analyst
+scala,25,1446,0.01729,India,Business Analyst
+html,22,1446,0.01521,India,Business Analyst
+pyspark,22,1446,0.01521,India,Business Analyst
+nosql,21,1446,0.01452,India,Business Analyst
+shell,20,1446,0.01383,India,Business Analyst
+airflow,19,1446,0.01314,India,Business Analyst
+spss,18,1446,0.01245,India,Business Analyst
+cognos,17,1446,0.01176,India,Business Analyst
+github,17,1446,0.01176,India,Business Analyst
+microstrategy,17,1446,0.01176,India,Business Analyst
+ms access,17,1446,0.01176,India,Business Analyst
+splunk,17,1446,0.01176,India,Business Analyst
+t-sql,17,1446,0.01176,India,Business Analyst
+unix,17,1446,0.01176,India,Business Analyst
+c,16,1446,0.01107,India,Business Analyst
+pandas,16,1446,0.01107,India,Business Analyst
+css,15,1446,0.01037,India,Business Analyst
+git,15,1446,0.01037,India,Business Analyst
+express,14,1446,0.00968,India,Business Analyst
+kubernetes,14,1446,0.00968,India,Business Analyst
+matlab,14,1446,0.00968,India,Business Analyst
+spreadsheet,14,1446,0.00968,India,Business Analyst
+kafka,11,1446,0.00761,India,Business Analyst
+scikit-learn,11,1446,0.00761,India,Business Analyst
+jenkins,10,1446,0.00692,India,Business Analyst
+jupyter,10,1446,0.00692,India,Business Analyst
+keras,10,1446,0.00692,India,Business Analyst
+perl,10,1446,0.00692,India,Business Analyst
+postgresql,10,1446,0.00692,India,Business Analyst
+tensorflow,10,1446,0.00692,India,Business Analyst
+db2,8,1446,0.00553,India,Business Analyst
+docker,8,1446,0.00553,India,Business Analyst
+mongodb,8,1446,0.00553,India,Business Analyst
+react,8,1446,0.00553,India,Business Analyst
+gitlab,7,1446,0.00484,India,Business Analyst
+powershell,7,1446,0.00484,India,Business Analyst
+vmware,7,1446,0.00484,India,Business Analyst
+zoom,7,1446,0.00484,India,Business Analyst
+bitbucket,6,1446,0.00415,India,Business Analyst
+c++,6,1446,0.00415,India,Business Analyst
+gdpr,6,1446,0.00415,India,Business Analyst
+pytorch,6,1446,0.00415,India,Business Analyst
+unity,6,1446,0.00415,India,Business Analyst
+asana,5,1446,0.00346,India,Business Analyst
+assembly,5,1446,0.00346,India,Business Analyst
+bash,5,1446,0.00346,India,Business Analyst
+c#,5,1446,0.00346,India,Business Analyst
+matplotlib,5,1446,0.00346,India,Business Analyst
+numpy,5,1446,0.00346,India,Business Analyst
+php,5,1446,0.00346,India,Business Analyst
+planner,5,1446,0.00346,India,Business Analyst
+selenium,5,1446,0.00346,India,Business Analyst
+smartsheet,5,1446,0.00346,India,Business Analyst
+terraform,5,1446,0.00346,India,Business Analyst
+angular,4,1446,0.00277,India,Business Analyst
+ansible,4,1446,0.00277,India,Business Analyst
+elasticsearch,4,1446,0.00277,India,Business Analyst
+nltk,4,1446,0.00277,India,Business Analyst
+node.js,4,1446,0.00277,India,Business Analyst
+seaborn,4,1446,0.00277,India,Business Analyst
+spring,4,1446,0.00277,India,Business Analyst
+visual basic,4,1446,0.00277,India,Business Analyst
+workfront,4,1446,0.00277,India,Business Analyst
+atlassian,3,1446,0.00207,India,Business Analyst
+flutter,3,1446,0.00207,India,Business Analyst
+monday.com,3,1446,0.00207,India,Business Analyst
+neo4j,3,1446,0.00207,India,Business Analyst
+slack,3,1446,0.00207,India,Business Analyst
+svn,3,1446,0.00207,India,Business Analyst
+symphony,3,1446,0.00207,India,Business Analyst
+theano,3,1446,0.00207,India,Business Analyst
+wire,3,1446,0.00207,India,Business Analyst
+yarn,3,1446,0.00207,India,Business Analyst
+cassandra,2,1446,0.00138,India,Business Analyst
+clickup,2,1446,0.00138,India,Business Analyst
+dynamodb,2,1446,0.00138,India,Business Analyst
+firebase,2,1446,0.00138,India,Business Analyst
+golang,2,1446,0.00138,India,Business Analyst
+graphql,2,1446,0.00138,India,Business Analyst
+julia,2,1446,0.00138,India,Business Analyst
+microsoft teams,2,1446,0.00138,India,Business Analyst
+node,2,1446,0.00138,India,Business Analyst
+notion,2,1446,0.00138,India,Business Analyst
+puppet,2,1446,0.00138,India,Business Analyst
+ruby,2,1446,0.00138,India,Business Analyst
+swift,2,1446,0.00138,India,Business Analyst
+trello,2,1446,0.00138,India,Business Analyst
+airtable,1,1446,0.00069,India,Business Analyst
+arch,1,1446,0.00069,India,Business Analyst
+aurora,1,1446,0.00069,India,Business Analyst
+crystal,1,1446,0.00069,India,Business Analyst
+dart,1,1446,0.00069,India,Business Analyst
+datarobot,1,1446,0.00069,India,Business Analyst
+django,1,1446,0.00069,India,Business Analyst
+drupal,1,1446,0.00069,India,Business Analyst
+fortran,1,1446,0.00069,India,Business Analyst
+ggplot2,1,1446,0.00069,India,Business Analyst
+heroku,1,1446,0.00069,India,Business Analyst
+hugging face,1,1446,0.00069,India,Business Analyst
+ibm cloud,1,1446,0.00069,India,Business Analyst
+jquery,1,1446,0.00069,India,Business Analyst
+kotlin,1,1446,0.00069,India,Business Analyst
+macos,1,1446,0.00069,India,Business Analyst
+mongo,1,1446,0.00069,India,Business Analyst
+openstack,1,1446,0.00069,India,Business Analyst
+rshiny,1,1446,0.00069,India,Business Analyst
+shogun,1,1446,0.00069,India,Business Analyst
+terminal,1,1446,0.00069,India,Business Analyst
+twilio,1,1446,0.00069,India,Business Analyst
+ubuntu,1,1446,0.00069,India,Business Analyst
+unify,1,1446,0.00069,India,Business Analyst
+webex,1,1446,0.00069,India,Business Analyst
+python,144,296,0.48649,India,Cloud Engineer
+sql,124,296,0.41892,India,Cloud Engineer
+aws,99,296,0.33446,India,Cloud Engineer
+azure,88,296,0.29730,India,Cloud Engineer
+gcp,62,296,0.20946,India,Cloud Engineer
+java,62,296,0.20946,India,Cloud Engineer
+spark,52,296,0.17568,India,Cloud Engineer
+javascript,45,296,0.15203,India,Cloud Engineer
+snowflake,41,296,0.13851,India,Cloud Engineer
+kubernetes,37,296,0.12500,India,Cloud Engineer
+git,36,296,0.12162,India,Cloud Engineer
+databricks,32,296,0.10811,India,Cloud Engineer
+kafka,32,296,0.10811,India,Cloud Engineer
+terraform,32,296,0.10811,India,Cloud Engineer
+docker,31,296,0.10473,India,Cloud Engineer
+scala,31,296,0.10473,India,Cloud Engineer
+bigquery,30,296,0.10135,India,Cloud Engineer
+redshift,30,296,0.10135,India,Cloud Engineer
+airflow,29,296,0.09797,India,Cloud Engineer
+excel,28,296,0.09459,India,Cloud Engineer
+hadoop,28,296,0.09459,India,Cloud Engineer
+shell,26,296,0.08784,India,Cloud Engineer
+oracle,25,296,0.08446,India,Cloud Engineer
+mongodb,24,296,0.08108,India,Cloud Engineer
+power bi,24,296,0.08108,India,Cloud Engineer
+linux,23,296,0.07770,India,Cloud Engineer
+jenkins,22,296,0.07432,India,Cloud Engineer
+tableau,22,296,0.07432,India,Cloud Engineer
+html,21,296,0.07095,India,Cloud Engineer
+nosql,21,296,0.07095,India,Cloud Engineer
+pyspark,21,296,0.07095,India,Cloud Engineer
+css,20,296,0.06757,India,Cloud Engineer
+github,19,296,0.06419,India,Cloud Engineer
+flow,18,296,0.06081,India,Cloud Engineer
+ansible,16,296,0.05405,India,Cloud Engineer
+r,15,296,0.05068,India,Cloud Engineer
+bash,14,296,0.04730,India,Cloud Engineer
+go,14,296,0.04730,India,Cloud Engineer
+mysql,14,296,0.04730,India,Cloud Engineer
+sql server,14,296,0.04730,India,Cloud Engineer
+powershell,13,296,0.04392,India,Cloud Engineer
+jira,12,296,0.04054,India,Cloud Engineer
+looker,12,296,0.04054,India,Cloud Engineer
+postgresql,11,296,0.03716,India,Cloud Engineer
+react,11,296,0.03716,India,Cloud Engineer
+unix,11,296,0.03716,India,Cloud Engineer
+c#,10,296,0.03378,India,Cloud Engineer
+ruby,10,296,0.03378,India,Cloud Engineer
+tensorflow,10,296,0.03378,India,Cloud Engineer
+confluence,9,296,0.03041,India,Cloud Engineer
+windows,9,296,0.03041,India,Cloud Engineer
+word,9,296,0.03041,India,Cloud Engineer
+c++,8,296,0.02703,India,Cloud Engineer
+firebase,8,296,0.02703,India,Cloud Engineer
+dynamodb,7,296,0.02365,India,Cloud Engineer
+powerpoint,7,296,0.02365,India,Cloud Engineer
+pytorch,7,296,0.02365,India,Cloud Engineer
+gdpr,6,296,0.02027,India,Cloud Engineer
+gitlab,6,296,0.02027,India,Cloud Engineer
+golang,6,296,0.02027,India,Cloud Engineer
+node.js,6,296,0.02027,India,Cloud Engineer
+sap,6,296,0.02027,India,Cloud Engineer
+sas,6,296,0.02027,India,Cloud Engineer
+selenium,6,296,0.02027,India,Cloud Engineer
+splunk,6,296,0.02027,India,Cloud Engineer
+angular,5,296,0.01689,India,Cloud Engineer
+cassandra,5,296,0.01689,India,Cloud Engineer
+node,5,296,0.01689,India,Cloud Engineer
+outlook,5,296,0.01689,India,Cloud Engineer
+visio,5,296,0.01689,India,Cloud Engineer
+vmware,5,296,0.01689,India,Cloud Engineer
+numpy,4,296,0.01351,India,Cloud Engineer
+qlik,4,296,0.01351,India,Cloud Engineer
+unify,4,296,0.01351,India,Cloud Engineer
+yarn,4,296,0.01351,India,Cloud Engineer
+bitbucket,3,296,0.01014,India,Cloud Engineer
+chef,3,296,0.01014,India,Cloud Engineer
+express,3,296,0.01014,India,Cloud Engineer
+flutter,3,296,0.01014,India,Cloud Engineer
+keras,3,296,0.01014,India,Cloud Engineer
+pandas,3,296,0.01014,India,Cloud Engineer
+perl,3,296,0.01014,India,Cloud Engineer
+puppet,3,296,0.01014,India,Cloud Engineer
+redis,3,296,0.01014,India,Cloud Engineer
+scikit-learn,3,296,0.01014,India,Cloud Engineer
+sharepoint,3,296,0.01014,India,Cloud Engineer
+spring,3,296,0.01014,India,Cloud Engineer
+typescript,3,296,0.01014,India,Cloud Engineer
+vue,3,296,0.01014,India,Cloud Engineer
+alteryx,2,296,0.00676,India,Cloud Engineer
+atlassian,2,296,0.00676,India,Cloud Engineer
+aurora,2,296,0.00676,India,Cloud Engineer
+c,2,296,0.00676,India,Cloud Engineer
+jquery,2,296,0.00676,India,Cloud Engineer
+jupyter,2,296,0.00676,India,Cloud Engineer
+matplotlib,2,296,0.00676,India,Cloud Engineer
+mongo,2,296,0.00676,India,Cloud Engineer
+neo4j,2,296,0.00676,India,Cloud Engineer
+nltk,2,296,0.00676,India,Cloud Engineer
+no-sql,2,296,0.00676,India,Cloud Engineer
+php,2,296,0.00676,India,Cloud Engineer
+ssis,2,296,0.00676,India,Cloud Engineer
+unity,2,296,0.00676,India,Cloud Engineer
+asana,1,296,0.00338,India,Cloud Engineer
+asp.net,1,296,0.00338,India,Cloud Engineer
+assembly,1,296,0.00338,India,Cloud Engineer
+centos,1,296,0.00338,India,Cloud Engineer
+cognos,1,296,0.00338,India,Cloud Engineer
+datarobot,1,296,0.00338,India,Cloud Engineer
+dax,1,296,0.00338,India,Cloud Engineer
+db2,1,296,0.00338,India,Cloud Engineer
+debian,1,296,0.00338,India,Cloud Engineer
+elasticsearch,1,296,0.00338,India,Cloud Engineer
+fastapi,1,296,0.00338,India,Cloud Engineer
+flask,1,296,0.00338,India,Cloud Engineer
+groovy,1,296,0.00338,India,Cloud Engineer
+laravel,1,296,0.00338,India,Cloud Engineer
+matlab,1,296,0.00338,India,Cloud Engineer
+ms access,1,296,0.00338,India,Cloud Engineer
+npm,1,296,0.00338,India,Cloud Engineer
+nuix,1,296,0.00338,India,Cloud Engineer
+openstack,1,296,0.00338,India,Cloud Engineer
+phoenix,1,296,0.00338,India,Cloud Engineer
+plotly,1,296,0.00338,India,Cloud Engineer
+react.js,1,296,0.00338,India,Cloud Engineer
+ruby on rails,1,296,0.00338,India,Cloud Engineer
+seaborn,1,296,0.00338,India,Cloud Engineer
+svn,1,296,0.00338,India,Cloud Engineer
+t-sql,1,296,0.00338,India,Cloud Engineer
+twilio,1,296,0.00338,India,Cloud Engineer
+vba,1,296,0.00338,India,Cloud Engineer
+sql,3150,4922,0.63998,India,Data Analyst
+python,2196,4922,0.44616,India,Data Analyst
+excel,2112,4922,0.42909,India,Data Analyst
+tableau,1664,4922,0.33807,India,Data Analyst
+power bi,1282,4922,0.26046,India,Data Analyst
+r,989,4922,0.20093,India,Data Analyst
+sas,944,4922,0.19179,India,Data Analyst
+azure,511,4922,0.10382,India,Data Analyst
+aws,451,4922,0.09163,India,Data Analyst
+powerpoint,370,4922,0.07517,India,Data Analyst
+spark,342,4922,0.06948,India,Data Analyst
+oracle,332,4922,0.06745,India,Data Analyst
+word,293,4922,0.05953,India,Data Analyst
+flow,259,4922,0.05262,India,Data Analyst
+snowflake,259,4922,0.05262,India,Data Analyst
+hadoop,255,4922,0.05181,India,Data Analyst
+sql server,247,4922,0.05018,India,Data Analyst
+javascript,234,4922,0.04754,India,Data Analyst
+sap,232,4922,0.04714,India,Data Analyst
+go,206,4922,0.04185,India,Data Analyst
+alteryx,205,4922,0.04165,India,Data Analyst
+java,201,4922,0.04084,India,Data Analyst
+looker,198,4922,0.04023,India,Data Analyst
+vba,195,4922,0.03962,India,Data Analyst
+spss,192,4922,0.03901,India,Data Analyst
+jira,159,4922,0.03230,India,Data Analyst
+sheets,159,4922,0.03230,India,Data Analyst
+gcp,158,4922,0.03210,India,Data Analyst
+databricks,155,4922,0.03149,India,Data Analyst
+qlik,150,4922,0.03048,India,Data Analyst
+mysql,149,4922,0.03027,India,Data Analyst
+pandas,145,4922,0.02946,India,Data Analyst
+redshift,143,4922,0.02905,India,Data Analyst
+ssis,134,4922,0.02722,India,Data Analyst
+dax,131,4922,0.02662,India,Data Analyst
+mongodb,122,4922,0.02479,India,Data Analyst
+bigquery,121,4922,0.02458,India,Data Analyst
+nosql,117,4922,0.02377,India,Data Analyst
+pyspark,114,4922,0.02316,India,Data Analyst
+numpy,110,4922,0.02235,India,Data Analyst
+scala,105,4922,0.02133,India,Data Analyst
+git,102,4922,0.02072,India,Data Analyst
+sharepoint,95,4922,0.01930,India,Data Analyst
+airflow,89,4922,0.01808,India,Data Analyst
+shell,86,4922,0.01747,India,Data Analyst
+matplotlib,82,4922,0.01666,India,Data Analyst
+ssrs,81,4922,0.01646,India,Data Analyst
+unix,80,4922,0.01625,India,Data Analyst
+postgresql,76,4922,0.01544,India,Data Analyst
+c,68,4922,0.01382,India,Data Analyst
+html,66,4922,0.01341,India,Data Analyst
+kafka,65,4922,0.01321,India,Data Analyst
+microstrategy,62,4922,0.01260,India,Data Analyst
+outlook,60,4922,0.01219,India,Data Analyst
+linux,58,4922,0.01178,India,Data Analyst
+scikit-learn,58,4922,0.01178,India,Data Analyst
+visio,58,4922,0.01178,India,Data Analyst
+matlab,57,4922,0.01158,India,Data Analyst
+express,54,4922,0.01097,India,Data Analyst
+github,54,4922,0.01097,India,Data Analyst
+spreadsheet,49,4922,0.00996,India,Data Analyst
+windows,49,4922,0.00996,India,Data Analyst
+c#,47,4922,0.00955,India,Data Analyst
+confluence,47,4922,0.00955,India,Data Analyst
+tensorflow,47,4922,0.00955,India,Data Analyst
+c++,45,4922,0.00914,India,Data Analyst
+ms access,44,4922,0.00894,India,Data Analyst
+seaborn,41,4922,0.00833,India,Data Analyst
+cognos,40,4922,0.00813,India,Data Analyst
+gdpr,39,4922,0.00792,India,Data Analyst
+pytorch,37,4922,0.00752,India,Data Analyst
+db2,36,4922,0.00731,India,Data Analyst
+t-sql,36,4922,0.00731,India,Data Analyst
+plotly,32,4922,0.00650,India,Data Analyst
+kubernetes,31,4922,0.00630,India,Data Analyst
+css,29,4922,0.00589,India,Data Analyst
+docker,29,4922,0.00589,India,Data Analyst
+cassandra,27,4922,0.00549,India,Data Analyst
+firebase,26,4922,0.00528,India,Data Analyst
+jenkins,26,4922,0.00528,India,Data Analyst
+django,23,4922,0.00467,India,Data Analyst
+swift,23,4922,0.00467,India,Data Analyst
+keras,22,4922,0.00447,India,Data Analyst
+bitbucket,21,4922,0.00427,India,Data Analyst
+react,21,4922,0.00427,India,Data Analyst
+jupyter,20,4922,0.00406,India,Data Analyst
+powershell,20,4922,0.00406,India,Data Analyst
+splunk,20,4922,0.00406,India,Data Analyst
+bash,19,4922,0.00386,India,Data Analyst
+php,19,4922,0.00386,India,Data Analyst
+mongo,18,4922,0.00366,India,Data Analyst
+zoom,18,4922,0.00366,India,Data Analyst
+flask,17,4922,0.00345,India,Data Analyst
+selenium,16,4922,0.00325,India,Data Analyst
+no-sql,15,4922,0.00305,India,Data Analyst
+slack,15,4922,0.00305,India,Data Analyst
+flutter,14,4922,0.00284,India,Data Analyst
+visual basic,14,4922,0.00284,India,Data Analyst
+terraform,13,4922,0.00264,India,Data Analyst
+elasticsearch,12,4922,0.00244,India,Data Analyst
+gitlab,12,4922,0.00244,India,Data Analyst
+angular,11,4922,0.00223,India,Data Analyst
+jquery,11,4922,0.00223,India,Data Analyst
+vmware,11,4922,0.00223,India,Data Analyst
+nltk,10,4922,0.00203,India,Data Analyst
+perl,9,4922,0.00183,India,Data Analyst
+smartsheet,9,4922,0.00183,India,Data Analyst
+arch,8,4922,0.00163,India,Data Analyst
+aurora,8,4922,0.00163,India,Data Analyst
+dynamodb,8,4922,0.00163,India,Data Analyst
+ggplot2,8,4922,0.00163,India,Data Analyst
+microsoft teams,8,4922,0.00163,India,Data Analyst
+unify,8,4922,0.00163,India,Data Analyst
+dplyr,7,4922,0.00142,India,Data Analyst
+node.js,7,4922,0.00142,India,Data Analyst
+spring,7,4922,0.00142,India,Data Analyst
+ansible,6,4922,0.00122,India,Data Analyst
+asp.net,6,4922,0.00122,India,Data Analyst
+notion,6,4922,0.00122,India,Data Analyst
+planner,6,4922,0.00122,India,Data Analyst
+terminal,6,4922,0.00122,India,Data Analyst
+unity,6,4922,0.00122,India,Data Analyst
+watson,6,4922,0.00122,India,Data Analyst
+assembly,5,4922,0.00102,India,Data Analyst
+atlassian,5,4922,0.00102,India,Data Analyst
+crystal,5,4922,0.00102,India,Data Analyst
+dart,5,4922,0.00102,India,Data Analyst
+phoenix,4,4922,0.00081,India,Data Analyst
+ruby,4,4922,0.00081,India,Data Analyst
+svn,4,4922,0.00081,India,Data Analyst
+yarn,4,4922,0.00081,India,Data Analyst
+chef,3,4922,0.00061,India,Data Analyst
+datarobot,3,4922,0.00061,India,Data Analyst
+fortran,3,4922,0.00061,India,Data Analyst
+ibm cloud,3,4922,0.00061,India,Data Analyst
+neo4j,3,4922,0.00061,India,Data Analyst
+openstack,3,4922,0.00061,India,Data Analyst
+trello,3,4922,0.00061,India,Data Analyst
+vb.net,3,4922,0.00061,India,Data Analyst
+webex,3,4922,0.00061,India,Data Analyst
+asana,2,4922,0.00041,India,Data Analyst
+digitalocean,2,4922,0.00041,India,Data Analyst
+electron,2,4922,0.00041,India,Data Analyst
+ionic,2,4922,0.00041,India,Data Analyst
+julia,2,4922,0.00041,India,Data Analyst
+laravel,2,4922,0.00041,India,Data Analyst
+macos,2,4922,0.00041,India,Data Analyst
+mxnet,2,4922,0.00041,India,Data Analyst
+node,2,4922,0.00041,India,Data Analyst
+nuix,2,4922,0.00041,India,Data Analyst
+redis,2,4922,0.00041,India,Data Analyst
+solidity,2,4922,0.00041,India,Data Analyst
+symphony,2,4922,0.00041,India,Data Analyst
+theano,2,4922,0.00041,India,Data Analyst
+tidyr,2,4922,0.00041,India,Data Analyst
+tidyverse,2,4922,0.00041,India,Data Analyst
+wire,2,4922,0.00041,India,Data Analyst
+centos,1,4922,0.00020,India,Data Analyst
+clickup,1,4922,0.00020,India,Data Analyst
+fastapi,1,4922,0.00020,India,Data Analyst
+golang,1,4922,0.00020,India,Data Analyst
+graphql,1,4922,0.00020,India,Data Analyst
+groovy,1,4922,0.00020,India,Data Analyst
+hugging face,1,4922,0.00020,India,Data Analyst
+kotlin,1,4922,0.00020,India,Data Analyst
+mariadb,1,4922,0.00020,India,Data Analyst
+opencv,1,4922,0.00020,India,Data Analyst
+powerbi,1,4922,0.00020,India,Data Analyst
+react.js,1,4922,0.00020,India,Data Analyst
+ringcentral,1,4922,0.00020,India,Data Analyst
+rshiny,1,4922,0.00020,India,Data Analyst
+ruby on rails,1,4922,0.00020,India,Data Analyst
+sqlite,1,4922,0.00020,India,Data Analyst
+suse,1,4922,0.00020,India,Data Analyst
+twilio,1,4922,0.00020,India,Data Analyst
+typescript,1,4922,0.00020,India,Data Analyst
+ubuntu,1,4922,0.00020,India,Data Analyst
+unreal,1,4922,0.00020,India,Data Analyst
+vue.js,1,4922,0.00020,India,Data Analyst
+workfront,1,4922,0.00020,India,Data Analyst
+wrike,1,4922,0.00020,India,Data Analyst
+sql,12984,17953,0.72322,India,Data Engineer
+python,11559,17953,0.64385,India,Data Engineer
+spark,7153,17953,0.39843,India,Data Engineer
+aws,6990,17953,0.38935,India,Data Engineer
+azure,6814,17953,0.37955,India,Data Engineer
+java,4019,17953,0.22386,India,Data Engineer
+hadoop,3998,17953,0.22269,India,Data Engineer
+scala,3664,17953,0.20409,India,Data Engineer
+databricks,3587,17953,0.19980,India,Data Engineer
+kafka,3473,17953,0.19345,India,Data Engineer
+pyspark,3378,17953,0.18816,India,Data Engineer
+snowflake,3170,17953,0.17657,India,Data Engineer
+airflow,2990,17953,0.16655,India,Data Engineer
+nosql,2834,17953,0.15786,India,Data Engineer
+gcp,2691,17953,0.14989,India,Data Engineer
+redshift,2490,17953,0.13870,India,Data Engineer
+mongodb,2110,17953,0.11753,India,Data Engineer
+tableau,2029,17953,0.11302,India,Data Engineer
+git,1894,17953,0.10550,India,Data Engineer
+power bi,1740,17953,0.09692,India,Data Engineer
+sql server,1623,17953,0.09040,India,Data Engineer
+oracle,1559,17953,0.08684,India,Data Engineer
+flow,1399,17953,0.07793,India,Data Engineer
+shell,1371,17953,0.07637,India,Data Engineer
+kubernetes,1305,17953,0.07269,India,Data Engineer
+docker,1237,17953,0.06890,India,Data Engineer
+jenkins,1236,17953,0.06885,India,Data Engineer
+bigquery,1211,17953,0.06745,India,Data Engineer
+mysql,1134,17953,0.06316,India,Data Engineer
+cassandra,978,17953,0.05448,India,Data Engineer
+r,941,17953,0.05241,India,Data Engineer
+ssis,925,17953,0.05152,India,Data Engineer
+linux,920,17953,0.05124,India,Data Engineer
+github,915,17953,0.05097,India,Data Engineer
+unix,880,17953,0.04902,India,Data Engineer
+jira,840,17953,0.04679,India,Data Engineer
+excel,837,17953,0.04662,India,Data Engineer
+postgresql,823,17953,0.04584,India,Data Engineer
+terraform,766,17953,0.04267,India,Data Engineer
+pandas,732,17953,0.04077,India,Data Engineer
+go,633,17953,0.03526,India,Data Engineer
+sap,572,17953,0.03186,India,Data Engineer
+javascript,508,17953,0.02830,India,Data Engineer
+sas,478,17953,0.02663,India,Data Engineer
+looker,431,17953,0.02401,India,Data Engineer
+numpy,428,17953,0.02384,India,Data Engineer
+dynamodb,421,17953,0.02345,India,Data Engineer
+t-sql,410,17953,0.02284,India,Data Engineer
+c++,386,17953,0.02150,India,Data Engineer
+c#,374,17953,0.02083,India,Data Engineer
+confluence,332,17953,0.01849,India,Data Engineer
+powershell,331,17953,0.01844,India,Data Engineer
+spring,309,17953,0.01721,India,Data Engineer
+gitlab,305,17953,0.01699,India,Data Engineer
+elasticsearch,283,17953,0.01576,India,Data Engineer
+tensorflow,268,17953,0.01493,India,Data Engineer
+ibm cloud,267,17953,0.01487,India,Data Engineer
+bash,261,17953,0.01454,India,Data Engineer
+windows,261,17953,0.01454,India,Data Engineer
+alteryx,260,17953,0.01448,India,Data Engineer
+bitbucket,259,17953,0.01443,India,Data Engineer
+flask,253,17953,0.01409,India,Data Engineer
+ansible,251,17953,0.01398,India,Data Engineer
+ssrs,249,17953,0.01387,India,Data Engineer
+qlik,241,17953,0.01342,India,Data Engineer
+yarn,220,17953,0.01225,India,Data Engineer
+db2,219,17953,0.01220,India,Data Engineer
+redis,217,17953,0.01209,India,Data Engineer
+ruby,214,17953,0.01192,India,Data Engineer
+no-sql,212,17953,0.01181,India,Data Engineer
+c,211,17953,0.01175,India,Data Engineer
+django,207,17953,0.01153,India,Data Engineer
+aurora,203,17953,0.01131,India,Data Engineer
+mongo,194,17953,0.01081,India,Data Engineer
+dax,179,17953,0.00997,India,Data Engineer
+express,176,17953,0.00980,India,Data Engineer
+selenium,172,17953,0.00958,India,Data Engineer
+jupyter,167,17953,0.00930,India,Data Engineer
+scikit-learn,159,17953,0.00886,India,Data Engineer
+splunk,157,17953,0.00875,India,Data Engineer
+gdpr,156,17953,0.00869,India,Data Engineer
+pytorch,156,17953,0.00869,India,Data Engineer
+neo4j,154,17953,0.00858,India,Data Engineer
+golang,151,17953,0.00841,India,Data Engineer
+perl,146,17953,0.00813,India,Data Engineer
+word,143,17953,0.00797,India,Data Engineer
+microstrategy,138,17953,0.00769,India,Data Engineer
+chef,123,17953,0.00685,India,Data Engineer
+react,122,17953,0.00680,India,Data Engineer
+angular,119,17953,0.00663,India,Data Engineer
+html,110,17953,0.00613,India,Data Engineer
+node.js,107,17953,0.00596,India,Data Engineer
+sharepoint,105,17953,0.00585,India,Data Engineer
+cognos,104,17953,0.00579,India,Data Engineer
+css,95,17953,0.00529,India,Data Engineer
+keras,92,17953,0.00512,India,Data Engineer
+powerpoint,83,17953,0.00462,India,Data Engineer
+puppet,78,17953,0.00434,India,Data Engineer
+matplotlib,76,17953,0.00423,India,Data Engineer
+node,75,17953,0.00418,India,Data Engineer
+graphql,72,17953,0.00401,India,Data Engineer
+php,60,17953,0.00334,India,Data Engineer
+matlab,58,17953,0.00323,India,Data Engineer
+svn,58,17953,0.00323,India,Data Engineer
+fastapi,55,17953,0.00306,India,Data Engineer
+visio,55,17953,0.00306,India,Data Engineer
+plotly,54,17953,0.00301,India,Data Engineer
+kotlin,46,17953,0.00256,India,Data Engineer
+typescript,45,17953,0.00251,India,Data Engineer
+vba,44,17953,0.00245,India,Data Engineer
+unity,43,17953,0.00240,India,Data Engineer
+atlassian,42,17953,0.00234,India,Data Engineer
+jquery,41,17953,0.00228,India,Data Engineer
+unify,39,17953,0.00217,India,Data Engineer
+outlook,38,17953,0.00212,India,Data Engineer
+asp.net,36,17953,0.00201,India,Data Engineer
+couchbase,36,17953,0.00201,India,Data Engineer
+notion,35,17953,0.00195,India,Data Engineer
+mariadb,29,17953,0.00162,India,Data Engineer
+sheets,29,17953,0.00162,India,Data Engineer
+firebase,28,17953,0.00156,India,Data Engineer
+swift,28,17953,0.00156,India,Data Engineer
+flutter,27,17953,0.00150,India,Data Engineer
+zoom,26,17953,0.00145,India,Data Engineer
+rust,25,17953,0.00139,India,Data Engineer
+spss,25,17953,0.00139,India,Data Engineer
+opencv,24,17953,0.00134,India,Data Engineer
+vmware,24,17953,0.00134,India,Data Engineer
+assembly,23,17953,0.00128,India,Data Engineer
+ubuntu,21,17953,0.00117,India,Data Engineer
+nltk,20,17953,0.00111,India,Data Engineer
+groovy,19,17953,0.00106,India,Data Engineer
+ms access,19,17953,0.00106,India,Data Engineer
+seaborn,19,17953,0.00106,India,Data Engineer
+slack,19,17953,0.00106,India,Data Engineer
+spreadsheet,19,17953,0.00106,India,Data Engineer
+react.js,18,17953,0.00100,India,Data Engineer
+redhat,18,17953,0.00100,India,Data Engineer
+crystal,17,17953,0.00095,India,Data Engineer
+planner,17,17953,0.00095,India,Data Engineer
+ruby on rails,16,17953,0.00089,India,Data Engineer
+trello,15,17953,0.00084,India,Data Engineer
+firestore,13,17953,0.00072,India,Data Engineer
+watson,13,17953,0.00072,India,Data Engineer
+drupal,12,17953,0.00067,India,Data Engineer
+datarobot,11,17953,0.00061,India,Data Engineer
+julia,11,17953,0.00061,India,Data Engineer
+phoenix,11,17953,0.00061,India,Data Engineer
+rshiny,11,17953,0.00061,India,Data Engineer
+twilio,11,17953,0.00061,India,Data Engineer
+clojure,10,17953,0.00056,India,Data Engineer
+cobol,10,17953,0.00056,India,Data Engineer
+openstack,10,17953,0.00056,India,Data Engineer
+symphony,10,17953,0.00056,India,Data Engineer
+visual basic,10,17953,0.00056,India,Data Engineer
+codecommit,9,17953,0.00050,India,Data Engineer
+ionic,9,17953,0.00050,India,Data Engineer
+vb.net,9,17953,0.00050,India,Data Engineer
+cordova,8,17953,0.00045,India,Data Engineer
+couchdb,8,17953,0.00045,India,Data Engineer
+play framework,8,17953,0.00045,India,Data Engineer
+vue,8,17953,0.00045,India,Data Engineer
+f#,7,17953,0.00039,India,Data Engineer
+pulumi,7,17953,0.00039,India,Data Engineer
+terminal,7,17953,0.00039,India,Data Engineer
+mxnet,6,17953,0.00033,India,Data Engineer
+theano,6,17953,0.00033,India,Data Engineer
+vue.js,6,17953,0.00033,India,Data Engineer
+webex,6,17953,0.00033,India,Data Engineer
+wire,6,17953,0.00033,India,Data Engineer
+xamarin,6,17953,0.00033,India,Data Engineer
+apl,5,17953,0.00028,India,Data Engineer
+digitalocean,5,17953,0.00028,India,Data Engineer
+elixir,5,17953,0.00028,India,Data Engineer
+haskell,5,17953,0.00028,India,Data Engineer
+ringcentral,5,17953,0.00028,India,Data Engineer
+clickup,4,17953,0.00022,India,Data Engineer
+debian,4,17953,0.00022,India,Data Engineer
+google chat,4,17953,0.00022,India,Data Engineer
+lisp,4,17953,0.00022,India,Data Engineer
+macos,4,17953,0.00022,India,Data Engineer
+microsoft teams,4,17953,0.00022,India,Data Engineer
+qt,4,17953,0.00022,India,Data Engineer
+airtable,3,17953,0.00017,India,Data Engineer
+angular.js,3,17953,0.00017,India,Data Engineer
+arch,3,17953,0.00017,India,Data Engineer
+colocation,3,17953,0.00017,India,Data Engineer
+npm,3,17953,0.00017,India,Data Engineer
+objective-c,3,17953,0.00017,India,Data Engineer
+powerbi,3,17953,0.00017,India,Data Engineer
+smartsheet,3,17953,0.00017,India,Data Engineer
+sqlite,3,17953,0.00017,India,Data Engineer
+asana,2,17953,0.00011,India,Data Engineer
+blazor,2,17953,0.00011,India,Data Engineer
+centos,2,17953,0.00011,India,Data Engineer
+fortran,2,17953,0.00011,India,Data Engineer
+laravel,2,17953,0.00011,India,Data Engineer
+lua,2,17953,0.00011,India,Data Engineer
+unreal,2,17953,0.00011,India,Data Engineer
+wsl,2,17953,0.00011,India,Data Engineer
+asp.net core,1,17953,0.00006,India,Data Engineer
+delphi,1,17953,0.00006,India,Data Engineer
+dplyr,1,17953,0.00006,India,Data Engineer
+electron,1,17953,0.00006,India,Data Engineer
+ggplot2,1,17953,0.00006,India,Data Engineer
+heroku,1,17953,0.00006,India,Data Engineer
+mlpack,1,17953,0.00006,India,Data Engineer
+sass,1,17953,0.00006,India,Data Engineer
+solidity,1,17953,0.00006,India,Data Engineer
+sqlserver,1,17953,0.00006,India,Data Engineer
+symfony,1,17953,0.00006,India,Data Engineer
+wrike,1,17953,0.00006,India,Data Engineer
+python,9239,11493,0.80388,India,Data Scientist
+sql,6358,11493,0.55321,India,Data Scientist
+r,4322,11493,0.37605,India,Data Scientist
+aws,2578,11493,0.22431,India,Data Scientist
+tableau,2424,11493,0.21091,India,Data Scientist
+spark,2388,11493,0.20778,India,Data Scientist
+tensorflow,2375,11493,0.20665,India,Data Scientist
+azure,2107,11493,0.18333,India,Data Scientist
+pytorch,1816,11493,0.15801,India,Data Scientist
+hadoop,1777,11493,0.15462,India,Data Scientist
+sas,1666,11493,0.14496,India,Data Scientist
+pandas,1504,11493,0.13086,India,Data Scientist
+excel,1458,11493,0.12686,India,Data Scientist
+numpy,1347,11493,0.11720,India,Data Scientist
+java,1343,11493,0.11685,India,Data Scientist
+power bi,1293,11493,0.11250,India,Data Scientist
+keras,1188,11493,0.10337,India,Data Scientist
+scikit-learn,1149,11493,0.09997,India,Data Scientist
+gcp,970,11493,0.08440,India,Data Scientist
+scala,959,11493,0.08344,India,Data Scientist
+nosql,843,11493,0.07335,India,Data Scientist
+git,837,11493,0.07283,India,Data Scientist
+pyspark,799,11493,0.06952,India,Data Scientist
+mongodb,708,11493,0.06160,India,Data Scientist
+matplotlib,661,11493,0.05751,India,Data Scientist
+databricks,644,11493,0.05603,India,Data Scientist
+go,613,11493,0.05334,India,Data Scientist
+c++,580,11493,0.05047,India,Data Scientist
+docker,525,11493,0.04568,India,Data Scientist
+flow,486,11493,0.04229,India,Data Scientist
+mysql,449,11493,0.03907,India,Data Scientist
+oracle,428,11493,0.03724,India,Data Scientist
+kubernetes,405,11493,0.03524,India,Data Scientist
+matlab,402,11493,0.03498,India,Data Scientist
+powerpoint,393,11493,0.03419,India,Data Scientist
+snowflake,375,11493,0.03263,India,Data Scientist
+linux,370,11493,0.03219,India,Data Scientist
+nltk,356,11493,0.03098,India,Data Scientist
+sql server,355,11493,0.03089,India,Data Scientist
+c,339,11493,0.02950,India,Data Scientist
+redshift,339,11493,0.02950,India,Data Scientist
+jupyter,333,11493,0.02897,India,Data Scientist
+github,331,11493,0.02880,India,Data Scientist
+airflow,327,11493,0.02845,India,Data Scientist
+kafka,314,11493,0.02732,India,Data Scientist
+javascript,312,11493,0.02715,India,Data Scientist
+jira,302,11493,0.02628,India,Data Scientist
+flask,278,11493,0.02419,India,Data Scientist
+cassandra,273,11493,0.02375,India,Data Scientist
+word,272,11493,0.02367,India,Data Scientist
+shell,266,11493,0.02314,India,Data Scientist
+seaborn,262,11493,0.02280,India,Data Scientist
+opencv,259,11493,0.02254,India,Data Scientist
+alteryx,251,11493,0.02184,India,Data Scientist
+bigquery,219,11493,0.01906,India,Data Scientist
+sap,214,11493,0.01862,India,Data Scientist
+jenkins,199,11493,0.01731,India,Data Scientist
+plotly,195,11493,0.01697,India,Data Scientist
+qlik,192,11493,0.01671,India,Data Scientist
+django,171,11493,0.01488,India,Data Scientist
+postgresql,162,11493,0.01410,India,Data Scientist
+looker,160,11493,0.01392,India,Data Scientist
+spss,151,11493,0.01314,India,Data Scientist
+theano,135,11493,0.01175,India,Data Scientist
+c#,126,11493,0.01096,India,Data Scientist
+neo4j,122,11493,0.01062,India,Data Scientist
+vba,117,11493,0.01018,India,Data Scientist
+unix,109,11493,0.00948,India,Data Scientist
+express,100,11493,0.00870,India,Data Scientist
+perl,99,11493,0.00861,India,Data Scientist
+confluence,98,11493,0.00853,India,Data Scientist
+outlook,97,11493,0.00844,India,Data Scientist
+html,89,11493,0.00774,India,Data Scientist
+windows,89,11493,0.00774,India,Data Scientist
+bitbucket,87,11493,0.00757,India,Data Scientist
+bash,85,11493,0.00740,India,Data Scientist
+no-sql,82,11493,0.00713,India,Data Scientist
+mxnet,79,11493,0.00687,India,Data Scientist
+react,79,11493,0.00687,India,Data Scientist
+ruby,78,11493,0.00679,India,Data Scientist
+elasticsearch,76,11493,0.00661,India,Data Scientist
+hugging face,71,11493,0.00618,India,Data Scientist
+ssis,71,11493,0.00618,India,Data Scientist
+dax,68,11493,0.00592,India,Data Scientist
+gitlab,65,11493,0.00566,India,Data Scientist
+angular,64,11493,0.00557,India,Data Scientist
+css,61,11493,0.00531,India,Data Scientist
+fastapi,60,11493,0.00522,India,Data Scientist
+sheets,60,11493,0.00522,India,Data Scientist
+terraform,57,11493,0.00496,India,Data Scientist
+sharepoint,56,11493,0.00487,India,Data Scientist
+julia,55,11493,0.00479,India,Data Scientist
+cognos,54,11493,0.00470,India,Data Scientist
+digitalocean,54,11493,0.00470,India,Data Scientist
+mongo,52,11493,0.00452,India,Data Scientist
+selenium,48,11493,0.00418,India,Data Scientist
+node.js,46,11493,0.00400,India,Data Scientist
+ssrs,46,11493,0.00400,India,Data Scientist
+dynamodb,44,11493,0.00383,India,Data Scientist
+ibm cloud,44,11493,0.00383,India,Data Scientist
+microstrategy,44,11493,0.00383,India,Data Scientist
+spring,43,11493,0.00374,India,Data Scientist
+t-sql,43,11493,0.00374,India,Data Scientist
+gdpr,42,11493,0.00365,India,Data Scientist
+redis,42,11493,0.00365,India,Data Scientist
+splunk,41,11493,0.00357,India,Data Scientist
+spreadsheet,40,11493,0.00348,India,Data Scientist
+datarobot,34,11493,0.00296,India,Data Scientist
+node,33,11493,0.00287,India,Data Scientist
+watson,33,11493,0.00287,India,Data Scientist
+swift,32,11493,0.00278,India,Data Scientist
+zoom,32,11493,0.00278,India,Data Scientist
+visio,31,11493,0.00270,India,Data Scientist
+php,29,11493,0.00252,India,Data Scientist
+tidyverse,29,11493,0.00252,India,Data Scientist
+firebase,28,11493,0.00244,India,Data Scientist
+mlr,27,11493,0.00235,India,Data Scientist
+ms access,27,11493,0.00235,India,Data Scientist
+notion,26,11493,0.00226,India,Data Scientist
+svn,26,11493,0.00226,India,Data Scientist
+dplyr,23,11493,0.00200,India,Data Scientist
+unity,23,11493,0.00200,India,Data Scientist
+jquery,22,11493,0.00191,India,Data Scientist
+ggplot2,21,11493,0.00183,India,Data Scientist
+golang,21,11493,0.00183,India,Data Scientist
+rust,21,11493,0.00183,India,Data Scientist
+unify,21,11493,0.00183,India,Data Scientist
+ansible,20,11493,0.00174,India,Data Scientist
+powershell,19,11493,0.00165,India,Data Scientist
+db2,18,11493,0.00157,India,Data Scientist
+planner,18,11493,0.00157,India,Data Scientist
+aurora,16,11493,0.00139,India,Data Scientist
+visual basic,16,11493,0.00139,India,Data Scientist
+assembly,15,11493,0.00131,India,Data Scientist
+atlassian,15,11493,0.00131,India,Data Scientist
+mariadb,15,11493,0.00131,India,Data Scientist
+typescript,15,11493,0.00131,India,Data Scientist
+flutter,14,11493,0.00122,India,Data Scientist
+rshiny,13,11493,0.00113,India,Data Scientist
+kotlin,12,11493,0.00104,India,Data Scientist
+yarn,12,11493,0.00104,India,Data Scientist
+slack,10,11493,0.00087,India,Data Scientist
+vmware,9,11493,0.00078,India,Data Scientist
+crystal,8,11493,0.00070,India,Data Scientist
+dlib,8,11493,0.00070,India,Data Scientist
+ubuntu,8,11493,0.00070,India,Data Scientist
+arch,7,11493,0.00061,India,Data Scientist
+graphql,7,11493,0.00061,India,Data Scientist
+react.js,7,11493,0.00061,India,Data Scientist
+smartsheet,7,11493,0.00061,India,Data Scientist
+asp.net,6,11493,0.00052,India,Data Scientist
+couchbase,6,11493,0.00052,India,Data Scientist
+heroku,6,11493,0.00052,India,Data Scientist
+powerbi,6,11493,0.00052,India,Data Scientist
+puppet,6,11493,0.00052,India,Data Scientist
+sqlite,6,11493,0.00052,India,Data Scientist
+unreal,6,11493,0.00052,India,Data Scientist
+apl,5,11493,0.00044,India,Data Scientist
+chef,5,11493,0.00044,India,Data Scientist
+clojure,5,11493,0.00044,India,Data Scientist
+linode,5,11493,0.00044,India,Data Scientist
+monday.com,5,11493,0.00044,India,Data Scientist
+phoenix,5,11493,0.00044,India,Data Scientist
+trello,5,11493,0.00044,India,Data Scientist
+vue,5,11493,0.00044,India,Data Scientist
+asana,4,11493,0.00035,India,Data Scientist
+electron,4,11493,0.00035,India,Data Scientist
+vb.net,4,11493,0.00035,India,Data Scientist
+centos,3,11493,0.00026,India,Data Scientist
+groovy,3,11493,0.00026,India,Data Scientist
+haskell,3,11493,0.00026,India,Data Scientist
+ionic,3,11493,0.00026,India,Data Scientist
+lisp,3,11493,0.00026,India,Data Scientist
+microsoft teams,3,11493,0.00026,India,Data Scientist
+ruby on rails,3,11493,0.00026,India,Data Scientist
+twilio,3,11493,0.00026,India,Data Scientist
+webex,3,11493,0.00026,India,Data Scientist
+fortran,2,11493,0.00017,India,Data Scientist
+macos,2,11493,0.00017,India,Data Scientist
+pascal,2,11493,0.00017,India,Data Scientist
+qt,2,11493,0.00017,India,Data Scientist
+sass,2,11493,0.00017,India,Data Scientist
+terminal,2,11493,0.00017,India,Data Scientist
+vue.js,2,11493,0.00017,India,Data Scientist
+wire,2,11493,0.00017,India,Data Scientist
+angular.js,1,11493,0.00009,India,Data Scientist
+clickup,1,11493,0.00009,India,Data Scientist
+cobol,1,11493,0.00009,India,Data Scientist
+codecommit,1,11493,0.00009,India,Data Scientist
+delphi,1,11493,0.00009,India,Data Scientist
+esquisse,1,11493,0.00009,India,Data Scientist
+fedora,1,11493,0.00009,India,Data Scientist
+laravel,1,11493,0.00009,India,Data Scientist
+mlpack,1,11493,0.00009,India,Data Scientist
+next.js,1,11493,0.00009,India,Data Scientist
+nuix,1,11493,0.00009,India,Data Scientist
+redhat,1,11493,0.00009,India,Data Scientist
+ringcentral,1,11493,0.00009,India,Data Scientist
+solidity,1,11493,0.00009,India,Data Scientist
+symphony,1,11493,0.00009,India,Data Scientist
+python,486,628,0.77389,India,Machine Learning Engineer
+tensorflow,267,628,0.42516,India,Machine Learning Engineer
+pytorch,265,628,0.42197,India,Machine Learning Engineer
+aws,220,628,0.35032,India,Machine Learning Engineer
+sql,213,628,0.33917,India,Machine Learning Engineer
+azure,176,628,0.28025,India,Machine Learning Engineer
+spark,143,628,0.22771,India,Machine Learning Engineer
+docker,136,628,0.21656,India,Machine Learning Engineer
+kubernetes,133,628,0.21178,India,Machine Learning Engineer
+scikit-learn,133,628,0.21178,India,Machine Learning Engineer
+java,125,628,0.19904,India,Machine Learning Engineer
+keras,125,628,0.19904,India,Machine Learning Engineer
+r,121,628,0.19268,India,Machine Learning Engineer
+gcp,104,628,0.16561,India,Machine Learning Engineer
+hadoop,89,628,0.14172,India,Machine Learning Engineer
+git,82,628,0.13057,India,Machine Learning Engineer
+pandas,79,628,0.12580,India,Machine Learning Engineer
+airflow,72,628,0.11465,India,Machine Learning Engineer
+numpy,66,628,0.10510,India,Machine Learning Engineer
+mongodb,54,628,0.08599,India,Machine Learning Engineer
+c++,51,628,0.08121,India,Machine Learning Engineer
+excel,49,628,0.07803,India,Machine Learning Engineer
+linux,49,628,0.07803,India,Machine Learning Engineer
+nosql,49,628,0.07803,India,Machine Learning Engineer
+databricks,46,628,0.07325,India,Machine Learning Engineer
+scala,44,628,0.07006,India,Machine Learning Engineer
+go,41,628,0.06529,India,Machine Learning Engineer
+kafka,36,628,0.05732,India,Machine Learning Engineer
+jenkins,34,628,0.05414,India,Machine Learning Engineer
+pyspark,34,628,0.05414,India,Machine Learning Engineer
+javascript,33,628,0.05255,India,Machine Learning Engineer
+snowflake,32,628,0.05096,India,Machine Learning Engineer
+tableau,31,628,0.04936,India,Machine Learning Engineer
+terraform,29,628,0.04618,India,Machine Learning Engineer
+github,28,628,0.04459,India,Machine Learning Engineer
+power bi,27,628,0.04299,India,Machine Learning Engineer
+matplotlib,26,628,0.04140,India,Machine Learning Engineer
+opencv,26,628,0.04140,India,Machine Learning Engineer
+nltk,24,628,0.03822,India,Machine Learning Engineer
+flow,23,628,0.03662,India,Machine Learning Engineer
+mysql,23,628,0.03662,India,Machine Learning Engineer
+shell,21,628,0.03344,India,Machine Learning Engineer
+word,19,628,0.03025,India,Machine Learning Engineer
+bigquery,18,628,0.02866,India,Machine Learning Engineer
+flask,18,628,0.02866,India,Machine Learning Engineer
+c,16,628,0.02548,India,Machine Learning Engineer
+cassandra,16,628,0.02548,India,Machine Learning Engineer
+datarobot,16,628,0.02548,India,Machine Learning Engineer
+ruby,16,628,0.02548,India,Machine Learning Engineer
+redis,15,628,0.02389,India,Machine Learning Engineer
+bash,14,628,0.02229,India,Machine Learning Engineer
+oracle,14,628,0.02229,India,Machine Learning Engineer
+ansible,13,628,0.02070,India,Machine Learning Engineer
+django,13,628,0.02070,India,Machine Learning Engineer
+html,13,628,0.02070,India,Machine Learning Engineer
+jira,13,628,0.02070,India,Machine Learning Engineer
+sql server,13,628,0.02070,India,Machine Learning Engineer
+redshift,12,628,0.01911,India,Machine Learning Engineer
+sas,12,628,0.01911,India,Machine Learning Engineer
+elasticsearch,11,628,0.01752,India,Machine Learning Engineer
+matlab,11,628,0.01752,India,Machine Learning Engineer
+alteryx,10,628,0.01592,India,Machine Learning Engineer
+css,10,628,0.01592,India,Machine Learning Engineer
+gitlab,10,628,0.01592,India,Machine Learning Engineer
+looker,10,628,0.01592,India,Machine Learning Engineer
+mxnet,10,628,0.01592,India,Machine Learning Engineer
+powerpoint,10,628,0.01592,India,Machine Learning Engineer
+bitbucket,9,628,0.01433,India,Machine Learning Engineer
+c#,9,628,0.01433,India,Machine Learning Engineer
+fastapi,9,628,0.01433,India,Machine Learning Engineer
+dynamodb,8,628,0.01274,India,Machine Learning Engineer
+jupyter,8,628,0.01274,India,Machine Learning Engineer
+seaborn,8,628,0.01274,India,Machine Learning Engineer
+unix,8,628,0.01274,India,Machine Learning Engineer
+chef,7,628,0.01115,India,Machine Learning Engineer
+golang,7,628,0.01115,India,Machine Learning Engineer
+mongo,7,628,0.01115,India,Machine Learning Engineer
+confluence,6,628,0.00955,India,Machine Learning Engineer
+hugging face,6,628,0.00955,India,Machine Learning Engineer
+neo4j,6,628,0.00955,India,Machine Learning Engineer
+postgresql,6,628,0.00955,India,Machine Learning Engineer
+react,6,628,0.00955,India,Machine Learning Engineer
+windows,6,628,0.00955,India,Machine Learning Engineer
+atlassian,5,628,0.00796,India,Machine Learning Engineer
+node,5,628,0.00796,India,Machine Learning Engineer
+node.js,5,628,0.00796,India,Machine Learning Engineer
+plotly,5,628,0.00796,India,Machine Learning Engineer
+sap,5,628,0.00796,India,Machine Learning Engineer
+ssis,5,628,0.00796,India,Machine Learning Engineer
+theano,5,628,0.00796,India,Machine Learning Engineer
+angular,4,628,0.00637,India,Machine Learning Engineer
+dax,4,628,0.00637,India,Machine Learning Engineer
+express,4,628,0.00637,India,Machine Learning Engineer
+julia,4,628,0.00637,India,Machine Learning Engineer
+outlook,4,628,0.00637,India,Machine Learning Engineer
+puppet,4,628,0.00637,India,Machine Learning Engineer
+splunk,4,628,0.00637,India,Machine Learning Engineer
+unify,4,628,0.00637,India,Machine Learning Engineer
+couchbase,3,628,0.00478,India,Machine Learning Engineer
+jquery,3,628,0.00478,India,Machine Learning Engineer
+no-sql,3,628,0.00478,India,Machine Learning Engineer
+php,3,628,0.00478,India,Machine Learning Engineer
+powershell,3,628,0.00478,India,Machine Learning Engineer
+swift,3,628,0.00478,India,Machine Learning Engineer
+unity,3,628,0.00478,India,Machine Learning Engineer
+vba,3,628,0.00478,India,Machine Learning Engineer
+assembly,2,628,0.00318,India,Machine Learning Engineer
+centos,2,628,0.00318,India,Machine Learning Engineer
+firebase,2,628,0.00318,India,Machine Learning Engineer
+mariadb,2,628,0.00318,India,Machine Learning Engineer
+perl,2,628,0.00318,India,Machine Learning Engineer
+redhat,2,628,0.00318,India,Machine Learning Engineer
+sharepoint,2,628,0.00318,India,Machine Learning Engineer
+spss,2,628,0.00318,India,Machine Learning Engineer
+ssrs,2,628,0.00318,India,Machine Learning Engineer
+t-sql,2,628,0.00318,India,Machine Learning Engineer
+typescript,2,628,0.00318,India,Machine Learning Engineer
+ubuntu,2,628,0.00318,India,Machine Learning Engineer
+visio,2,628,0.00318,India,Machine Learning Engineer
+vmware,2,628,0.00318,India,Machine Learning Engineer
+watson,2,628,0.00318,India,Machine Learning Engineer
+yarn,2,628,0.00318,India,Machine Learning Engineer
+asp.net,1,628,0.00159,India,Machine Learning Engineer
+aurora,1,628,0.00159,India,Machine Learning Engineer
+cobol,1,628,0.00159,India,Machine Learning Engineer
+codecommit,1,628,0.00159,India,Machine Learning Engineer
+db2,1,628,0.00159,India,Machine Learning Engineer
+digitalocean,1,628,0.00159,India,Machine Learning Engineer
+drupal,1,628,0.00159,India,Machine Learning Engineer
+elixir,1,628,0.00159,India,Machine Learning Engineer
+ggplot2,1,628,0.00159,India,Machine Learning Engineer
+ibm cloud,1,628,0.00159,India,Machine Learning Engineer
+kotlin,1,628,0.00159,India,Machine Learning Engineer
+qlik,1,628,0.00159,India,Machine Learning Engineer
+react.js,1,628,0.00159,India,Machine Learning Engineer
+rshiny,1,628,0.00159,India,Machine Learning Engineer
+slack,1,628,0.00159,India,Machine Learning Engineer
+spring,1,628,0.00159,India,Machine Learning Engineer
+svn,1,628,0.00159,India,Machine Learning Engineer
+terminal,1,628,0.00159,India,Machine Learning Engineer
+vue,1,628,0.00159,India,Machine Learning Engineer
+sql,691,941,0.73433,India,Senior Data Analyst
+python,443,941,0.47078,India,Senior Data Analyst
+tableau,345,941,0.36663,India,Senior Data Analyst
+excel,306,941,0.32519,India,Senior Data Analyst
+power bi,202,941,0.21467,India,Senior Data Analyst
+r,192,941,0.20404,India,Senior Data Analyst
+sas,176,941,0.18704,India,Senior Data Analyst
+azure,147,941,0.15622,India,Senior Data Analyst
+snowflake,106,941,0.11265,India,Senior Data Analyst
+spark,97,941,0.10308,India,Senior Data Analyst
+aws,94,941,0.09989,India,Senior Data Analyst
+powerpoint,92,941,0.09777,India,Senior Data Analyst
+databricks,83,941,0.08820,India,Senior Data Analyst
+jira,72,941,0.07651,India,Senior Data Analyst
+word,68,941,0.07226,India,Senior Data Analyst
+oracle,66,941,0.07014,India,Senior Data Analyst
+alteryx,64,941,0.06801,India,Senior Data Analyst
+sql server,64,941,0.06801,India,Senior Data Analyst
+hadoop,60,941,0.06376,India,Senior Data Analyst
+flow,59,941,0.06270,India,Senior Data Analyst
+redshift,48,941,0.05101,India,Senior Data Analyst
+vba,46,941,0.04888,India,Senior Data Analyst
+looker,44,941,0.04676,India,Senior Data Analyst
+pyspark,44,941,0.04676,India,Senior Data Analyst
+sap,44,941,0.04676,India,Senior Data Analyst
+gcp,40,941,0.04251,India,Senior Data Analyst
+javascript,40,941,0.04251,India,Senior Data Analyst
+sharepoint,39,941,0.04145,India,Senior Data Analyst
+java,35,941,0.03719,India,Senior Data Analyst
+mysql,35,941,0.03719,India,Senior Data Analyst
+go,32,941,0.03401,India,Senior Data Analyst
+scala,31,941,0.03294,India,Senior Data Analyst
+ssis,30,941,0.03188,India,Senior Data Analyst
+airflow,29,941,0.03082,India,Senior Data Analyst
+nosql,29,941,0.03082,India,Senior Data Analyst
+qlik,29,941,0.03082,India,Senior Data Analyst
+git,28,941,0.02976,India,Senior Data Analyst
+kubernetes,26,941,0.02763,India,Senior Data Analyst
+confluence,25,941,0.02657,India,Senior Data Analyst
+spss,25,941,0.02657,India,Senior Data Analyst
+pandas,23,941,0.02444,India,Senior Data Analyst
+bigquery,22,941,0.02338,India,Senior Data Analyst
+github,22,941,0.02338,India,Senior Data Analyst
+visio,21,941,0.02232,India,Senior Data Analyst
+kafka,19,941,0.02019,India,Senior Data Analyst
+plotly,18,941,0.01913,India,Senior Data Analyst
+shell,16,941,0.01700,India,Senior Data Analyst
+html,15,941,0.01594,India,Senior Data Analyst
+outlook,15,941,0.01594,India,Senior Data Analyst
+ssrs,15,941,0.01594,India,Senior Data Analyst
+dax,14,941,0.01488,India,Senior Data Analyst
+numpy,14,941,0.01488,India,Senior Data Analyst
+tensorflow,14,941,0.01488,India,Senior Data Analyst
+unix,14,941,0.01488,India,Senior Data Analyst
+jupyter,13,941,0.01382,India,Senior Data Analyst
+postgresql,13,941,0.01382,India,Senior Data Analyst
+windows,13,941,0.01382,India,Senior Data Analyst
+matplotlib,12,941,0.01275,India,Senior Data Analyst
+microstrategy,12,941,0.01275,India,Senior Data Analyst
+c#,11,941,0.01169,India,Senior Data Analyst
+css,11,941,0.01169,India,Senior Data Analyst
+docker,11,941,0.01169,India,Senior Data Analyst
+jquery,10,941,0.01063,India,Senior Data Analyst
+mongodb,10,941,0.01063,India,Senior Data Analyst
+powershell,10,941,0.01063,India,Senior Data Analyst
+sheets,10,941,0.01063,India,Senior Data Analyst
+express,9,941,0.00956,India,Senior Data Analyst
+gdpr,9,941,0.00956,India,Senior Data Analyst
+jenkins,9,941,0.00956,India,Senior Data Analyst
+dplyr,8,941,0.00850,India,Senior Data Analyst
+matlab,8,941,0.00850,India,Senior Data Analyst
+pytorch,8,941,0.00850,India,Senior Data Analyst
+react,8,941,0.00850,India,Senior Data Analyst
+scikit-learn,8,941,0.00850,India,Senior Data Analyst
+angular,7,941,0.00744,India,Senior Data Analyst
+cassandra,7,941,0.00744,India,Senior Data Analyst
+no-sql,7,941,0.00744,India,Senior Data Analyst
+perl,7,941,0.00744,India,Senior Data Analyst
+atlassian,6,941,0.00638,India,Senior Data Analyst
+c,6,941,0.00638,India,Senior Data Analyst
+cognos,6,941,0.00638,India,Senior Data Analyst
+db2,6,941,0.00638,India,Senior Data Analyst
+ms access,6,941,0.00638,India,Senior Data Analyst
+ruby,6,941,0.00638,India,Senior Data Analyst
+swift,6,941,0.00638,India,Senior Data Analyst
+t-sql,6,941,0.00638,India,Senior Data Analyst
+asana,5,941,0.00531,India,Senior Data Analyst
+keras,5,941,0.00531,India,Senior Data Analyst
+bash,4,941,0.00425,India,Senior Data Analyst
+bitbucket,4,941,0.00425,India,Senior Data Analyst
+firebase,4,941,0.00425,India,Senior Data Analyst
+linux,4,941,0.00425,India,Senior Data Analyst
+php,4,941,0.00425,India,Senior Data Analyst
+seaborn,4,941,0.00425,India,Senior Data Analyst
+selenium,4,941,0.00425,India,Senior Data Analyst
+slack,4,941,0.00425,India,Senior Data Analyst
+splunk,4,941,0.00425,India,Senior Data Analyst
+typescript,4,941,0.00425,India,Senior Data Analyst
+unity,4,941,0.00425,India,Senior Data Analyst
+delphi,3,941,0.00319,India,Senior Data Analyst
+elasticsearch,3,941,0.00319,India,Senior Data Analyst
+macos,3,941,0.00319,India,Senior Data Analyst
+nuix,3,941,0.00319,India,Senior Data Analyst
+opencv,3,941,0.00319,India,Senior Data Analyst
+smartsheet,3,941,0.00319,India,Senior Data Analyst
+spreadsheet,3,941,0.00319,India,Senior Data Analyst
+terraform,3,941,0.00319,India,Senior Data Analyst
+ansible,2,941,0.00213,India,Senior Data Analyst
+c++,2,941,0.00213,India,Senior Data Analyst
+crystal,2,941,0.00213,India,Senior Data Analyst
+electron,2,941,0.00213,India,Senior Data Analyst
+firestore,2,941,0.00213,India,Senior Data Analyst
+flask,2,941,0.00213,India,Senior Data Analyst
+gitlab,2,941,0.00213,India,Senior Data Analyst
+groovy,2,941,0.00213,India,Senior Data Analyst
+microsoft teams,2,941,0.00213,India,Senior Data Analyst
+mxnet,2,941,0.00213,India,Senior Data Analyst
+neo4j,2,941,0.00213,India,Senior Data Analyst
+nltk,2,941,0.00213,India,Senior Data Analyst
+spring,2,941,0.00213,India,Senior Data Analyst
+visual basic,2,941,0.00213,India,Senior Data Analyst
+asp.net,1,941,0.00106,India,Senior Data Analyst
+chef,1,941,0.00106,India,Senior Data Analyst
+dart,1,941,0.00106,India,Senior Data Analyst
+django,1,941,0.00106,India,Senior Data Analyst
+ggplot2,1,941,0.00106,India,Senior Data Analyst
+mongo,1,941,0.00106,India,Senior Data Analyst
+node.js,1,941,0.00106,India,Senior Data Analyst
+notion,1,941,0.00106,India,Senior Data Analyst
+planner,1,941,0.00106,India,Senior Data Analyst
+puppet,1,941,0.00106,India,Senior Data Analyst
+symphony,1,941,0.00106,India,Senior Data Analyst
+terminal,1,941,0.00106,India,Senior Data Analyst
+tidyr,1,941,0.00106,India,Senior Data Analyst
+twilio,1,941,0.00106,India,Senior Data Analyst
+unify,1,941,0.00106,India,Senior Data Analyst
+zoom,1,941,0.00106,India,Senior Data Analyst
+sql,3141,4178,0.75180,India,Senior Data Engineer
+python,2902,4178,0.69459,India,Senior Data Engineer
+spark,1991,4178,0.47654,India,Senior Data Engineer
+aws,1984,4178,0.47487,India,Senior Data Engineer
+azure,1624,4178,0.38870,India,Senior Data Engineer
+kafka,1039,4178,0.24868,India,Senior Data Engineer
+java,1035,4178,0.24773,India,Senior Data Engineer
+hadoop,993,4178,0.23767,India,Senior Data Engineer
+snowflake,990,4178,0.23696,India,Senior Data Engineer
+airflow,928,4178,0.22212,India,Senior Data Engineer
+scala,906,4178,0.21685,India,Senior Data Engineer
+databricks,850,4178,0.20345,India,Senior Data Engineer
+redshift,806,4178,0.19292,India,Senior Data Engineer
+pyspark,788,4178,0.18861,India,Senior Data Engineer
+nosql,746,4178,0.17855,India,Senior Data Engineer
+gcp,654,4178,0.15653,India,Senior Data Engineer
+mongodb,572,4178,0.13691,India,Senior Data Engineer
+tableau,532,4178,0.12733,India,Senior Data Engineer
+git,506,4178,0.12111,India,Senior Data Engineer
+sql server,461,4178,0.11034,India,Senior Data Engineer
+power bi,460,4178,0.11010,India,Senior Data Engineer
+kubernetes,447,4178,0.10699,India,Senior Data Engineer
+oracle,430,4178,0.10292,India,Senior Data Engineer
+docker,427,4178,0.10220,India,Senior Data Engineer
+mysql,385,4178,0.09215,India,Senior Data Engineer
+flow,327,4178,0.07827,India,Senior Data Engineer
+shell,303,4178,0.07252,India,Senior Data Engineer
+bigquery,273,4178,0.06534,India,Senior Data Engineer
+github,263,4178,0.06295,India,Senior Data Engineer
+jenkins,258,4178,0.06175,India,Senior Data Engineer
+linux,253,4178,0.06056,India,Senior Data Engineer
+jira,236,4178,0.05649,India,Senior Data Engineer
+cassandra,235,4178,0.05625,India,Senior Data Engineer
+ssis,232,4178,0.05553,India,Senior Data Engineer
+terraform,226,4178,0.05409,India,Senior Data Engineer
+postgresql,197,4178,0.04715,India,Senior Data Engineer
+r,197,4178,0.04715,India,Senior Data Engineer
+excel,193,4178,0.04619,India,Senior Data Engineer
+unix,164,4178,0.03925,India,Senior Data Engineer
+pandas,159,4178,0.03806,India,Senior Data Engineer
+sap,156,4178,0.03734,India,Senior Data Engineer
+go,137,4178,0.03279,India,Senior Data Engineer
+dynamodb,130,4178,0.03112,India,Senior Data Engineer
+sas,122,4178,0.02920,India,Senior Data Engineer
+javascript,121,4178,0.02896,India,Senior Data Engineer
+t-sql,119,4178,0.02848,India,Senior Data Engineer
+looker,117,4178,0.02800,India,Senior Data Engineer
+confluence,101,4178,0.02417,India,Senior Data Engineer
+bitbucket,95,4178,0.02274,India,Senior Data Engineer
+numpy,88,4178,0.02106,India,Senior Data Engineer
+elasticsearch,87,4178,0.02082,India,Senior Data Engineer
+c#,82,4178,0.01963,India,Senior Data Engineer
+gitlab,82,4178,0.01963,India,Senior Data Engineer
+c++,80,4178,0.01915,India,Senior Data Engineer
+db2,77,4178,0.01843,India,Senior Data Engineer
+powershell,75,4178,0.01795,India,Senior Data Engineer
+bash,72,4178,0.01723,India,Senior Data Engineer
+redis,72,4178,0.01723,India,Senior Data Engineer
+yarn,70,4178,0.01675,India,Senior Data Engineer
+aurora,67,4178,0.01604,India,Senior Data Engineer
+qlik,65,4178,0.01556,India,Senior Data Engineer
+selenium,63,4178,0.01508,India,Senior Data Engineer
+ssrs,63,4178,0.01508,India,Senior Data Engineer
+dax,61,4178,0.01460,India,Senior Data Engineer
+mongo,61,4178,0.01460,India,Senior Data Engineer
+tensorflow,61,4178,0.01460,India,Senior Data Engineer
+ansible,60,4178,0.01436,India,Senior Data Engineer
+alteryx,59,4178,0.01412,India,Senior Data Engineer
+no-sql,59,4178,0.01412,India,Senior Data Engineer
+spring,58,4178,0.01388,India,Senior Data Engineer
+windows,54,4178,0.01292,India,Senior Data Engineer
+express,47,4178,0.01125,India,Senior Data Engineer
+flask,46,4178,0.01101,India,Senior Data Engineer
+gdpr,46,4178,0.01101,India,Senior Data Engineer
+ruby,44,4178,0.01053,India,Senior Data Engineer
+word,41,4178,0.00981,India,Senior Data Engineer
+atlassian,39,4178,0.00933,India,Senior Data Engineer
+c,37,4178,0.00886,India,Senior Data Engineer
+chef,36,4178,0.00862,India,Senior Data Engineer
+jupyter,35,4178,0.00838,India,Senior Data Engineer
+perl,35,4178,0.00838,India,Senior Data Engineer
+react,35,4178,0.00838,India,Senior Data Engineer
+splunk,35,4178,0.00838,India,Senior Data Engineer
+unify,35,4178,0.00838,India,Senior Data Engineer
+microstrategy,33,4178,0.00790,India,Senior Data Engineer
+pytorch,33,4178,0.00790,India,Senior Data Engineer
+django,32,4178,0.00766,India,Senior Data Engineer
+scikit-learn,30,4178,0.00718,India,Senior Data Engineer
+golang,28,4178,0.00670,India,Senior Data Engineer
+html,28,4178,0.00670,India,Senior Data Engineer
+css,27,4178,0.00646,India,Senior Data Engineer
+neo4j,27,4178,0.00646,India,Senior Data Engineer
+angular,25,4178,0.00598,India,Senior Data Engineer
+node.js,24,4178,0.00574,India,Senior Data Engineer
+powerpoint,23,4178,0.00551,India,Senior Data Engineer
+graphql,22,4178,0.00527,India,Senior Data Engineer
+typescript,20,4178,0.00479,India,Senior Data Engineer
+cognos,19,4178,0.00455,India,Senior Data Engineer
+puppet,19,4178,0.00455,India,Senior Data Engineer
+outlook,17,4178,0.00407,India,Senior Data Engineer
+keras,16,4178,0.00383,India,Senior Data Engineer
+unity,16,4178,0.00383,India,Senior Data Engineer
+matplotlib,15,4178,0.00359,India,Senior Data Engineer
+plotly,14,4178,0.00335,India,Senior Data Engineer
+zoom,14,4178,0.00335,India,Senior Data Engineer
+crystal,12,4178,0.00287,India,Senior Data Engineer
+fastapi,12,4178,0.00287,India,Senior Data Engineer
+vba,11,4178,0.00263,India,Senior Data Engineer
+flutter,10,4178,0.00239,India,Senior Data Engineer
+matlab,10,4178,0.00239,India,Senior Data Engineer
+notion,10,4178,0.00239,India,Senior Data Engineer
+nltk,9,4178,0.00215,India,Senior Data Engineer
+node,9,4178,0.00215,India,Senior Data Engineer
+php,9,4178,0.00215,India,Senior Data Engineer
+sharepoint,9,4178,0.00215,India,Senior Data Engineer
+svn,9,4178,0.00215,India,Senior Data Engineer
+swift,9,4178,0.00215,India,Senior Data Engineer
+drupal,8,4178,0.00191,India,Senior Data Engineer
+jquery,8,4178,0.00191,India,Senior Data Engineer
+redhat,8,4178,0.00191,India,Senior Data Engineer
+seaborn,8,4178,0.00191,India,Senior Data Engineer
+slack,8,4178,0.00191,India,Senior Data Engineer
+wire,8,4178,0.00191,India,Senior Data Engineer
+ibm cloud,7,4178,0.00168,India,Senior Data Engineer
+kotlin,7,4178,0.00168,India,Senior Data Engineer
+vmware,7,4178,0.00168,India,Senior Data Engineer
+asp.net,6,4178,0.00144,India,Senior Data Engineer
+rust,6,4178,0.00144,India,Senior Data Engineer
+sheets,6,4178,0.00144,India,Senior Data Engineer
+ubuntu,6,4178,0.00144,India,Senior Data Engineer
+clojure,5,4178,0.00120,India,Senior Data Engineer
+firestore,5,4178,0.00120,India,Senior Data Engineer
+mariadb,5,4178,0.00120,India,Senior Data Engineer
+mxnet,5,4178,0.00120,India,Senior Data Engineer
+opencv,5,4178,0.00120,India,Senior Data Engineer
+planner,5,4178,0.00120,India,Senior Data Engineer
+ruby on rails,5,4178,0.00120,India,Senior Data Engineer
+centos,4,4178,0.00096,India,Senior Data Engineer
+couchbase,4,4178,0.00096,India,Senior Data Engineer
+ms access,4,4178,0.00096,India,Senior Data Engineer
+react.js,4,4178,0.00096,India,Senior Data Engineer
+rshiny,4,4178,0.00096,India,Senior Data Engineer
+terminal,4,4178,0.00096,India,Senior Data Engineer
+trello,4,4178,0.00096,India,Senior Data Engineer
+couchdb,3,4178,0.00072,India,Senior Data Engineer
+groovy,3,4178,0.00072,India,Senior Data Engineer
+spreadsheet,3,4178,0.00072,India,Senior Data Engineer
+spss,3,4178,0.00072,India,Senior Data Engineer
+airtable,2,4178,0.00048,India,Senior Data Engineer
+apl,2,4178,0.00048,India,Senior Data Engineer
+assembly,2,4178,0.00048,India,Senior Data Engineer
+electron,2,4178,0.00048,India,Senior Data Engineer
+firebase,2,4178,0.00048,India,Senior Data Engineer
+next.js,2,4178,0.00048,India,Senior Data Engineer
+openstack,2,4178,0.00048,India,Senior Data Engineer
+play framework,2,4178,0.00048,India,Senior Data Engineer
+ringcentral,2,4178,0.00048,India,Senior Data Engineer
+visual basic,2,4178,0.00048,India,Senior Data Engineer
+vue,2,4178,0.00048,India,Senior Data Engineer
+xamarin,2,4178,0.00048,India,Senior Data Engineer
+cobol,1,4178,0.00024,India,Senior Data Engineer
+codecommit,1,4178,0.00024,India,Senior Data Engineer
+cordova,1,4178,0.00024,India,Senior Data Engineer
+dplyr,1,4178,0.00024,India,Senior Data Engineer
+erlang,1,4178,0.00024,India,Senior Data Engineer
+ionic,1,4178,0.00024,India,Senior Data Engineer
+julia,1,4178,0.00024,India,Senior Data Engineer
+microsoft teams,1,4178,0.00024,India,Senior Data Engineer
+nuix,1,4178,0.00024,India,Senior Data Engineer
+objective-c,1,4178,0.00024,India,Senior Data Engineer
+phoenix,1,4178,0.00024,India,Senior Data Engineer
+symphony,1,4178,0.00024,India,Senior Data Engineer
+twilio,1,4178,0.00024,India,Senior Data Engineer
+visio,1,4178,0.00024,India,Senior Data Engineer
+vue.js,1,4178,0.00024,India,Senior Data Engineer
+watson,1,4178,0.00024,India,Senior Data Engineer
+wsl,1,4178,0.00024,India,Senior Data Engineer
+python,1776,2221,0.79964,India,Senior Data Scientist
+sql,1305,2221,0.58757,India,Senior Data Scientist
+r,750,2221,0.33769,India,Senior Data Scientist
+aws,648,2221,0.29176,India,Senior Data Scientist
+spark,503,2221,0.22647,India,Senior Data Scientist
+azure,490,2221,0.22062,India,Senior Data Scientist
+tensorflow,477,2221,0.21477,India,Senior Data Scientist
+tableau,424,2221,0.19090,India,Senior Data Scientist
+pytorch,416,2221,0.18730,India,Senior Data Scientist
+sas,326,2221,0.14678,India,Senior Data Scientist
+hadoop,323,2221,0.14543,India,Senior Data Scientist
+pandas,318,2221,0.14318,India,Senior Data Scientist
+scikit-learn,281,2221,0.12652,India,Senior Data Scientist
+excel,276,2221,0.12427,India,Senior Data Scientist
+numpy,253,2221,0.11391,India,Senior Data Scientist
+power bi,222,2221,0.09995,India,Senior Data Scientist
+keras,213,2221,0.09590,India,Senior Data Scientist
+java,207,2221,0.09320,India,Senior Data Scientist
+gcp,205,2221,0.09230,India,Senior Data Scientist
+scala,186,2221,0.08375,India,Senior Data Scientist
+databricks,179,2221,0.08059,India,Senior Data Scientist
+pyspark,169,2221,0.07609,India,Senior Data Scientist
+nosql,145,2221,0.06529,India,Senior Data Scientist
+git,140,2221,0.06303,India,Senior Data Scientist
+flow,122,2221,0.05493,India,Senior Data Scientist
+docker,118,2221,0.05313,India,Senior Data Scientist
+mongodb,114,2221,0.05133,India,Senior Data Scientist
+matplotlib,113,2221,0.05088,India,Senior Data Scientist
+go,111,2221,0.04998,India,Senior Data Scientist
+snowflake,110,2221,0.04953,India,Senior Data Scientist
+nltk,99,2221,0.04457,India,Senior Data Scientist
+oracle,92,2221,0.04142,India,Senior Data Scientist
+powerpoint,88,2221,0.03962,India,Senior Data Scientist
+jupyter,82,2221,0.03692,India,Senior Data Scientist
+sql server,82,2221,0.03692,India,Senior Data Scientist
+github,80,2221,0.03602,India,Senior Data Scientist
+kubernetes,79,2221,0.03557,India,Senior Data Scientist
+airflow,72,2221,0.03242,India,Senior Data Scientist
+javascript,72,2221,0.03242,India,Senior Data Scientist
+word,72,2221,0.03242,India,Senior Data Scientist
+jira,71,2221,0.03197,India,Senior Data Scientist
+mysql,70,2221,0.03152,India,Senior Data Scientist
+c++,68,2221,0.03062,India,Senior Data Scientist
+plotly,66,2221,0.02972,India,Senior Data Scientist
+linux,65,2221,0.02927,India,Senior Data Scientist
+redshift,65,2221,0.02927,India,Senior Data Scientist
+kafka,60,2221,0.02701,India,Senior Data Scientist
+sap,59,2221,0.02656,India,Senior Data Scientist
+seaborn,59,2221,0.02656,India,Senior Data Scientist
+cassandra,58,2221,0.02611,India,Senior Data Scientist
+matlab,58,2221,0.02611,India,Senior Data Scientist
+flask,54,2221,0.02431,India,Senior Data Scientist
+looker,54,2221,0.02431,India,Senior Data Scientist
+c,45,2221,0.02026,India,Senior Data Scientist
+shell,43,2221,0.01936,India,Senior Data Scientist
+bigquery,42,2221,0.01891,India,Senior Data Scientist
+opencv,42,2221,0.01891,India,Senior Data Scientist
+alteryx,41,2221,0.01846,India,Senior Data Scientist
+confluence,27,2221,0.01216,India,Senior Data Scientist
+postgresql,27,2221,0.01216,India,Senior Data Scientist
+jenkins,26,2221,0.01171,India,Senior Data Scientist
+qlik,26,2221,0.01171,India,Senior Data Scientist
+hugging face,24,2221,0.01081,India,Senior Data Scientist
+elasticsearch,23,2221,0.01036,India,Senior Data Scientist
+mxnet,23,2221,0.01036,India,Senior Data Scientist
+c#,22,2221,0.00991,India,Senior Data Scientist
+fastapi,21,2221,0.00946,India,Senior Data Scientist
+redis,21,2221,0.00946,India,Senior Data Scientist
+express,20,2221,0.00900,India,Senior Data Scientist
+gdpr,20,2221,0.00900,India,Senior Data Scientist
+neo4j,19,2221,0.00855,India,Senior Data Scientist
+outlook,19,2221,0.00855,India,Senior Data Scientist
+ruby,18,2221,0.00810,India,Senior Data Scientist
+theano,18,2221,0.00810,India,Senior Data Scientist
+unix,18,2221,0.00810,India,Senior Data Scientist
+terraform,17,2221,0.00765,India,Senior Data Scientist
+html,16,2221,0.00720,India,Senior Data Scientist
+css,15,2221,0.00675,India,Senior Data Scientist
+ssis,15,2221,0.00675,India,Senior Data Scientist
+ssrs,15,2221,0.00675,India,Senior Data Scientist
+vba,15,2221,0.00675,India,Senior Data Scientist
+atlassian,14,2221,0.00630,India,Senior Data Scientist
+bash,14,2221,0.00630,India,Senior Data Scientist
+no-sql,14,2221,0.00630,India,Senior Data Scientist
+bitbucket,13,2221,0.00585,India,Senior Data Scientist
+cognos,13,2221,0.00585,India,Senior Data Scientist
+django,13,2221,0.00585,India,Senior Data Scientist
+golang,13,2221,0.00585,India,Senior Data Scientist
+julia,12,2221,0.00540,India,Senior Data Scientist
+microstrategy,12,2221,0.00540,India,Senior Data Scientist
+react,12,2221,0.00540,India,Senior Data Scientist
+windows,12,2221,0.00540,India,Senior Data Scientist
+spss,11,2221,0.00495,India,Senior Data Scientist
+watson,11,2221,0.00495,India,Senior Data Scientist
+dax,10,2221,0.00450,India,Senior Data Scientist
+node,10,2221,0.00450,India,Senior Data Scientist
+perl,10,2221,0.00450,India,Senior Data Scientist
+spring,10,2221,0.00450,India,Senior Data Scientist
+gitlab,8,2221,0.00360,India,Senior Data Scientist
+ibm cloud,8,2221,0.00360,India,Senior Data Scientist
+notion,8,2221,0.00360,India,Senior Data Scientist
+powershell,8,2221,0.00360,India,Senior Data Scientist
+sheets,8,2221,0.00360,India,Senior Data Scientist
+splunk,8,2221,0.00360,India,Senior Data Scientist
+swift,8,2221,0.00360,India,Senior Data Scientist
+graphql,7,2221,0.00315,India,Senior Data Scientist
+t-sql,7,2221,0.00315,India,Senior Data Scientist
+db2,6,2221,0.00270,India,Senior Data Scientist
+groovy,6,2221,0.00270,India,Senior Data Scientist
+mongo,6,2221,0.00270,India,Senior Data Scientist
+dynamodb,5,2221,0.00225,India,Senior Data Scientist
+rust,5,2221,0.00225,India,Senior Data Scientist
+arch,4,2221,0.00180,India,Senior Data Scientist
+datarobot,4,2221,0.00180,India,Senior Data Scientist
+digitalocean,4,2221,0.00180,India,Senior Data Scientist
+electron,4,2221,0.00180,India,Senior Data Scientist
+firebase,4,2221,0.00180,India,Senior Data Scientist
+ggplot2,4,2221,0.00180,India,Senior Data Scientist
+selenium,4,2221,0.00180,India,Senior Data Scientist
+sharepoint,4,2221,0.00180,India,Senior Data Scientist
+slack,4,2221,0.00180,India,Senior Data Scientist
+terminal,4,2221,0.00180,India,Senior Data Scientist
+tidyverse,4,2221,0.00180,India,Senior Data Scientist
+unify,4,2221,0.00180,India,Senior Data Scientist
+visio,4,2221,0.00180,India,Senior Data Scientist
+zoom,4,2221,0.00180,India,Senior Data Scientist
+angular,3,2221,0.00135,India,Senior Data Scientist
+assembly,3,2221,0.00135,India,Senior Data Scientist
+aurora,3,2221,0.00135,India,Senior Data Scientist
+dlib,3,2221,0.00135,India,Senior Data Scientist
+flutter,3,2221,0.00135,India,Senior Data Scientist
+kotlin,3,2221,0.00135,India,Senior Data Scientist
+mlr,3,2221,0.00135,India,Senior Data Scientist
+php,3,2221,0.00135,India,Senior Data Scientist
+symphony,3,2221,0.00135,India,Senior Data Scientist
+unity,3,2221,0.00135,India,Senior Data Scientist
+ansible,2,2221,0.00090,India,Senior Data Scientist
+couchbase,2,2221,0.00090,India,Senior Data Scientist
+dplyr,2,2221,0.00090,India,Senior Data Scientist
+drupal,2,2221,0.00090,India,Senior Data Scientist
+jquery,2,2221,0.00090,India,Senior Data Scientist
+laravel,2,2221,0.00090,India,Senior Data Scientist
+ms access,2,2221,0.00090,India,Senior Data Scientist
+node.js,2,2221,0.00090,India,Senior Data Scientist
+rshiny,2,2221,0.00090,India,Senior Data Scientist
+ruby on rails,2,2221,0.00090,India,Senior Data Scientist
+spreadsheet,2,2221,0.00090,India,Senior Data Scientist
+typescript,2,2221,0.00090,India,Senior Data Scientist
+visual basic,2,2221,0.00090,India,Senior Data Scientist
+vue,2,2221,0.00090,India,Senior Data Scientist
+asana,1,2221,0.00045,India,Senior Data Scientist
+chef,1,2221,0.00045,India,Senior Data Scientist
+couchdb,1,2221,0.00045,India,Senior Data Scientist
+dart,1,2221,0.00045,India,Senior Data Scientist
+ionic,1,2221,0.00045,India,Senior Data Scientist
+planner,1,2221,0.00045,India,Senior Data Scientist
+pulumi,1,2221,0.00045,India,Senior Data Scientist
+react.js,1,2221,0.00045,India,Senior Data Scientist
+smartsheet,1,2221,0.00045,India,Senior Data Scientist
+solidity,1,2221,0.00045,India,Senior Data Scientist
+svn,1,2221,0.00045,India,Senior Data Scientist
+twilio,1,2221,0.00045,India,Senior Data Scientist
+vmware,1,2221,0.00045,India,Senior Data Scientist
+vue.js,1,2221,0.00045,India,Senior Data Scientist
+wire,1,2221,0.00045,India,Senior Data Scientist
+yarn,1,2221,0.00045,India,Senior Data Scientist
+sql,886,1659,0.53406,India,Software Engineer
+python,754,1659,0.45449,India,Software Engineer
+aws,505,1659,0.30440,India,Software Engineer
+java,445,1659,0.26823,India,Software Engineer
+spark,381,1659,0.22966,India,Software Engineer
+azure,355,1659,0.21398,India,Software Engineer
+kafka,249,1659,0.15009,India,Software Engineer
+oracle,217,1659,0.13080,India,Software Engineer
+tableau,216,1659,0.13020,India,Software Engineer
+hadoop,207,1659,0.12477,India,Software Engineer
+kubernetes,198,1659,0.11935,India,Software Engineer
+scala,193,1659,0.11634,India,Software Engineer
+snowflake,190,1659,0.11453,India,Software Engineer
+excel,188,1659,0.11332,India,Software Engineer
+nosql,187,1659,0.11272,India,Software Engineer
+git,178,1659,0.10729,India,Software Engineer
+docker,173,1659,0.10428,India,Software Engineer
+javascript,170,1659,0.10247,India,Software Engineer
+gcp,164,1659,0.09885,India,Software Engineer
+mongodb,160,1659,0.09644,India,Software Engineer
+power bi,160,1659,0.09644,India,Software Engineer
+sql server,139,1659,0.08379,India,Software Engineer
+linux,133,1659,0.08017,India,Software Engineer
+databricks,125,1659,0.07535,India,Software Engineer
+jenkins,122,1659,0.07354,India,Software Engineer
+go,112,1659,0.06751,India,Software Engineer
+shell,103,1659,0.06209,India,Software Engineer
+react,101,1659,0.06088,India,Software Engineer
+flow,99,1659,0.05967,India,Software Engineer
+redshift,98,1659,0.05907,India,Software Engineer
+terraform,97,1659,0.05847,India,Software Engineer
+airflow,96,1659,0.05787,India,Software Engineer
+jira,96,1659,0.05787,India,Software Engineer
+mysql,92,1659,0.05546,India,Software Engineer
+github,91,1659,0.05485,India,Software Engineer
+pyspark,91,1659,0.05485,India,Software Engineer
+c++,87,1659,0.05244,India,Software Engineer
+spring,86,1659,0.05184,India,Software Engineer
+unix,85,1659,0.05124,India,Software Engineer
+c#,83,1659,0.05003,India,Software Engineer
+r,76,1659,0.04581,India,Software Engineer
+windows,70,1659,0.04219,India,Software Engineer
+angular,68,1659,0.04099,India,Software Engineer
+ruby,68,1659,0.04099,India,Software Engineer
+postgresql,65,1659,0.03918,India,Software Engineer
+css,60,1659,0.03617,India,Software Engineer
+sap,59,1659,0.03556,India,Software Engineer
+html,58,1659,0.03496,India,Software Engineer
+dax,55,1659,0.03315,India,Software Engineer
+tensorflow,54,1659,0.03255,India,Software Engineer
+ssis,51,1659,0.03074,India,Software Engineer
+typescript,51,1659,0.03074,India,Software Engineer
+sas,50,1659,0.03014,India,Software Engineer
+cassandra,47,1659,0.02833,India,Software Engineer
+golang,47,1659,0.02833,India,Software Engineer
+c,46,1659,0.02773,India,Software Engineer
+ansible,44,1659,0.02652,India,Software Engineer
+pandas,44,1659,0.02652,India,Software Engineer
+splunk,41,1659,0.02471,India,Software Engineer
+bigquery,39,1659,0.02351,India,Software Engineer
+confluence,37,1659,0.02230,India,Software Engineer
+powershell,37,1659,0.02230,India,Software Engineer
+gitlab,36,1659,0.02170,India,Software Engineer
+pytorch,36,1659,0.02170,India,Software Engineer
+word,36,1659,0.02170,India,Software Engineer
+dynamodb,34,1659,0.02049,India,Software Engineer
+redis,34,1659,0.02049,India,Software Engineer
+bash,32,1659,0.01929,India,Software Engineer
+numpy,32,1659,0.01929,India,Software Engineer
+django,31,1659,0.01869,India,Software Engineer
+flask,30,1659,0.01808,India,Software Engineer
+looker,30,1659,0.01808,India,Software Engineer
+mongo,30,1659,0.01808,India,Software Engineer
+elasticsearch,29,1659,0.01748,India,Software Engineer
+kotlin,29,1659,0.01748,India,Software Engineer
+outlook,29,1659,0.01748,India,Software Engineer
+powerpoint,29,1659,0.01748,India,Software Engineer
+selenium,26,1659,0.01567,India,Software Engineer
+node.js,25,1659,0.01507,India,Software Engineer
+ssrs,25,1659,0.01507,India,Software Engineer
+t-sql,25,1659,0.01507,India,Software Engineer
+bitbucket,24,1659,0.01447,India,Software Engineer
+db2,24,1659,0.01447,India,Software Engineer
+qlik,24,1659,0.01447,India,Software Engineer
+perl,23,1659,0.01386,India,Software Engineer
+scikit-learn,23,1659,0.01386,India,Software Engineer
+vmware,23,1659,0.01386,India,Software Engineer
+asp.net,22,1659,0.01326,India,Software Engineer
+express,21,1659,0.01266,India,Software Engineer
+graphql,21,1659,0.01266,India,Software Engineer
+node,20,1659,0.01206,India,Software Engineer
+jquery,19,1659,0.01145,India,Software Engineer
+sharepoint,18,1659,0.01085,India,Software Engineer
+php,16,1659,0.00964,India,Software Engineer
+firebase,14,1659,0.00844,India,Software Engineer
+microstrategy,14,1659,0.00844,India,Software Engineer
+react.js,14,1659,0.00844,India,Software Engineer
+yarn,14,1659,0.00844,India,Software Engineer
+alteryx,13,1659,0.00784,India,Software Engineer
+groovy,13,1659,0.00784,India,Software Engineer
+atlassian,12,1659,0.00723,India,Software Engineer
+gdpr,12,1659,0.00723,India,Software Engineer
+svn,12,1659,0.00723,India,Software Engineer
+unify,12,1659,0.00723,India,Software Engineer
+chef,11,1659,0.00663,India,Software Engineer
+puppet,11,1659,0.00663,India,Software Engineer
+zoom,11,1659,0.00663,India,Software Engineer
+jupyter,10,1659,0.00603,India,Software Engineer
+matplotlib,10,1659,0.00603,India,Software Engineer
+slack,10,1659,0.00603,India,Software Engineer
+visio,10,1659,0.00603,India,Software Engineer
+aurora,9,1659,0.00542,India,Software Engineer
+keras,9,1659,0.00542,India,Software Engineer
+matlab,9,1659,0.00542,India,Software Engineer
+vue.js,9,1659,0.00542,India,Software Engineer
+asp.net core,8,1659,0.00482,India,Software Engineer
+fastapi,8,1659,0.00482,India,Software Engineer
+flutter,8,1659,0.00482,India,Software Engineer
+no-sql,8,1659,0.00482,India,Software Engineer
+opencv,8,1659,0.00482,India,Software Engineer
+planner,8,1659,0.00482,India,Software Engineer
+ms access,7,1659,0.00422,India,Software Engineer
+neo4j,7,1659,0.00422,India,Software Engineer
+ruby on rails,7,1659,0.00422,India,Software Engineer
+swift,7,1659,0.00422,India,Software Engineer
+angular.js,6,1659,0.00362,India,Software Engineer
+ionic,6,1659,0.00362,India,Software Engineer
+nltk,6,1659,0.00362,India,Software Engineer
+openstack,6,1659,0.00362,India,Software Engineer
+sass,6,1659,0.00362,India,Software Engineer
+sheets,6,1659,0.00362,India,Software Engineer
+vba,6,1659,0.00362,India,Software Engineer
+vue,6,1659,0.00362,India,Software Engineer
+datarobot,5,1659,0.00301,India,Software Engineer
+plotly,5,1659,0.00301,India,Software Engineer
+ggplot2,4,1659,0.00241,India,Software Engineer
+macos,4,1659,0.00241,India,Software Engineer
+notion,4,1659,0.00241,India,Software Engineer
+npm,4,1659,0.00241,India,Software Engineer
+rust,4,1659,0.00241,India,Software Engineer
+twilio,4,1659,0.00241,India,Software Engineer
+centos,3,1659,0.00181,India,Software Engineer
+cobol,3,1659,0.00181,India,Software Engineer
+cognos,3,1659,0.00181,India,Software Engineer
+couchbase,3,1659,0.00181,India,Software Engineer
+mariadb,3,1659,0.00181,India,Software Engineer
+seaborn,3,1659,0.00181,India,Software Engineer
+terminal,3,1659,0.00181,India,Software Engineer
+wire,3,1659,0.00181,India,Software Engineer
+clojure,2,1659,0.00121,India,Software Engineer
+dplyr,2,1659,0.00121,India,Software Engineer
+drupal,2,1659,0.00121,India,Software Engineer
+elixir,2,1659,0.00121,India,Software Engineer
+fastify,2,1659,0.00121,India,Software Engineer
+ibm cloud,2,1659,0.00121,India,Software Engineer
+mxnet,2,1659,0.00121,India,Software Engineer
+next.js,2,1659,0.00121,India,Software Engineer
+objective-c,2,1659,0.00121,India,Software Engineer
+phoenix,2,1659,0.00121,India,Software Engineer
+pulumi,2,1659,0.00121,India,Software Engineer
+qt,2,1659,0.00121,India,Software Engineer
+spss,2,1659,0.00121,India,Software Engineer
+sqlite,2,1659,0.00121,India,Software Engineer
+theano,2,1659,0.00121,India,Software Engineer
+tidyr,2,1659,0.00121,India,Software Engineer
+xamarin,2,1659,0.00121,India,Software Engineer
+asana,1,1659,0.00060,India,Software Engineer
+codecommit,1,1659,0.00060,India,Software Engineer
+cordova,1,1659,0.00060,India,Software Engineer
+crystal,1,1659,0.00060,India,Software Engineer
+heroku,1,1659,0.00060,India,Software Engineer
+hugging face,1,1659,0.00060,India,Software Engineer
+julia,1,1659,0.00060,India,Software Engineer
+laravel,1,1659,0.00060,India,Software Engineer
+lua,1,1659,0.00060,India,Software Engineer
+microsoft teams,1,1659,0.00060,India,Software Engineer
+nuxt.js,1,1659,0.00060,India,Software Engineer
+redhat,1,1659,0.00060,India,Software Engineer
+rshiny,1,1659,0.00060,India,Software Engineer
+solidity,1,1659,0.00060,India,Software Engineer
+spreadsheet,1,1659,0.00060,India,Software Engineer
+svelte,1,1659,0.00060,India,Software Engineer
+symfony,1,1659,0.00060,India,Software Engineer
+symphony,1,1659,0.00060,India,Software Engineer
+tidyverse,1,1659,0.00060,India,Software Engineer
+unity,1,1659,0.00060,India,Software Engineer
+vb.net,1,1659,0.00060,India,Software Engineer
+visual basic,1,1659,0.00060,India,Software Engineer
+workfront,1,1659,0.00060,India,Software Engineer
+wrike,1,1659,0.00060,India,Software Engineer
+sql,3802,6766,0.56193,United States,Business Analyst
+excel,3455,6766,0.51064,United States,Business Analyst
+tableau,2387,6766,0.35279,United States,Business Analyst
+power bi,1638,6766,0.24209,United States,Business Analyst
+python,1499,6766,0.22155,United States,Business Analyst
+sas,1230,6766,0.18179,United States,Business Analyst
+powerpoint,1148,6766,0.16967,United States,Business Analyst
+r,1009,6766,0.14913,United States,Business Analyst
+word,1005,6766,0.14854,United States,Business Analyst
+oracle,543,6766,0.08025,United States,Business Analyst
+flow,530,6766,0.07833,United States,Business Analyst
+sap,520,6766,0.07685,United States,Business Analyst
+sql server,467,6766,0.06902,United States,Business Analyst
+azure,389,6766,0.05749,United States,Business Analyst
+go,364,6766,0.05380,United States,Business Analyst
+snowflake,362,6766,0.05350,United States,Business Analyst
+visio,346,6766,0.05114,United States,Business Analyst
+outlook,337,6766,0.04981,United States,Business Analyst
+jira,334,6766,0.04936,United States,Business Analyst
+sharepoint,309,6766,0.04567,United States,Business Analyst
+alteryx,281,6766,0.04153,United States,Business Analyst
+aws,276,6766,0.04079,United States,Business Analyst
+ssrs,236,6766,0.03488,United States,Business Analyst
+looker,233,6766,0.03444,United States,Business Analyst
+qlik,207,6766,0.03059,United States,Business Analyst
+vba,193,6766,0.02852,United States,Business Analyst
+dax,188,6766,0.02779,United States,Business Analyst
+ssis,183,6766,0.02705,United States,Business Analyst
+hadoop,175,6766,0.02586,United States,Business Analyst
+microstrategy,163,6766,0.02409,United States,Business Analyst
+c,158,6766,0.02335,United States,Business Analyst
+spreadsheet,134,6766,0.01980,United States,Business Analyst
+spss,134,6766,0.01980,United States,Business Analyst
+redshift,132,6766,0.01951,United States,Business Analyst
+java,130,6766,0.01921,United States,Business Analyst
+cognos,128,6766,0.01892,United States,Business Analyst
+confluence,117,6766,0.01729,United States,Business Analyst
+sheets,117,6766,0.01729,United States,Business Analyst
+phoenix,115,6766,0.01700,United States,Business Analyst
+spark,113,6766,0.01670,United States,Business Analyst
+javascript,101,6766,0.01493,United States,Business Analyst
+bigquery,93,6766,0.01375,United States,Business Analyst
+databricks,90,6766,0.01330,United States,Business Analyst
+windows,82,6766,0.01212,United States,Business Analyst
+mysql,81,6766,0.01197,United States,Business Analyst
+nosql,81,6766,0.01197,United States,Business Analyst
+gcp,80,6766,0.01182,United States,Business Analyst
+ms access,80,6766,0.01182,United States,Business Analyst
+t-sql,77,6766,0.01138,United States,Business Analyst
+express,71,6766,0.01049,United States,Business Analyst
+db2,65,6766,0.00961,United States,Business Analyst
+crystal,63,6766,0.00931,United States,Business Analyst
+html,62,6766,0.00916,United States,Business Analyst
+mongodb,52,6766,0.00769,United States,Business Analyst
+c#,50,6766,0.00739,United States,Business Analyst
+visual basic,42,6766,0.00621,United States,Business Analyst
+airflow,39,6766,0.00576,United States,Business Analyst
+c++,39,6766,0.00576,United States,Business Analyst
+matlab,37,6766,0.00547,United States,Business Analyst
+zoom,37,6766,0.00547,United States,Business Analyst
+linux,36,6766,0.00532,United States,Business Analyst
+scala,36,6766,0.00532,United States,Business Analyst
+smartsheet,36,6766,0.00532,United States,Business Analyst
+terminal,36,6766,0.00532,United States,Business Analyst
+css,33,6766,0.00488,United States,Business Analyst
+swift,33,6766,0.00488,United States,Business Analyst
+git,31,6766,0.00458,United States,Business Analyst
+spring,30,6766,0.00443,United States,Business Analyst
+github,27,6766,0.00399,United States,Business Analyst
+unix,27,6766,0.00399,United States,Business Analyst
+shell,26,6766,0.00384,United States,Business Analyst
+planner,25,6766,0.00369,United States,Business Analyst
+powershell,21,6766,0.00310,United States,Business Analyst
+pyspark,21,6766,0.00310,United States,Business Analyst
+pandas,20,6766,0.00296,United States,Business Analyst
+postgresql,20,6766,0.00296,United States,Business Analyst
+splunk,20,6766,0.00296,United States,Business Analyst
+wire,20,6766,0.00296,United States,Business Analyst
+assembly,18,6766,0.00266,United States,Business Analyst
+tensorflow,17,6766,0.00251,United States,Business Analyst
+kafka,16,6766,0.00236,United States,Business Analyst
+react,16,6766,0.00236,United States,Business Analyst
+gdpr,15,6766,0.00222,United States,Business Analyst
+perl,15,6766,0.00222,United States,Business Analyst
+php,15,6766,0.00222,United States,Business Analyst
+slack,15,6766,0.00222,United States,Business Analyst
+jenkins,14,6766,0.00207,United States,Business Analyst
+microsoft teams,14,6766,0.00207,United States,Business Analyst
+numpy,14,6766,0.00207,United States,Business Analyst
+asana,13,6766,0.00192,United States,Business Analyst
+jupyter,13,6766,0.00192,United States,Business Analyst
+matplotlib,13,6766,0.00192,United States,Business Analyst
+atlassian,12,6766,0.00177,United States,Business Analyst
+aurora,11,6766,0.00163,United States,Business Analyst
+cassandra,11,6766,0.00163,United States,Business Analyst
+pytorch,11,6766,0.00163,United States,Business Analyst
+scikit-learn,11,6766,0.00163,United States,Business Analyst
+selenium,11,6766,0.00163,United States,Business Analyst
+angular,10,6766,0.00148,United States,Business Analyst
+unify,9,6766,0.00133,United States,Business Analyst
+webex,9,6766,0.00133,United States,Business Analyst
+plotly,8,6766,0.00118,United States,Business Analyst
+ruby,8,6766,0.00118,United States,Business Analyst
+chef,7,6766,0.00103,United States,Business Analyst
+cobol,7,6766,0.00103,United States,Business Analyst
+julia,7,6766,0.00103,United States,Business Analyst
+seaborn,7,6766,0.00103,United States,Business Analyst
+trello,7,6766,0.00103,United States,Business Analyst
+unity,7,6766,0.00103,United States,Business Analyst
+vmware,7,6766,0.00103,United States,Business Analyst
+bash,6,6766,0.00089,United States,Business Analyst
+docker,6,6766,0.00089,United States,Business Analyst
+gitlab,6,6766,0.00089,United States,Business Analyst
+jquery,5,6766,0.00074,United States,Business Analyst
+no-sql,5,6766,0.00074,United States,Business Analyst
+terraform,5,6766,0.00074,United States,Business Analyst
+vb.net,5,6766,0.00074,United States,Business Analyst
+airtable,4,6766,0.00059,United States,Business Analyst
+asp.net,4,6766,0.00059,United States,Business Analyst
+elasticsearch,4,6766,0.00059,United States,Business Analyst
+firebase,4,6766,0.00059,United States,Business Analyst
+notion,4,6766,0.00059,United States,Business Analyst
+svn,4,6766,0.00059,United States,Business Analyst
+symphony,4,6766,0.00059,United States,Business Analyst
+watson,4,6766,0.00059,United States,Business Analyst
+workfront,4,6766,0.00059,United States,Business Analyst
+ansible,3,6766,0.00044,United States,Business Analyst
+django,3,6766,0.00044,United States,Business Analyst
+electron,3,6766,0.00044,United States,Business Analyst
+flask,3,6766,0.00044,United States,Business Analyst
+macos,3,6766,0.00044,United States,Business Analyst
+mongo,3,6766,0.00044,United States,Business Analyst
+openstack,3,6766,0.00044,United States,Business Analyst
+redis,3,6766,0.00044,United States,Business Analyst
+sass,3,6766,0.00044,United States,Business Analyst
+apl,2,6766,0.00030,United States,Business Analyst
+bitbucket,2,6766,0.00030,United States,Business Analyst
+delphi,2,6766,0.00030,United States,Business Analyst
+drupal,2,6766,0.00030,United States,Business Analyst
+keras,2,6766,0.00030,United States,Business Analyst
+kubernetes,2,6766,0.00030,United States,Business Analyst
+node,2,6766,0.00030,United States,Business Analyst
+node.js,2,6766,0.00030,United States,Business Analyst
+solidity,2,6766,0.00030,United States,Business Analyst
+typescript,2,6766,0.00030,United States,Business Analyst
+arch,1,6766,0.00015,United States,Business Analyst
+colocation,1,6766,0.00015,United States,Business Analyst
+cordova,1,6766,0.00015,United States,Business Analyst
+dart,1,6766,0.00015,United States,Business Analyst
+dplyr,1,6766,0.00015,United States,Business Analyst
+dynamodb,1,6766,0.00015,United States,Business Analyst
+ggplot2,1,6766,0.00015,United States,Business Analyst
+graphql,1,6766,0.00015,United States,Business Analyst
+groovy,1,6766,0.00015,United States,Business Analyst
+haskell,1,6766,0.00015,United States,Business Analyst
+heroku,1,6766,0.00015,United States,Business Analyst
+monday.com,1,6766,0.00015,United States,Business Analyst
+play framework,1,6766,0.00015,United States,Business Analyst
+react.js,1,6766,0.00015,United States,Business Analyst
+redhat,1,6766,0.00015,United States,Business Analyst
+rshiny,1,6766,0.00015,United States,Business Analyst
+rust,1,6766,0.00015,United States,Business Analyst
+sqlite,1,6766,0.00015,United States,Business Analyst
+sqlserver,1,6766,0.00015,United States,Business Analyst
+theano,1,6766,0.00015,United States,Business Analyst
+vue.js,1,6766,0.00015,United States,Business Analyst
+wrike,1,6766,0.00015,United States,Business Analyst
+sql,162,382,0.42408,United States,Cloud Engineer
+python,147,382,0.38482,United States,Cloud Engineer
+aws,121,382,0.31675,United States,Cloud Engineer
+excel,87,382,0.22775,United States,Cloud Engineer
+azure,69,382,0.18063,United States,Cloud Engineer
+databricks,55,382,0.14398,United States,Cloud Engineer
+snowflake,54,382,0.14136,United States,Cloud Engineer
+kafka,50,382,0.13089,United States,Cloud Engineer
+r,49,382,0.12827,United States,Cloud Engineer
+spark,48,382,0.12565,United States,Cloud Engineer
+tableau,48,382,0.12565,United States,Cloud Engineer
+word,48,382,0.12565,United States,Cloud Engineer
+terraform,42,382,0.10995,United States,Cloud Engineer
+redshift,39,382,0.10209,United States,Cloud Engineer
+mongodb,38,382,0.09948,United States,Cloud Engineer
+flow,37,382,0.09686,United States,Cloud Engineer
+powerpoint,36,382,0.09424,United States,Cloud Engineer
+go,35,382,0.09162,United States,Cloud Engineer
+java,35,382,0.09162,United States,Cloud Engineer
+jenkins,35,382,0.09162,United States,Cloud Engineer
+oracle,33,382,0.08639,United States,Cloud Engineer
+gcp,32,382,0.08377,United States,Cloud Engineer
+sharepoint,31,382,0.08115,United States,Cloud Engineer
+power bi,30,382,0.07853,United States,Cloud Engineer
+airflow,29,382,0.07592,United States,Cloud Engineer
+javascript,27,382,0.07068,United States,Cloud Engineer
+windows,26,382,0.06806,United States,Cloud Engineer
+scala,25,382,0.06545,United States,Cloud Engineer
+docker,24,382,0.06283,United States,Cloud Engineer
+linux,24,382,0.06283,United States,Cloud Engineer
+github,23,382,0.06021,United States,Cloud Engineer
+dynamodb,22,382,0.05759,United States,Cloud Engineer
+bigquery,21,382,0.05497,United States,Cloud Engineer
+kubernetes,21,382,0.05497,United States,Cloud Engineer
+git,20,382,0.05236,United States,Cloud Engineer
+hadoop,20,382,0.05236,United States,Cloud Engineer
+jira,20,382,0.05236,United States,Cloud Engineer
+shell,20,382,0.05236,United States,Cloud Engineer
+elasticsearch,19,382,0.04974,United States,Cloud Engineer
+unix,19,382,0.04974,United States,Cloud Engineer
+sas,18,382,0.04712,United States,Cloud Engineer
+nosql,16,382,0.04188,United States,Cloud Engineer
+pyspark,16,382,0.04188,United States,Cloud Engineer
+confluence,12,382,0.03141,United States,Cloud Engineer
+looker,12,382,0.03141,United States,Cloud Engineer
+sap,12,382,0.03141,United States,Cloud Engineer
+ansible,11,382,0.02880,United States,Cloud Engineer
+sheets,11,382,0.02880,United States,Cloud Engineer
+c++,10,382,0.02618,United States,Cloud Engineer
+outlook,10,382,0.02618,United States,Cloud Engineer
+sql server,10,382,0.02618,United States,Cloud Engineer
+visio,10,382,0.02618,United States,Cloud Engineer
+bash,9,382,0.02356,United States,Cloud Engineer
+c,8,382,0.02094,United States,Cloud Engineer
+chef,8,382,0.02094,United States,Cloud Engineer
+html,8,382,0.02094,United States,Cloud Engineer
+neo4j,8,382,0.02094,United States,Cloud Engineer
+bitbucket,7,382,0.01832,United States,Cloud Engineer
+matlab,7,382,0.01832,United States,Cloud Engineer
+pytorch,7,382,0.01832,United States,Cloud Engineer
+splunk,7,382,0.01832,United States,Cloud Engineer
+tensorflow,7,382,0.01832,United States,Cloud Engineer
+cassandra,6,382,0.01571,United States,Cloud Engineer
+express,6,382,0.01571,United States,Cloud Engineer
+gdpr,6,382,0.01571,United States,Cloud Engineer
+perl,6,382,0.01571,United States,Cloud Engineer
+qlik,6,382,0.01571,United States,Cloud Engineer
+ruby,6,382,0.01571,United States,Cloud Engineer
+c#,5,382,0.01309,United States,Cloud Engineer
+css,5,382,0.01309,United States,Cloud Engineer
+pandas,5,382,0.01309,United States,Cloud Engineer
+postgresql,5,382,0.01309,United States,Cloud Engineer
+powershell,5,382,0.01309,United States,Cloud Engineer
+puppet,5,382,0.01309,United States,Cloud Engineer
+react,5,382,0.01309,United States,Cloud Engineer
+t-sql,5,382,0.01309,United States,Cloud Engineer
+alteryx,4,382,0.01047,United States,Cloud Engineer
+cognos,4,382,0.01047,United States,Cloud Engineer
+jupyter,4,382,0.01047,United States,Cloud Engineer
+mysql,4,382,0.01047,United States,Cloud Engineer
+ssis,4,382,0.01047,United States,Cloud Engineer
+assembly,3,382,0.00785,United States,Cloud Engineer
+atlassian,3,382,0.00785,United States,Cloud Engineer
+aurora,3,382,0.00785,United States,Cloud Engineer
+gitlab,3,382,0.00785,United States,Cloud Engineer
+golang,3,382,0.00785,United States,Cloud Engineer
+microstrategy,3,382,0.00785,United States,Cloud Engineer
+numpy,3,382,0.00785,United States,Cloud Engineer
+phoenix,3,382,0.00785,United States,Cloud Engineer
+scikit-learn,3,382,0.00785,United States,Cloud Engineer
+spreadsheet,3,382,0.00785,United States,Cloud Engineer
+spring,3,382,0.00785,United States,Cloud Engineer
+terminal,3,382,0.00785,United States,Cloud Engineer
+ubuntu,3,382,0.00785,United States,Cloud Engineer
+vmware,3,382,0.00785,United States,Cloud Engineer
+angular,2,382,0.00524,United States,Cloud Engineer
+db2,2,382,0.00524,United States,Cloud Engineer
+flask,2,382,0.00524,United States,Cloud Engineer
+microsoft teams,2,382,0.00524,United States,Cloud Engineer
+node,2,382,0.00524,United States,Cloud Engineer
+redhat,2,382,0.00524,United States,Cloud Engineer
+redis,2,382,0.00524,United States,Cloud Engineer
+rust,2,382,0.00524,United States,Cloud Engineer
+slack,2,382,0.00524,United States,Cloud Engineer
+spss,2,382,0.00524,United States,Cloud Engineer
+unify,2,382,0.00524,United States,Cloud Engineer
+unity,2,382,0.00524,United States,Cloud Engineer
+vba,2,382,0.00524,United States,Cloud Engineer
+yarn,2,382,0.00524,United States,Cloud Engineer
+apl,1,382,0.00262,United States,Cloud Engineer
+colocation,1,382,0.00262,United States,Cloud Engineer
+couchbase,1,382,0.00262,United States,Cloud Engineer
+crystal,1,382,0.00262,United States,Cloud Engineer
+f#,1,382,0.00262,United States,Cloud Engineer
+fastapi,1,382,0.00262,United States,Cloud Engineer
+groovy,1,382,0.00262,United States,Cloud Engineer
+heroku,1,382,0.00262,United States,Cloud Engineer
+ibm cloud,1,382,0.00262,United States,Cloud Engineer
+keras,1,382,0.00262,United States,Cloud Engineer
+kotlin,1,382,0.00262,United States,Cloud Engineer
+macos,1,382,0.00262,United States,Cloud Engineer
+mongo,1,382,0.00262,United States,Cloud Engineer
+ms access,1,382,0.00262,United States,Cloud Engineer
+mxnet,1,382,0.00262,United States,Cloud Engineer
+nltk,1,382,0.00262,United States,Cloud Engineer
+no-sql,1,382,0.00262,United States,Cloud Engineer
+node.js,1,382,0.00262,United States,Cloud Engineer
+openstack,1,382,0.00262,United States,Cloud Engineer
+php,1,382,0.00262,United States,Cloud Engineer
+planner,1,382,0.00262,United States,Cloud Engineer
+selenium,1,382,0.00262,United States,Cloud Engineer
+ssrs,1,382,0.00262,United States,Cloud Engineer
+webex,1,382,0.00262,United States,Cloud Engineer
+wrike,1,382,0.00262,United States,Cloud Engineer
+zoom,1,382,0.00262,United States,Cloud Engineer
+sql,35297,58807,0.60022,United States,Data Analyst
+excel,28113,58807,0.47806,United States,Data Analyst
+tableau,19749,58807,0.33583,United States,Data Analyst
+python,18888,58807,0.32119,United States,Data Analyst
+sas,13608,58807,0.23140,United States,Data Analyst
+r,11956,58807,0.20331,United States,Data Analyst
+power bi,11898,58807,0.20232,United States,Data Analyst
+word,7828,58807,0.13311,United States,Data Analyst
+powerpoint,7336,58807,0.12475,United States,Data Analyst
+oracle,5254,58807,0.08934,United States,Data Analyst
+sql server,4099,58807,0.06970,United States,Data Analyst
+flow,3753,58807,0.06382,United States,Data Analyst
+aws,3398,58807,0.05778,United States,Data Analyst
+sap,3378,58807,0.05744,United States,Data Analyst
+go,3237,58807,0.05504,United States,Data Analyst
+snowflake,2968,58807,0.05047,United States,Data Analyst
+azure,2953,58807,0.05022,United States,Data Analyst
+outlook,2519,58807,0.04284,United States,Data Analyst
+sharepoint,2394,58807,0.04071,United States,Data Analyst
+spss,2313,58807,0.03933,United States,Data Analyst
+jira,2191,58807,0.03726,United States,Data Analyst
+alteryx,2100,58807,0.03571,United States,Data Analyst
+vba,1993,58807,0.03389,United States,Data Analyst
+java,1961,58807,0.03335,United States,Data Analyst
+looker,1906,58807,0.03241,United States,Data Analyst
+javascript,1893,58807,0.03219,United States,Data Analyst
+hadoop,1580,58807,0.02687,United States,Data Analyst
+visio,1532,58807,0.02605,United States,Data Analyst
+ssrs,1450,58807,0.02466,United States,Data Analyst
+qlik,1422,58807,0.02418,United States,Data Analyst
+c,1419,58807,0.02413,United States,Data Analyst
+spark,1402,58807,0.02384,United States,Data Analyst
+spreadsheet,1260,58807,0.02143,United States,Data Analyst
+ssis,1258,58807,0.02139,United States,Data Analyst
+sheets,1245,58807,0.02117,United States,Data Analyst
+cognos,1193,58807,0.02029,United States,Data Analyst
+mysql,1056,58807,0.01796,United States,Data Analyst
+ms access,1040,58807,0.01768,United States,Data Analyst
+databricks,935,58807,0.01590,United States,Data Analyst
+windows,929,58807,0.01580,United States,Data Analyst
+crystal,875,58807,0.01488,United States,Data Analyst
+redshift,870,58807,0.01479,United States,Data Analyst
+nosql,859,58807,0.01461,United States,Data Analyst
+matlab,858,58807,0.01459,United States,Data Analyst
+c++,853,58807,0.01451,United States,Data Analyst
+dax,786,58807,0.01337,United States,Data Analyst
+git,784,58807,0.01333,United States,Data Analyst
+gcp,724,58807,0.01231,United States,Data Analyst
+db2,721,58807,0.01226,United States,Data Analyst
+c#,699,58807,0.01189,United States,Data Analyst
+confluence,698,58807,0.01187,United States,Data Analyst
+linux,668,58807,0.01136,United States,Data Analyst
+t-sql,668,58807,0.01136,United States,Data Analyst
+pandas,660,58807,0.01122,United States,Data Analyst
+html,656,58807,0.01116,United States,Data Analyst
+microstrategy,641,58807,0.01090,United States,Data Analyst
+unix,638,58807,0.01085,United States,Data Analyst
+bigquery,625,58807,0.01063,United States,Data Analyst
+visual basic,615,58807,0.01046,United States,Data Analyst
+express,570,58807,0.00969,United States,Data Analyst
+spring,544,58807,0.00925,United States,Data Analyst
+scala,543,58807,0.00923,United States,Data Analyst
+mongodb,510,58807,0.00867,United States,Data Analyst
+github,499,58807,0.00849,United States,Data Analyst
+postgresql,481,58807,0.00818,United States,Data Analyst
+shell,453,58807,0.00770,United States,Data Analyst
+splunk,419,58807,0.00713,United States,Data Analyst
+pyspark,404,58807,0.00687,United States,Data Analyst
+powershell,396,58807,0.00673,United States,Data Analyst
+airflow,395,58807,0.00672,United States,Data Analyst
+numpy,370,58807,0.00629,United States,Data Analyst
+css,364,58807,0.00619,United States,Data Analyst
+ruby,326,58807,0.00554,United States,Data Analyst
+docker,317,58807,0.00539,United States,Data Analyst
+terminal,316,58807,0.00537,United States,Data Analyst
+perl,313,58807,0.00532,United States,Data Analyst
+php,297,58807,0.00505,United States,Data Analyst
+kafka,296,58807,0.00503,United States,Data Analyst
+jenkins,292,58807,0.00497,United States,Data Analyst
+assembly,286,58807,0.00486,United States,Data Analyst
+jupyter,280,58807,0.00476,United States,Data Analyst
+gdpr,264,58807,0.00449,United States,Data Analyst
+matplotlib,262,58807,0.00446,United States,Data Analyst
+react,262,58807,0.00446,United States,Data Analyst
+tensorflow,241,58807,0.00410,United States,Data Analyst
+phoenix,231,58807,0.00393,United States,Data Analyst
+smartsheet,229,58807,0.00389,United States,Data Analyst
+zoom,218,58807,0.00371,United States,Data Analyst
+bash,202,58807,0.00343,United States,Data Analyst
+plotly,201,58807,0.00342,United States,Data Analyst
+microsoft teams,169,58807,0.00287,United States,Data Analyst
+scikit-learn,166,58807,0.00282,United States,Data Analyst
+kubernetes,139,58807,0.00236,United States,Data Analyst
+planner,138,58807,0.00235,United States,Data Analyst
+angular,137,58807,0.00233,United States,Data Analyst
+atlassian,137,58807,0.00233,United States,Data Analyst
+slack,129,58807,0.00219,United States,Data Analyst
+macos,123,58807,0.00209,United States,Data Analyst
+seaborn,123,58807,0.00209,United States,Data Analyst
+pytorch,112,58807,0.00190,United States,Data Analyst
+aurora,111,58807,0.00189,United States,Data Analyst
+flask,110,58807,0.00187,United States,Data Analyst
+mongo,106,58807,0.00180,United States,Data Analyst
+bitbucket,102,58807,0.00173,United States,Data Analyst
+unify,102,58807,0.00173,United States,Data Analyst
+gitlab,101,58807,0.00172,United States,Data Analyst
+neo4j,89,58807,0.00151,United States,Data Analyst
+asana,88,58807,0.00150,United States,Data Analyst
+cassandra,88,58807,0.00150,United States,Data Analyst
+asp.net,87,58807,0.00148,United States,Data Analyst
+swift,86,58807,0.00146,United States,Data Analyst
+cobol,83,58807,0.00141,United States,Data Analyst
+jquery,76,58807,0.00129,United States,Data Analyst
+notion,74,58807,0.00126,United States,Data Analyst
+ibm cloud,72,58807,0.00122,United States,Data Analyst
+django,71,58807,0.00121,United States,Data Analyst
+julia,67,58807,0.00114,United States,Data Analyst
+wire,66,58807,0.00112,United States,Data Analyst
+dynamodb,65,58807,0.00111,United States,Data Analyst
+unity,64,58807,0.00109,United States,Data Analyst
+elasticsearch,62,58807,0.00105,United States,Data Analyst
+webex,58,58807,0.00099,United States,Data Analyst
+vb.net,57,58807,0.00097,United States,Data Analyst
+vmware,55,58807,0.00094,United States,Data Analyst
+firebase,54,58807,0.00092,United States,Data Analyst
+ggplot2,54,58807,0.00092,United States,Data Analyst
+selenium,53,58807,0.00090,United States,Data Analyst
+node,52,58807,0.00088,United States,Data Analyst
+apl,50,58807,0.00085,United States,Data Analyst
+ansible,48,58807,0.00082,United States,Data Analyst
+keras,44,58807,0.00075,United States,Data Analyst
+watson,44,58807,0.00075,United States,Data Analyst
+no-sql,43,58807,0.00073,United States,Data Analyst
+terraform,43,58807,0.00073,United States,Data Analyst
+airtable,36,58807,0.00061,United States,Data Analyst
+rshiny,36,58807,0.00061,United States,Data Analyst
+node.js,35,58807,0.00060,United States,Data Analyst
+vue,33,58807,0.00056,United States,Data Analyst
+sqlite,30,58807,0.00051,United States,Data Analyst
+chef,29,58807,0.00049,United States,Data Analyst
+trello,29,58807,0.00049,United States,Data Analyst
+workfront,29,58807,0.00049,United States,Data Analyst
+cordova,28,58807,0.00048,United States,Data Analyst
+mariadb,28,58807,0.00048,United States,Data Analyst
+monday.com,28,58807,0.00048,United States,Data Analyst
+tidyverse,27,58807,0.00046,United States,Data Analyst
+arch,26,58807,0.00044,United States,Data Analyst
+rust,26,58807,0.00044,United States,Data Analyst
+symphony,24,58807,0.00041,United States,Data Analyst
+dart,23,58807,0.00039,United States,Data Analyst
+golang,21,58807,0.00036,United States,Data Analyst
+graphql,21,58807,0.00036,United States,Data Analyst
+fortran,20,58807,0.00034,United States,Data Analyst
+redis,20,58807,0.00034,United States,Data Analyst
+groovy,18,58807,0.00031,United States,Data Analyst
+puppet,18,58807,0.00031,United States,Data Analyst
+typescript,18,58807,0.00031,United States,Data Analyst
+sass,16,58807,0.00027,United States,Data Analyst
+wrike,16,58807,0.00027,United States,Data Analyst
+dplyr,14,58807,0.00024,United States,Data Analyst
+delphi,13,58807,0.00022,United States,Data Analyst
+nltk,13,58807,0.00022,United States,Data Analyst
+ringcentral,13,58807,0.00022,United States,Data Analyst
+svn,12,58807,0.00020,United States,Data Analyst
+couchbase,11,58807,0.00019,United States,Data Analyst
+drupal,11,58807,0.00019,United States,Data Analyst
+solidity,11,58807,0.00019,United States,Data Analyst
+twilio,11,58807,0.00019,United States,Data Analyst
+flutter,10,58807,0.00017,United States,Data Analyst
+opencv,10,58807,0.00017,United States,Data Analyst
+play framework,10,58807,0.00017,United States,Data Analyst
+digitalocean,9,58807,0.00015,United States,Data Analyst
+powerbi,9,58807,0.00015,United States,Data Analyst
+ubuntu,9,58807,0.00015,United States,Data Analyst
+clojure,8,58807,0.00014,United States,Data Analyst
+firestore,8,58807,0.00014,United States,Data Analyst
+npm,8,58807,0.00014,United States,Data Analyst
+datarobot,7,58807,0.00012,United States,Data Analyst
+mxnet,7,58807,0.00012,United States,Data Analyst
+redhat,7,58807,0.00012,United States,Data Analyst
+electron,6,58807,0.00010,United States,Data Analyst
+sqlserver,6,58807,0.00010,United States,Data Analyst
+elixir,5,58807,0.00009,United States,Data Analyst
+heroku,5,58807,0.00009,United States,Data Analyst
+nuix,5,58807,0.00009,United States,Data Analyst
+ruby on rails,5,58807,0.00009,United States,Data Analyst
+blazor,4,58807,0.00007,United States,Data Analyst
+colocation,4,58807,0.00007,United States,Data Analyst
+erlang,4,58807,0.00007,United States,Data Analyst
+laravel,4,58807,0.00007,United States,Data Analyst
+lua,4,58807,0.00007,United States,Data Analyst
+mlr,4,58807,0.00007,United States,Data Analyst
+svelte,4,58807,0.00007,United States,Data Analyst
+unreal,4,58807,0.00007,United States,Data Analyst
+yarn,4,58807,0.00007,United States,Data Analyst
+clickup,3,58807,0.00005,United States,Data Analyst
+f#,3,58807,0.00005,United States,Data Analyst
+shogun,3,58807,0.00005,United States,Data Analyst
+tidyr,3,58807,0.00005,United States,Data Analyst
+codecommit,2,58807,0.00003,United States,Data Analyst
+hugging face,2,58807,0.00003,United States,Data Analyst
+next.js,2,58807,0.00003,United States,Data Analyst
+objective-c,2,58807,0.00003,United States,Data Analyst
+vue.js,2,58807,0.00003,United States,Data Analyst
+asp.net core,1,58807,0.00002,United States,Data Analyst
+capacitor,1,58807,0.00002,United States,Data Analyst
+chainer,1,58807,0.00002,United States,Data Analyst
+couchdb,1,58807,0.00002,United States,Data Analyst
+fastapi,1,58807,0.00002,United States,Data Analyst
+google chat,1,58807,0.00002,United States,Data Analyst
+gtx,1,58807,0.00002,United States,Data Analyst
+ionic,1,58807,0.00002,United States,Data Analyst
+kotlin,1,58807,0.00002,United States,Data Analyst
+microsoft lists,1,58807,0.00002,United States,Data Analyst
+msaccess,1,58807,0.00002,United States,Data Analyst
+openstack,1,58807,0.00002,United States,Data Analyst
+qt,1,58807,0.00002,United States,Data Analyst
+theano,1,58807,0.00002,United States,Data Analyst
+xamarin,1,58807,0.00002,United States,Data Analyst
+sql,28130,39178,0.71801,United States,Data Engineer
+python,26732,39178,0.68232,United States,Data Engineer
+aws,17677,39178,0.45120,United States,Data Engineer
+azure,13267,39178,0.33863,United States,Data Engineer
+spark,13239,39178,0.33792,United States,Data Engineer
+java,9945,39178,0.25384,United States,Data Engineer
+snowflake,9644,39178,0.24616,United States,Data Engineer
+hadoop,7493,39178,0.19126,United States,Data Engineer
+kafka,7349,39178,0.18758,United States,Data Engineer
+scala,7263,39178,0.18538,United States,Data Engineer
+databricks,6764,39178,0.17265,United States,Data Engineer
+nosql,6484,39178,0.16550,United States,Data Engineer
+redshift,6450,39178,0.16463,United States,Data Engineer
+tableau,5856,39178,0.14947,United States,Data Engineer
+airflow,5516,39178,0.14079,United States,Data Engineer
+sql server,5148,39178,0.13140,United States,Data Engineer
+oracle,4933,39178,0.12591,United States,Data Engineer
+git,4348,39178,0.11098,United States,Data Engineer
+gcp,4211,39178,0.10748,United States,Data Engineer
+pyspark,4035,39178,0.10299,United States,Data Engineer
+power bi,4008,39178,0.10230,United States,Data Engineer
+mongodb,3964,39178,0.10118,United States,Data Engineer
+r,3690,39178,0.09419,United States,Data Engineer
+shell,3600,39178,0.09189,United States,Data Engineer
+kubernetes,3123,39178,0.07971,United States,Data Engineer
+mysql,3061,39178,0.07813,United States,Data Engineer
+flow,3040,39178,0.07759,United States,Data Engineer
+docker,2979,39178,0.07604,United States,Data Engineer
+go,2642,39178,0.06744,United States,Data Engineer
+ssis,2577,39178,0.06578,United States,Data Engineer
+jenkins,2523,39178,0.06440,United States,Data Engineer
+linux,2371,39178,0.06052,United States,Data Engineer
+cassandra,2314,39178,0.05906,United States,Data Engineer
+excel,2300,39178,0.05871,United States,Data Engineer
+terraform,2093,39178,0.05342,United States,Data Engineer
+bigquery,2088,39178,0.05330,United States,Data Engineer
+sas,2014,39178,0.05141,United States,Data Engineer
+postgresql,2002,39178,0.05110,United States,Data Engineer
+jira,1987,39178,0.05072,United States,Data Engineer
+github,1974,39178,0.05039,United States,Data Engineer
+javascript,1863,39178,0.04755,United States,Data Engineer
+unix,1715,39178,0.04377,United States,Data Engineer
+c#,1676,39178,0.04278,United States,Data Engineer
+c++,1320,39178,0.03369,United States,Data Engineer
+dynamodb,1308,39178,0.03339,United States,Data Engineer
+pandas,1289,39178,0.03290,United States,Data Engineer
+mongo,1096,39178,0.02797,United States,Data Engineer
+t-sql,1043,39178,0.02662,United States,Data Engineer
+looker,1036,39178,0.02644,United States,Data Engineer
+c,948,39178,0.02420,United States,Data Engineer
+sap,934,39178,0.02384,United States,Data Engineer
+elasticsearch,910,39178,0.02323,United States,Data Engineer
+word,903,39178,0.02305,United States,Data Engineer
+ssrs,885,39178,0.02259,United States,Data Engineer
+bash,883,39178,0.02254,United States,Data Engineer
+aurora,867,39178,0.02213,United States,Data Engineer
+powershell,862,39178,0.02200,United States,Data Engineer
+ruby,820,39178,0.02093,United States,Data Engineer
+confluence,814,39178,0.02078,United States,Data Engineer
+windows,780,39178,0.01991,United States,Data Engineer
+qlik,778,39178,0.01986,United States,Data Engineer
+alteryx,761,39178,0.01942,United States,Data Engineer
+gitlab,742,39178,0.01894,United States,Data Engineer
+db2,649,39178,0.01657,United States,Data Engineer
+spring,633,39178,0.01616,United States,Data Engineer
+react,592,39178,0.01511,United States,Data Engineer
+tensorflow,585,39178,0.01493,United States,Data Engineer
+ansible,578,39178,0.01475,United States,Data Engineer
+numpy,573,39178,0.01463,United States,Data Engineer
+splunk,543,39178,0.01386,United States,Data Engineer
+jupyter,521,39178,0.01330,United States,Data Engineer
+bitbucket,504,39178,0.01286,United States,Data Engineer
+powerpoint,477,39178,0.01218,United States,Data Engineer
+angular,460,39178,0.01174,United States,Data Engineer
+html,456,39178,0.01164,United States,Data Engineer
+perl,401,39178,0.01024,United States,Data Engineer
+cognos,399,39178,0.01018,United States,Data Engineer
+pytorch,390,39178,0.00995,United States,Data Engineer
+sharepoint,389,39178,0.00993,United States,Data Engineer
+microstrategy,387,39178,0.00988,United States,Data Engineer
+neo4j,378,39178,0.00965,United States,Data Engineer
+redis,374,39178,0.00955,United States,Data Engineer
+dax,363,39178,0.00927,United States,Data Engineer
+no-sql,359,39178,0.00916,United States,Data Engineer
+matlab,354,39178,0.00904,United States,Data Engineer
+phoenix,350,39178,0.00893,United States,Data Engineer
+outlook,343,39178,0.00875,United States,Data Engineer
+express,339,39178,0.00865,United States,Data Engineer
+scikit-learn,326,39178,0.00832,United States,Data Engineer
+css,304,39178,0.00776,United States,Data Engineer
+graphql,269,39178,0.00687,United States,Data Engineer
+gdpr,244,39178,0.00623,United States,Data Engineer
+typescript,244,39178,0.00623,United States,Data Engineer
+php,242,39178,0.00618,United States,Data Engineer
+flask,239,39178,0.00610,United States,Data Engineer
+node,230,39178,0.00587,United States,Data Engineer
+node.js,229,39178,0.00585,United States,Data Engineer
+django,225,39178,0.00574,United States,Data Engineer
+golang,225,39178,0.00574,United States,Data Engineer
+atlassian,217,39178,0.00554,United States,Data Engineer
+visio,204,39178,0.00521,United States,Data Engineer
+unity,188,39178,0.00480,United States,Data Engineer
+yarn,188,39178,0.00480,United States,Data Engineer
+vba,186,39178,0.00475,United States,Data Engineer
+keras,168,39178,0.00429,United States,Data Engineer
+matplotlib,150,39178,0.00383,United States,Data Engineer
+crystal,146,39178,0.00373,United States,Data Engineer
+chef,134,39178,0.00342,United States,Data Engineer
+svn,133,39178,0.00339,United States,Data Engineer
+slack,128,39178,0.00327,United States,Data Engineer
+selenium,120,39178,0.00306,United States,Data Engineer
+spss,120,39178,0.00306,United States,Data Engineer
+assembly,118,39178,0.00301,United States,Data Engineer
+puppet,118,39178,0.00301,United States,Data Engineer
+zoom,112,39178,0.00286,United States,Data Engineer
+unify,110,39178,0.00281,United States,Data Engineer
+rust,104,39178,0.00265,United States,Data Engineer
+jquery,103,39178,0.00263,United States,Data Engineer
+mariadb,100,39178,0.00255,United States,Data Engineer
+couchbase,90,39178,0.00230,United States,Data Engineer
+julia,85,39178,0.00217,United States,Data Engineer
+visual basic,83,39178,0.00212,United States,Data Engineer
+notion,82,39178,0.00209,United States,Data Engineer
+centos,79,39178,0.00202,United States,Data Engineer
+fastapi,78,39178,0.00199,United States,Data Engineer
+kotlin,78,39178,0.00199,United States,Data Engineer
+vmware,78,39178,0.00199,United States,Data Engineer
+plotly,73,39178,0.00186,United States,Data Engineer
+seaborn,66,39178,0.00168,United States,Data Engineer
+asp.net,64,39178,0.00163,United States,Data Engineer
+groovy,60,39178,0.00153,United States,Data Engineer
+ruby on rails,58,39178,0.00148,United States,Data Engineer
+sheets,58,39178,0.00148,United States,Data Engineer
+swift,57,39178,0.00145,United States,Data Engineer
+firebase,56,39178,0.00143,United States,Data Engineer
+cobol,53,39178,0.00135,United States,Data Engineer
+terminal,48,39178,0.00123,United States,Data Engineer
+ubuntu,47,39178,0.00120,United States,Data Engineer
+redhat,45,39178,0.00115,United States,Data Engineer
+ms access,43,39178,0.00110,United States,Data Engineer
+vb.net,43,39178,0.00110,United States,Data Engineer
+spreadsheet,41,39178,0.00105,United States,Data Engineer
+ibm cloud,40,39178,0.00102,United States,Data Engineer
+asana,35,39178,0.00089,United States,Data Engineer
+react.js,35,39178,0.00089,United States,Data Engineer
+rshiny,35,39178,0.00089,United States,Data Engineer
+theano,35,39178,0.00089,United States,Data Engineer
+vue.js,35,39178,0.00089,United States,Data Engineer
+firestore,34,39178,0.00087,United States,Data Engineer
+codecommit,30,39178,0.00077,United States,Data Engineer
+microsoft teams,30,39178,0.00077,United States,Data Engineer
+openstack,29,39178,0.00074,United States,Data Engineer
+watson,28,39178,0.00071,United States,Data Engineer
+planner,27,39178,0.00069,United States,Data Engineer
+solidity,27,39178,0.00069,United States,Data Engineer
+vue,27,39178,0.00069,United States,Data Engineer
+nltk,26,39178,0.00066,United States,Data Engineer
+pulumi,26,39178,0.00066,United States,Data Engineer
+sqlite,26,39178,0.00066,United States,Data Engineer
+couchdb,25,39178,0.00064,United States,Data Engineer
+dart,25,39178,0.00064,United States,Data Engineer
+macos,25,39178,0.00064,United States,Data Engineer
+wire,25,39178,0.00064,United States,Data Engineer
+arch,23,39178,0.00059,United States,Data Engineer
+fortran,22,39178,0.00056,United States,Data Engineer
+ggplot2,20,39178,0.00051,United States,Data Engineer
+heroku,20,39178,0.00051,United States,Data Engineer
+airtable,19,39178,0.00048,United States,Data Engineer
+opencv,18,39178,0.00046,United States,Data Engineer
+smartsheet,18,39178,0.00046,United States,Data Engineer
+clojure,17,39178,0.00043,United States,Data Engineer
+datarobot,17,39178,0.00043,United States,Data Engineer
+npm,17,39178,0.00043,United States,Data Engineer
+angular.js,16,39178,0.00041,United States,Data Engineer
+dplyr,15,39178,0.00038,United States,Data Engineer
+haskell,15,39178,0.00038,United States,Data Engineer
+twilio,15,39178,0.00038,United States,Data Engineer
+webex,13,39178,0.00033,United States,Data Engineer
+mxnet,12,39178,0.00031,United States,Data Engineer
+tidyverse,11,39178,0.00028,United States,Data Engineer
+apl,10,39178,0.00026,United States,Data Engineer
+f#,9,39178,0.00023,United States,Data Engineer
+sass,9,39178,0.00023,United States,Data Engineer
+symphony,9,39178,0.00023,United States,Data Engineer
+cordova,8,39178,0.00020,United States,Data Engineer
+electron,8,39178,0.00020,United States,Data Engineer
+flutter,8,39178,0.00020,United States,Data Engineer
+next.js,8,39178,0.00020,United States,Data Engineer
+colocation,7,39178,0.00018,United States,Data Engineer
+laravel,7,39178,0.00018,United States,Data Engineer
+objective-c,7,39178,0.00018,United States,Data Engineer
+debian,6,39178,0.00015,United States,Data Engineer
+unreal,6,39178,0.00015,United States,Data Engineer
+elixir,5,39178,0.00013,United States,Data Engineer
+hugging face,5,39178,0.00013,United States,Data Engineer
+ringcentral,5,39178,0.00013,United States,Data Engineer
+trello,5,39178,0.00013,United States,Data Engineer
+drupal,4,39178,0.00010,United States,Data Engineer
+monday.com,4,39178,0.00010,United States,Data Engineer
+nuix,4,39178,0.00010,United States,Data Engineer
+shogun,4,39178,0.00010,United States,Data Engineer
+blazor,3,39178,0.00008,United States,Data Engineer
+ember.js,3,39178,0.00008,United States,Data Engineer
+fastify,3,39178,0.00008,United States,Data Engineer
+lua,3,39178,0.00008,United States,Data Engineer
+asp.net core,2,39178,0.00005,United States,Data Engineer
+asp.netcore,2,39178,0.00005,United States,Data Engineer
+clickup,2,39178,0.00005,United States,Data Engineer
+delphi,2,39178,0.00005,United States,Data Engineer
+digitalocean,2,39178,0.00005,United States,Data Engineer
+google chat,2,39178,0.00005,United States,Data Engineer
+kali,2,39178,0.00005,United States,Data Engineer
+lisp,2,39178,0.00005,United States,Data Engineer
+suse,2,39178,0.00005,United States,Data Engineer
+wrike,2,39178,0.00005,United States,Data Engineer
+mlpack,1,39178,0.00003,United States,Data Engineer
+powerbi,1,39178,0.00003,United States,Data Engineer
+qt,1,39178,0.00003,United States,Data Engineer
+sqlserver,1,39178,0.00003,United States,Data Engineer
+svelte,1,39178,0.00003,United States,Data Engineer
+symfony,1,39178,0.00003,United States,Data Engineer
+workfront,1,39178,0.00003,United States,Data Engineer
+xamarin,1,39178,0.00003,United States,Data Engineer
+python,48488,59033,0.82137,United States,Data Scientist
+sql,34319,59033,0.58135,United States,Data Scientist
+r,29583,59033,0.50113,United States,Data Scientist
+sas,16366,59033,0.27723,United States,Data Scientist
+tableau,15565,59033,0.26367,United States,Data Scientist
+aws,11653,59033,0.19740,United States,Data Scientist
+spark,11426,59033,0.19355,United States,Data Scientist
+java,8380,59033,0.14195,United States,Data Scientist
+tensorflow,8194,59033,0.13880,United States,Data Scientist
+azure,7988,59033,0.13531,United States,Data Scientist
+excel,7567,59033,0.12818,United States,Data Scientist
+hadoop,7137,59033,0.12090,United States,Data Scientist
+power bi,6320,59033,0.10706,United States,Data Scientist
+pytorch,6316,59033,0.10699,United States,Data Scientist
+pandas,5556,59033,0.09412,United States,Data Scientist
+scala,5364,59033,0.09086,United States,Data Scientist
+git,4735,59033,0.08021,United States,Data Scientist
+scikit-learn,4599,59033,0.07791,United States,Data Scientist
+c++,4511,59033,0.07641,United States,Data Scientist
+numpy,4033,59033,0.06832,United States,Data Scientist
+databricks,3865,59033,0.06547,United States,Data Scientist
+matlab,3688,59033,0.06247,United States,Data Scientist
+go,3561,59033,0.06032,United States,Data Scientist
+nosql,3175,59033,0.05378,United States,Data Scientist
+docker,3143,59033,0.05324,United States,Data Scientist
+snowflake,2996,59033,0.05075,United States,Data Scientist
+keras,2929,59033,0.04962,United States,Data Scientist
+oracle,2866,59033,0.04855,United States,Data Scientist
+gcp,2864,59033,0.04852,United States,Data Scientist
+javascript,2837,59033,0.04806,United States,Data Scientist
+pyspark,2698,59033,0.04570,United States,Data Scientist
+word,2674,59033,0.04530,United States,Data Scientist
+c,2632,59033,0.04459,United States,Data Scientist
+powerpoint,2523,59033,0.04274,United States,Data Scientist
+matplotlib,2427,59033,0.04111,United States,Data Scientist
+github,2318,59033,0.03927,United States,Data Scientist
+linux,2218,59033,0.03757,United States,Data Scientist
+mongodb,2110,59033,0.03574,United States,Data Scientist
+flow,2091,59033,0.03542,United States,Data Scientist
+jupyter,1956,59033,0.03313,United States,Data Scientist
+kubernetes,1852,59033,0.03137,United States,Data Scientist
+spss,1836,59033,0.03110,United States,Data Scientist
+sql server,1734,59033,0.02937,United States,Data Scientist
+qlik,1732,59033,0.02934,United States,Data Scientist
+mysql,1722,59033,0.02917,United States,Data Scientist
+jira,1533,59033,0.02597,United States,Data Scientist
+kafka,1394,59033,0.02361,United States,Data Scientist
+airflow,1329,59033,0.02251,United States,Data Scientist
+plotly,1323,59033,0.02241,United States,Data Scientist
+looker,1187,59033,0.02011,United States,Data Scientist
+jenkins,1173,59033,0.01987,United States,Data Scientist
+redshift,1148,59033,0.01945,United States,Data Scientist
+c#,1113,59033,0.01885,United States,Data Scientist
+spring,1112,59033,0.01884,United States,Data Scientist
+seaborn,1106,59033,0.01874,United States,Data Scientist
+bigquery,1037,59033,0.01757,United States,Data Scientist
+windows,984,59033,0.01667,United States,Data Scientist
+sap,979,59033,0.01658,United States,Data Scientist
+alteryx,911,59033,0.01543,United States,Data Scientist
+unix,905,59033,0.01533,United States,Data Scientist
+perl,901,59033,0.01526,United States,Data Scientist
+outlook,883,59033,0.01496,United States,Data Scientist
+postgresql,864,59033,0.01464,United States,Data Scientist
+shell,854,59033,0.01447,United States,Data Scientist
+vba,826,59033,0.01399,United States,Data Scientist
+elasticsearch,820,59033,0.01389,United States,Data Scientist
+sharepoint,818,59033,0.01386,United States,Data Scientist
+ruby,782,59033,0.01325,United States,Data Scientist
+nltk,734,59033,0.01243,United States,Data Scientist
+julia,733,59033,0.01242,United States,Data Scientist
+confluence,719,59033,0.01218,United States,Data Scientist
+ggplot2,682,59033,0.01155,United States,Data Scientist
+splunk,679,59033,0.01150,United States,Data Scientist
+html,667,59033,0.01130,United States,Data Scientist
+neo4j,627,59033,0.01062,United States,Data Scientist
+bash,614,59033,0.01040,United States,Data Scientist
+cassandra,583,59033,0.00988,United States,Data Scientist
+flask,530,59033,0.00898,United States,Data Scientist
+express,519,59033,0.00879,United States,Data Scientist
+react,505,59033,0.00855,United States,Data Scientist
+opencv,478,59033,0.00810,United States,Data Scientist
+gitlab,467,59033,0.00791,United States,Data Scientist
+phoenix,459,59033,0.00778,United States,Data Scientist
+css,425,59033,0.00720,United States,Data Scientist
+mxnet,415,59033,0.00703,United States,Data Scientist
+django,404,59033,0.00684,United States,Data Scientist
+tidyverse,399,59033,0.00676,United States,Data Scientist
+bitbucket,380,59033,0.00644,United States,Data Scientist
+spreadsheet,355,59033,0.00601,United States,Data Scientist
+microstrategy,346,59033,0.00586,United States,Data Scientist
+ssis,331,59033,0.00561,United States,Data Scientist
+php,329,59033,0.00557,United States,Data Scientist
+visio,289,59033,0.00490,United States,Data Scientist
+theano,287,59033,0.00486,United States,Data Scientist
+rshiny,285,59033,0.00483,United States,Data Scientist
+dax,283,59033,0.00479,United States,Data Scientist
+angular,269,59033,0.00456,United States,Data Scientist
+cognos,266,59033,0.00451,United States,Data Scientist
+crystal,254,59033,0.00430,United States,Data Scientist
+aurora,246,59033,0.00417,United States,Data Scientist
+ssrs,238,59033,0.00403,United States,Data Scientist
+terraform,237,59033,0.00401,United States,Data Scientist
+atlassian,235,59033,0.00398,United States,Data Scientist
+hugging face,233,59033,0.00395,United States,Data Scientist
+db2,232,59033,0.00393,United States,Data Scientist
+datarobot,222,59033,0.00376,United States,Data Scientist
+mongo,220,59033,0.00373,United States,Data Scientist
+t-sql,217,59033,0.00368,United States,Data Scientist
+dynamodb,215,59033,0.00364,United States,Data Scientist
+terminal,199,59033,0.00337,United States,Data Scientist
+visual basic,195,59033,0.00330,United States,Data Scientist
+ibm cloud,189,59033,0.00320,United States,Data Scientist
+slack,186,59033,0.00315,United States,Data Scientist
+golang,176,59033,0.00298,United States,Data Scientist
+zoom,176,59033,0.00298,United States,Data Scientist
+sheets,175,59033,0.00296,United States,Data Scientist
+jquery,173,59033,0.00293,United States,Data Scientist
+powershell,160,59033,0.00271,United States,Data Scientist
+redis,159,59033,0.00269,United States,Data Scientist
+assembly,149,59033,0.00252,United States,Data Scientist
+dplyr,147,59033,0.00249,United States,Data Scientist
+ms access,144,59033,0.00244,United States,Data Scientist
+notion,143,59033,0.00242,United States,Data Scientist
+watson,142,59033,0.00241,United States,Data Scientist
+svn,130,59033,0.00220,United States,Data Scientist
+yarn,127,59033,0.00215,United States,Data Scientist
+fastapi,123,59033,0.00208,United States,Data Scientist
+node.js,123,59033,0.00208,United States,Data Scientist
+rust,123,59033,0.00208,United States,Data Scientist
+gdpr,120,59033,0.00203,United States,Data Scientist
+no-sql,116,59033,0.00197,United States,Data Scientist
+ansible,115,59033,0.00195,United States,Data Scientist
+unify,109,59033,0.00185,United States,Data Scientist
+fortran,98,59033,0.00166,United States,Data Scientist
+asp.net,97,59033,0.00164,United States,Data Scientist
+apl,90,59033,0.00152,United States,Data Scientist
+node,88,59033,0.00149,United States,Data Scientist
+planner,84,59033,0.00142,United States,Data Scientist
+swift,83,59033,0.00141,United States,Data Scientist
+unity,78,59033,0.00132,United States,Data Scientist
+centos,77,59033,0.00130,United States,Data Scientist
+selenium,74,59033,0.00125,United States,Data Scientist
+kotlin,72,59033,0.00122,United States,Data Scientist
+digitalocean,68,59033,0.00115,United States,Data Scientist
+sqlite,67,59033,0.00113,United States,Data Scientist
+typescript,65,59033,0.00110,United States,Data Scientist
+symphony,63,59033,0.00107,United States,Data Scientist
+graphql,59,59033,0.00100,United States,Data Scientist
+microsoft teams,57,59033,0.00097,United States,Data Scientist
+vmware,57,59033,0.00097,United States,Data Scientist
+chef,51,59033,0.00086,United States,Data Scientist
+ubuntu,51,59033,0.00086,United States,Data Scientist
+airtable,48,59033,0.00081,United States,Data Scientist
+vue,47,59033,0.00080,United States,Data Scientist
+wire,46,59033,0.00078,United States,Data Scientist
+asana,45,59033,0.00076,United States,Data Scientist
+electron,41,59033,0.00069,United States,Data Scientist
+mariadb,40,59033,0.00068,United States,Data Scientist
+trello,40,59033,0.00068,United States,Data Scientist
+arch,39,59033,0.00066,United States,Data Scientist
+smartsheet,39,59033,0.00066,United States,Data Scientist
+dart,34,59033,0.00058,United States,Data Scientist
+puppet,33,59033,0.00056,United States,Data Scientist
+solidity,33,59033,0.00056,United States,Data Scientist
+openstack,32,59033,0.00054,United States,Data Scientist
+clojure,31,59033,0.00053,United States,Data Scientist
+cordova,26,59033,0.00044,United States,Data Scientist
+lisp,26,59033,0.00044,United States,Data Scientist
+macos,26,59033,0.00044,United States,Data Scientist
+ruby on rails,25,59033,0.00042,United States,Data Scientist
+firebase,24,59033,0.00041,United States,Data Scientist
+unreal,24,59033,0.00041,United States,Data Scientist
+vb.net,22,59033,0.00037,United States,Data Scientist
+elixir,20,59033,0.00034,United States,Data Scientist
+colocation,19,59033,0.00032,United States,Data Scientist
+couchbase,17,59033,0.00029,United States,Data Scientist
+react.js,17,59033,0.00029,United States,Data Scientist
+webex,16,59033,0.00027,United States,Data Scientist
+codecommit,15,59033,0.00025,United States,Data Scientist
+redhat,15,59033,0.00025,United States,Data Scientist
+ringcentral,15,59033,0.00025,United States,Data Scientist
+tidyr,15,59033,0.00025,United States,Data Scientist
+twilio,15,59033,0.00025,United States,Data Scientist
+groovy,13,59033,0.00022,United States,Data Scientist
+haskell,13,59033,0.00022,United States,Data Scientist
+lua,13,59033,0.00022,United States,Data Scientist
+vue.js,13,59033,0.00022,United States,Data Scientist
+drupal,11,59033,0.00019,United States,Data Scientist
+flutter,11,59033,0.00019,United States,Data Scientist
+laravel,10,59033,0.00017,United States,Data Scientist
+mlr,10,59033,0.00017,United States,Data Scientist
+erlang,8,59033,0.00014,United States,Data Scientist
+homebrew,8,59033,0.00014,United States,Data Scientist
+powerbi,8,59033,0.00014,United States,Data Scientist
+firestore,7,59033,0.00012,United States,Data Scientist
+next.js,7,59033,0.00012,United States,Data Scientist
+svelte,7,59033,0.00012,United States,Data Scientist
+angular.js,6,59033,0.00010,United States,Data Scientist
+cobol,6,59033,0.00010,United States,Data Scientist
+monday.com,6,59033,0.00010,United States,Data Scientist
+blazor,5,59033,0.00008,United States,Data Scientist
+heroku,5,59033,0.00008,United States,Data Scientist
+chainer,4,59033,0.00007,United States,Data Scientist
+dlib,4,59033,0.00007,United States,Data Scientist
+npm,4,59033,0.00007,United States,Data Scientist
+objective-c,4,59033,0.00007,United States,Data Scientist
+pulumi,4,59033,0.00007,United States,Data Scientist
+qt,4,59033,0.00007,United States,Data Scientist
+sass,4,59033,0.00007,United States,Data Scientist
+debian,3,59033,0.00005,United States,Data Scientist
+delphi,3,59033,0.00005,United States,Data Scientist
+f#,3,59033,0.00005,United States,Data Scientist
+huggingface,3,59033,0.00005,United States,Data Scientist
+mlpack,3,59033,0.00005,United States,Data Scientist
+xamarin,3,59033,0.00005,United States,Data Scientist
+couchdb,2,59033,0.00003,United States,Data Scientist
+play framework,2,59033,0.00003,United States,Data Scientist
+workfront,2,59033,0.00003,United States,Data Scientist
+asp.net core,1,59033,0.00002,United States,Data Scientist
+clickup,1,59033,0.00002,United States,Data Scientist
+fedora,1,59033,0.00002,United States,Data Scientist
+mattermost,1,59033,0.00002,United States,Data Scientist
+nuix,1,59033,0.00002,United States,Data Scientist
+ocaml,1,59033,0.00002,United States,Data Scientist
+shogun,1,59033,0.00002,United States,Data Scientist
+symfony,1,59033,0.00002,United States,Data Scientist
+wrike,1,59033,0.00002,United States,Data Scientist
+python,761,960,0.79271,United States,Machine Learning Engineer
+sql,352,960,0.36667,United States,Machine Learning Engineer
+aws,331,960,0.34479,United States,Machine Learning Engineer
+tensorflow,329,960,0.34271,United States,Machine Learning Engineer
+pytorch,305,960,0.31771,United States,Machine Learning Engineer
+spark,267,960,0.27813,United States,Machine Learning Engineer
+java,248,960,0.25833,United States,Machine Learning Engineer
+azure,190,960,0.19792,United States,Machine Learning Engineer
+r,187,960,0.19479,United States,Machine Learning Engineer
+scikit-learn,164,960,0.17083,United States,Machine Learning Engineer
+docker,152,960,0.15833,United States,Machine Learning Engineer
+kubernetes,147,960,0.15313,United States,Machine Learning Engineer
+hadoop,144,960,0.15000,United States,Machine Learning Engineer
+gcp,124,960,0.12917,United States,Machine Learning Engineer
+scala,117,960,0.12187,United States,Machine Learning Engineer
+pandas,114,960,0.11875,United States,Machine Learning Engineer
+c++,100,960,0.10417,United States,Machine Learning Engineer
+numpy,99,960,0.10312,United States,Machine Learning Engineer
+git,98,960,0.10208,United States,Machine Learning Engineer
+keras,96,960,0.10000,United States,Machine Learning Engineer
+sas,90,960,0.09375,United States,Machine Learning Engineer
+databricks,88,960,0.09167,United States,Machine Learning Engineer
+tableau,88,960,0.09167,United States,Machine Learning Engineer
+go,84,960,0.08750,United States,Machine Learning Engineer
+airflow,77,960,0.08021,United States,Machine Learning Engineer
+nosql,75,960,0.07812,United States,Machine Learning Engineer
+pyspark,62,960,0.06458,United States,Machine Learning Engineer
+github,56,960,0.05833,United States,Machine Learning Engineer
+excel,53,960,0.05521,United States,Machine Learning Engineer
+kafka,48,960,0.05000,United States,Machine Learning Engineer
+javascript,46,960,0.04792,United States,Machine Learning Engineer
+jenkins,45,960,0.04688,United States,Machine Learning Engineer
+linux,41,960,0.04271,United States,Machine Learning Engineer
+oracle,41,960,0.04271,United States,Machine Learning Engineer
+power bi,40,960,0.04167,United States,Machine Learning Engineer
+terraform,38,960,0.03958,United States,Machine Learning Engineer
+jupyter,37,960,0.03854,United States,Machine Learning Engineer
+mongodb,36,960,0.03750,United States,Machine Learning Engineer
+word,36,960,0.03750,United States,Machine Learning Engineer
+mysql,34,960,0.03542,United States,Machine Learning Engineer
+snowflake,34,960,0.03542,United States,Machine Learning Engineer
+flow,32,960,0.03333,United States,Machine Learning Engineer
+c,31,960,0.03229,United States,Machine Learning Engineer
+matlab,30,960,0.03125,United States,Machine Learning Engineer
+spring,27,960,0.02813,United States,Machine Learning Engineer
+redshift,26,960,0.02708,United States,Machine Learning Engineer
+bigquery,25,960,0.02604,United States,Machine Learning Engineer
+matplotlib,25,960,0.02604,United States,Machine Learning Engineer
+react,24,960,0.02500,United States,Machine Learning Engineer
+jira,23,960,0.02396,United States,Machine Learning Engineer
+bash,21,960,0.02187,United States,Machine Learning Engineer
+looker,21,960,0.02187,United States,Machine Learning Engineer
+opencv,19,960,0.01979,United States,Machine Learning Engineer
+shell,19,960,0.01979,United States,Machine Learning Engineer
+sap,18,960,0.01875,United States,Machine Learning Engineer
+qlik,17,960,0.01771,United States,Machine Learning Engineer
+angular,15,960,0.01562,United States,Machine Learning Engineer
+cassandra,15,960,0.01562,United States,Machine Learning Engineer
+flask,15,960,0.01562,United States,Machine Learning Engineer
+html,15,960,0.01562,United States,Machine Learning Engineer
+postgresql,15,960,0.01562,United States,Machine Learning Engineer
+c#,14,960,0.01458,United States,Machine Learning Engineer
+mxnet,14,960,0.01458,United States,Machine Learning Engineer
+nltk,14,960,0.01458,United States,Machine Learning Engineer
+dynamodb,13,960,0.01354,United States,Machine Learning Engineer
+powerpoint,13,960,0.01354,United States,Machine Learning Engineer
+sql server,13,960,0.01354,United States,Machine Learning Engineer
+elasticsearch,12,960,0.01250,United States,Machine Learning Engineer
+gitlab,12,960,0.01250,United States,Machine Learning Engineer
+fastapi,11,960,0.01146,United States,Machine Learning Engineer
+typescript,11,960,0.01146,United States,Machine Learning Engineer
+unix,11,960,0.01146,United States,Machine Learning Engineer
+hugging face,10,960,0.01042,United States,Machine Learning Engineer
+rust,10,960,0.01042,United States,Machine Learning Engineer
+confluence,9,960,0.00937,United States,Machine Learning Engineer
+julia,9,960,0.00937,United States,Machine Learning Engineer
+seaborn,9,960,0.00937,United States,Machine Learning Engineer
+alteryx,8,960,0.00833,United States,Machine Learning Engineer
+django,8,960,0.00833,United States,Machine Learning Engineer
+golang,8,960,0.00833,United States,Machine Learning Engineer
+redis,8,960,0.00833,United States,Machine Learning Engineer
+unify,8,960,0.00833,United States,Machine Learning Engineer
+zoom,8,960,0.00833,United States,Machine Learning Engineer
+ansible,7,960,0.00729,United States,Machine Learning Engineer
+aurora,7,960,0.00729,United States,Machine Learning Engineer
+bitbucket,7,960,0.00729,United States,Machine Learning Engineer
+mongo,7,960,0.00729,United States,Machine Learning Engineer
+phoenix,7,960,0.00729,United States,Machine Learning Engineer
+vba,7,960,0.00729,United States,Machine Learning Engineer
+express,6,960,0.00625,United States,Machine Learning Engineer
+ibm cloud,6,960,0.00625,United States,Machine Learning Engineer
+outlook,6,960,0.00625,United States,Machine Learning Engineer
+perl,6,960,0.00625,United States,Machine Learning Engineer
+terminal,6,960,0.00625,United States,Machine Learning Engineer
+css,5,960,0.00521,United States,Machine Learning Engineer
+datarobot,5,960,0.00521,United States,Machine Learning Engineer
+dlib,5,960,0.00521,United States,Machine Learning Engineer
+neo4j,5,960,0.00521,United States,Machine Learning Engineer
+slack,5,960,0.00521,United States,Machine Learning Engineer
+splunk,5,960,0.00521,United States,Machine Learning Engineer
+t-sql,5,960,0.00521,United States,Machine Learning Engineer
+windows,5,960,0.00521,United States,Machine Learning Engineer
+chef,4,960,0.00417,United States,Machine Learning Engineer
+ggplot2,4,960,0.00417,United States,Machine Learning Engineer
+haskell,4,960,0.00417,United States,Machine Learning Engineer
+node.js,4,960,0.00417,United States,Machine Learning Engineer
+plotly,4,960,0.00417,United States,Machine Learning Engineer
+ruby,4,960,0.00417,United States,Machine Learning Engineer
+sheets,4,960,0.00417,United States,Machine Learning Engineer
+spss,4,960,0.00417,United States,Machine Learning Engineer
+ssis,4,960,0.00417,United States,Machine Learning Engineer
+ssrs,4,960,0.00417,United States,Machine Learning Engineer
+visio,4,960,0.00417,United States,Machine Learning Engineer
+atlassian,3,960,0.00313,United States,Machine Learning Engineer
+dax,3,960,0.00313,United States,Machine Learning Engineer
+db2,3,960,0.00313,United States,Machine Learning Engineer
+dplyr,3,960,0.00313,United States,Machine Learning Engineer
+homebrew,3,960,0.00313,United States,Machine Learning Engineer
+microsoft teams,3,960,0.00313,United States,Machine Learning Engineer
+powershell,3,960,0.00313,United States,Machine Learning Engineer
+puppet,3,960,0.00313,United States,Machine Learning Engineer
+theano,3,960,0.00313,United States,Machine Learning Engineer
+visual basic,3,960,0.00313,United States,Machine Learning Engineer
+watson,3,960,0.00313,United States,Machine Learning Engineer
+airtable,2,960,0.00208,United States,Machine Learning Engineer
+apl,2,960,0.00208,United States,Machine Learning Engineer
+codecommit,2,960,0.00208,United States,Machine Learning Engineer
+cognos,2,960,0.00208,United States,Machine Learning Engineer
+couchbase,2,960,0.00208,United States,Machine Learning Engineer
+firebase,2,960,0.00208,United States,Machine Learning Engineer
+graphql,2,960,0.00208,United States,Machine Learning Engineer
+heroku,2,960,0.00208,United States,Machine Learning Engineer
+kotlin,2,960,0.00208,United States,Machine Learning Engineer
+node,2,960,0.00208,United States,Machine Learning Engineer
+npm,2,960,0.00208,United States,Machine Learning Engineer
+php,2,960,0.00208,United States,Machine Learning Engineer
+planner,2,960,0.00208,United States,Machine Learning Engineer
+rshiny,2,960,0.00208,United States,Machine Learning Engineer
+sharepoint,2,960,0.00208,United States,Machine Learning Engineer
+spreadsheet,2,960,0.00208,United States,Machine Learning Engineer
+swift,2,960,0.00208,United States,Machine Learning Engineer
+unreal,2,960,0.00208,United States,Machine Learning Engineer
+webex,2,960,0.00208,United States,Machine Learning Engineer
+asana,1,960,0.00104,United States,Machine Learning Engineer
+centos,1,960,0.00104,United States,Machine Learning Engineer
+chainer,1,960,0.00104,United States,Machine Learning Engineer
+crystal,1,960,0.00104,United States,Machine Learning Engineer
+dart,1,960,0.00104,United States,Machine Learning Engineer
+electron,1,960,0.00104,United States,Machine Learning Engineer
+elixir,1,960,0.00104,United States,Machine Learning Engineer
+flutter,1,960,0.00104,United States,Machine Learning Engineer
+fortran,1,960,0.00104,United States,Machine Learning Engineer
+gdpr,1,960,0.00104,United States,Machine Learning Engineer
+microstrategy,1,960,0.00104,United States,Machine Learning Engineer
+mlr,1,960,0.00104,United States,Machine Learning Engineer
+no-sql,1,960,0.00104,United States,Machine Learning Engineer
+notion,1,960,0.00104,United States,Machine Learning Engineer
+nuix,1,960,0.00104,United States,Machine Learning Engineer
+pulumi,1,960,0.00104,United States,Machine Learning Engineer
+react.js,1,960,0.00104,United States,Machine Learning Engineer
+redhat,1,960,0.00104,United States,Machine Learning Engineer
+selenium,1,960,0.00104,United States,Machine Learning Engineer
+sqlite,1,960,0.00104,United States,Machine Learning Engineer
+unity,1,960,0.00104,United States,Machine Learning Engineer
+vmware,1,960,0.00104,United States,Machine Learning Engineer
+sql,8042,10769,0.74677,United States,Senior Data Analyst
+tableau,4813,10769,0.44693,United States,Senior Data Analyst
+python,4385,10769,0.40719,United States,Senior Data Analyst
+excel,4130,10769,0.38351,United States,Senior Data Analyst
+sas,3276,10769,0.30421,United States,Senior Data Analyst
+r,2854,10769,0.26502,United States,Senior Data Analyst
+power bi,2381,10769,0.22110,United States,Senior Data Analyst
+powerpoint,1257,10769,0.11672,United States,Senior Data Analyst
+word,1078,10769,0.10010,United States,Senior Data Analyst
+oracle,1062,10769,0.09862,United States,Senior Data Analyst
+snowflake,1037,10769,0.09629,United States,Senior Data Analyst
+aws,999,10769,0.09277,United States,Senior Data Analyst
+sql server,944,10769,0.08766,United States,Senior Data Analyst
+looker,853,10769,0.07921,United States,Senior Data Analyst
+azure,760,10769,0.07057,United States,Senior Data Analyst
+flow,718,10769,0.06667,United States,Senior Data Analyst
+go,708,10769,0.06574,United States,Senior Data Analyst
+alteryx,578,10769,0.05367,United States,Senior Data Analyst
+sap,578,10769,0.05367,United States,Senior Data Analyst
+spark,565,10769,0.05247,United States,Senior Data Analyst
+jira,539,10769,0.05005,United States,Senior Data Analyst
+hadoop,437,10769,0.04058,United States,Senior Data Analyst
+sharepoint,379,10769,0.03519,United States,Senior Data Analyst
+spss,376,10769,0.03492,United States,Senior Data Analyst
+java,369,10769,0.03427,United States,Senior Data Analyst
+qlik,359,10769,0.03334,United States,Senior Data Analyst
+vba,359,10769,0.03334,United States,Senior Data Analyst
+outlook,348,10769,0.03231,United States,Senior Data Analyst
+ssis,346,10769,0.03213,United States,Senior Data Analyst
+redshift,338,10769,0.03139,United States,Senior Data Analyst
+ssrs,337,10769,0.03129,United States,Senior Data Analyst
+databricks,296,10769,0.02749,United States,Senior Data Analyst
+visio,281,10769,0.02609,United States,Senior Data Analyst
+c,278,10769,0.02581,United States,Senior Data Analyst
+microstrategy,267,10769,0.02479,United States,Senior Data Analyst
+cognos,259,10769,0.02405,United States,Senior Data Analyst
+scala,252,10769,0.02340,United States,Senior Data Analyst
+gcp,245,10769,0.02275,United States,Senior Data Analyst
+bigquery,244,10769,0.02266,United States,Senior Data Analyst
+ms access,225,10769,0.02089,United States,Senior Data Analyst
+javascript,199,10769,0.01848,United States,Senior Data Analyst
+git,192,10769,0.01783,United States,Senior Data Analyst
+mysql,191,10769,0.01774,United States,Senior Data Analyst
+nosql,179,10769,0.01662,United States,Senior Data Analyst
+dax,173,10769,0.01606,United States,Senior Data Analyst
+confluence,165,10769,0.01532,United States,Senior Data Analyst
+pandas,164,10769,0.01523,United States,Senior Data Analyst
+t-sql,155,10769,0.01439,United States,Senior Data Analyst
+unix,150,10769,0.01393,United States,Senior Data Analyst
+sheets,146,10769,0.01356,United States,Senior Data Analyst
+express,143,10769,0.01328,United States,Senior Data Analyst
+spreadsheet,141,10769,0.01309,United States,Senior Data Analyst
+airflow,138,10769,0.01281,United States,Senior Data Analyst
+mongodb,124,10769,0.01151,United States,Senior Data Analyst
+crystal,119,10769,0.01105,United States,Senior Data Analyst
+shell,118,10769,0.01096,United States,Senior Data Analyst
+kafka,113,10769,0.01049,United States,Senior Data Analyst
+postgresql,112,10769,0.01040,United States,Senior Data Analyst
+pyspark,112,10769,0.01040,United States,Senior Data Analyst
+html,111,10769,0.01031,United States,Senior Data Analyst
+db2,110,10769,0.01021,United States,Senior Data Analyst
+jupyter,106,10769,0.00984,United States,Senior Data Analyst
+github,101,10769,0.00938,United States,Senior Data Analyst
+windows,97,10769,0.00901,United States,Senior Data Analyst
+linux,92,10769,0.00854,United States,Senior Data Analyst
+c++,87,10769,0.00808,United States,Senior Data Analyst
+c#,85,10769,0.00789,United States,Senior Data Analyst
+visual basic,85,10769,0.00789,United States,Senior Data Analyst
+matlab,77,10769,0.00715,United States,Senior Data Analyst
+phoenix,77,10769,0.00715,United States,Senior Data Analyst
+numpy,76,10769,0.00706,United States,Senior Data Analyst
+splunk,70,10769,0.00650,United States,Senior Data Analyst
+kubernetes,69,10769,0.00641,United States,Senior Data Analyst
+css,67,10769,0.00622,United States,Senior Data Analyst
+plotly,64,10769,0.00594,United States,Senior Data Analyst
+gdpr,61,10769,0.00566,United States,Senior Data Analyst
+perl,61,10769,0.00566,United States,Senior Data Analyst
+scikit-learn,59,10769,0.00548,United States,Senior Data Analyst
+matplotlib,58,10769,0.00539,United States,Senior Data Analyst
+tensorflow,54,10769,0.00501,United States,Senior Data Analyst
+zoom,53,10769,0.00492,United States,Senior Data Analyst
+docker,48,10769,0.00446,United States,Senior Data Analyst
+mongo,48,10769,0.00446,United States,Senior Data Analyst
+react,48,10769,0.00446,United States,Senior Data Analyst
+unify,46,10769,0.00427,United States,Senior Data Analyst
+atlassian,43,10769,0.00399,United States,Senior Data Analyst
+firebase,42,10769,0.00390,United States,Senior Data Analyst
+slack,41,10769,0.00381,United States,Senior Data Analyst
+swift,41,10769,0.00381,United States,Senior Data Analyst
+assembly,37,10769,0.00344,United States,Senior Data Analyst
+cassandra,37,10769,0.00344,United States,Senior Data Analyst
+pytorch,33,10769,0.00306,United States,Senior Data Analyst
+seaborn,32,10769,0.00297,United States,Senior Data Analyst
+powershell,31,10769,0.00288,United States,Senior Data Analyst
+jquery,30,10769,0.00279,United States,Senior Data Analyst
+gitlab,26,10769,0.00241,United States,Senior Data Analyst
+php,26,10769,0.00241,United States,Senior Data Analyst
+planner,25,10769,0.00232,United States,Senior Data Analyst
+terminal,25,10769,0.00232,United States,Senior Data Analyst
+ruby,24,10769,0.00223,United States,Senior Data Analyst
+bash,23,10769,0.00214,United States,Senior Data Analyst
+cobol,23,10769,0.00214,United States,Senior Data Analyst
+notion,23,10769,0.00214,United States,Senior Data Analyst
+flask,22,10769,0.00204,United States,Senior Data Analyst
+rshiny,22,10769,0.00204,United States,Senior Data Analyst
+spring,22,10769,0.00204,United States,Senior Data Analyst
+workfront,21,10769,0.00195,United States,Senior Data Analyst
+microsoft teams,19,10769,0.00176,United States,Senior Data Analyst
+keras,16,10769,0.00149,United States,Senior Data Analyst
+wire,16,10769,0.00149,United States,Senior Data Analyst
+ansible,14,10769,0.00130,United States,Senior Data Analyst
+asp.net,14,10769,0.00130,United States,Senior Data Analyst
+ggplot2,14,10769,0.00130,United States,Senior Data Analyst
+node.js,14,10769,0.00130,United States,Senior Data Analyst
+twilio,14,10769,0.00130,United States,Senior Data Analyst
+vmware,14,10769,0.00130,United States,Senior Data Analyst
+bitbucket,13,10769,0.00121,United States,Senior Data Analyst
+terraform,13,10769,0.00121,United States,Senior Data Analyst
+dynamodb,12,10769,0.00111,United States,Senior Data Analyst
+jenkins,12,10769,0.00111,United States,Senior Data Analyst
+unity,12,10769,0.00111,United States,Senior Data Analyst
+django,11,10769,0.00102,United States,Senior Data Analyst
+vb.net,11,10769,0.00102,United States,Senior Data Analyst
+airtable,10,10769,0.00093,United States,Senior Data Analyst
+watson,10,10769,0.00093,United States,Senior Data Analyst
+aurora,9,10769,0.00084,United States,Senior Data Analyst
+puppet,9,10769,0.00084,United States,Senior Data Analyst
+smartsheet,9,10769,0.00084,United States,Senior Data Analyst
+webex,9,10769,0.00084,United States,Senior Data Analyst
+wrike,9,10769,0.00084,United States,Senior Data Analyst
+node,8,10769,0.00074,United States,Senior Data Analyst
+trello,8,10769,0.00074,United States,Senior Data Analyst
+datarobot,7,10769,0.00065,United States,Senior Data Analyst
+neo4j,7,10769,0.00065,United States,Senior Data Analyst
+redis,7,10769,0.00065,United States,Senior Data Analyst
+sqlite,7,10769,0.00065,United States,Senior Data Analyst
+symphony,7,10769,0.00065,United States,Senior Data Analyst
+clickup,6,10769,0.00056,United States,Senior Data Analyst
+cordova,6,10769,0.00056,United States,Senior Data Analyst
+dplyr,6,10769,0.00056,United States,Senior Data Analyst
+mariadb,6,10769,0.00056,United States,Senior Data Analyst
+ringcentral,6,10769,0.00056,United States,Senior Data Analyst
+chef,5,10769,0.00046,United States,Senior Data Analyst
+golang,5,10769,0.00046,United States,Senior Data Analyst
+ibm cloud,5,10769,0.00046,United States,Senior Data Analyst
+tidyverse,5,10769,0.00046,United States,Senior Data Analyst
+angular,4,10769,0.00037,United States,Senior Data Analyst
+elasticsearch,4,10769,0.00037,United States,Senior Data Analyst
+monday.com,4,10769,0.00037,United States,Senior Data Analyst
+selenium,4,10769,0.00037,United States,Senior Data Analyst
+typescript,4,10769,0.00037,United States,Senior Data Analyst
+asana,3,10769,0.00028,United States,Senior Data Analyst
+macos,3,10769,0.00028,United States,Senior Data Analyst
+mxnet,3,10769,0.00028,United States,Senior Data Analyst
+no-sql,3,10769,0.00028,United States,Senior Data Analyst
+npm,3,10769,0.00028,United States,Senior Data Analyst
+openstack,3,10769,0.00028,United States,Senior Data Analyst
+powerbi,3,10769,0.00028,United States,Senior Data Analyst
+arch,2,10769,0.00019,United States,Senior Data Analyst
+codecommit,2,10769,0.00019,United States,Senior Data Analyst
+dart,2,10769,0.00019,United States,Senior Data Analyst
+fastapi,2,10769,0.00019,United States,Senior Data Analyst
+flutter,2,10769,0.00019,United States,Senior Data Analyst
+hugging face,2,10769,0.00019,United States,Senior Data Analyst
+julia,2,10769,0.00019,United States,Senior Data Analyst
+rust,2,10769,0.00019,United States,Senior Data Analyst
+sass,2,10769,0.00019,United States,Senior Data Analyst
+vue.js,2,10769,0.00019,United States,Senior Data Analyst
+yarn,2,10769,0.00019,United States,Senior Data Analyst
+apl,1,10769,0.00009,United States,Senior Data Analyst
+digitalocean,1,10769,0.00009,United States,Senior Data Analyst
+graphql,1,10769,0.00009,United States,Senior Data Analyst
+laravel,1,10769,0.00009,United States,Senior Data Analyst
+nltk,1,10769,0.00009,United States,Senior Data Analyst
+nuix,1,10769,0.00009,United States,Senior Data Analyst
+react.js,1,10769,0.00009,United States,Senior Data Analyst
+tidyr,1,10769,0.00009,United States,Senior Data Analyst
+wsl,1,10769,0.00009,United States,Senior Data Analyst
+python,7861,10580,0.74301,United States,Senior Data Engineer
+sql,7857,10580,0.74263,United States,Senior Data Engineer
+aws,5708,10580,0.53951,United States,Senior Data Engineer
+spark,4562,10580,0.43119,United States,Senior Data Engineer
+azure,4108,10580,0.38828,United States,Senior Data Engineer
+snowflake,3722,10580,0.35180,United States,Senior Data Engineer
+java,3341,10580,0.31578,United States,Senior Data Engineer
+kafka,2984,10580,0.28204,United States,Senior Data Engineer
+scala,2910,10580,0.27505,United States,Senior Data Engineer
+redshift,2694,10580,0.25463,United States,Senior Data Engineer
+hadoop,2636,10580,0.24915,United States,Senior Data Engineer
+nosql,2558,10580,0.24178,United States,Senior Data Engineer
+airflow,2103,10580,0.19877,United States,Senior Data Engineer
+databricks,1850,10580,0.17486,United States,Senior Data Engineer
+shell,1608,10580,0.15198,United States,Senior Data Engineer
+tableau,1442,10580,0.13629,United States,Senior Data Engineer
+mysql,1422,10580,0.13440,United States,Senior Data Engineer
+oracle,1342,10580,0.12684,United States,Senior Data Engineer
+sql server,1219,10580,0.11522,United States,Senior Data Engineer
+gcp,1182,10580,0.11172,United States,Senior Data Engineer
+cassandra,1177,10580,0.11125,United States,Senior Data Engineer
+git,1143,10580,0.10803,United States,Senior Data Engineer
+pyspark,1115,10580,0.10539,United States,Senior Data Engineer
+kubernetes,1056,10580,0.09981,United States,Senior Data Engineer
+mongodb,970,10580,0.09168,United States,Senior Data Engineer
+docker,948,10580,0.08960,United States,Senior Data Engineer
+power bi,872,10580,0.08242,United States,Senior Data Engineer
+mongo,837,10580,0.07911,United States,Senior Data Engineer
+flow,799,10580,0.07552,United States,Senior Data Engineer
+r,786,10580,0.07429,United States,Senior Data Engineer
+go,740,10580,0.06994,United States,Senior Data Engineer
+bigquery,707,10580,0.06682,United States,Senior Data Engineer
+linux,667,10580,0.06304,United States,Senior Data Engineer
+jenkins,653,10580,0.06172,United States,Senior Data Engineer
+terraform,633,10580,0.05983,United States,Senior Data Engineer
+ssis,583,10580,0.05510,United States,Senior Data Engineer
+github,569,10580,0.05378,United States,Senior Data Engineer
+postgresql,563,10580,0.05321,United States,Senior Data Engineer
+dynamodb,539,10580,0.05095,United States,Senior Data Engineer
+sas,528,10580,0.04991,United States,Senior Data Engineer
+jira,449,10580,0.04244,United States,Senior Data Engineer
+excel,428,10580,0.04045,United States,Senior Data Engineer
+unix,425,10580,0.04017,United States,Senior Data Engineer
+looker,394,10580,0.03724,United States,Senior Data Engineer
+javascript,388,10580,0.03667,United States,Senior Data Engineer
+c#,383,10580,0.03620,United States,Senior Data Engineer
+pandas,352,10580,0.03327,United States,Senior Data Engineer
+t-sql,348,10580,0.03289,United States,Senior Data Engineer
+elasticsearch,282,10580,0.02665,United States,Senior Data Engineer
+aurora,272,10580,0.02571,United States,Senior Data Engineer
+c++,256,10580,0.02420,United States,Senior Data Engineer
+c,248,10580,0.02344,United States,Senior Data Engineer
+confluence,246,10580,0.02325,United States,Senior Data Engineer
+bash,241,10580,0.02278,United States,Senior Data Engineer
+redis,212,10580,0.02004,United States,Senior Data Engineer
+word,210,10580,0.01985,United States,Senior Data Engineer
+gitlab,192,10580,0.01815,United States,Senior Data Engineer
+sap,189,10580,0.01786,United States,Senior Data Engineer
+powershell,183,10580,0.01730,United States,Senior Data Engineer
+alteryx,181,10580,0.01711,United States,Senior Data Engineer
+windows,177,10580,0.01673,United States,Senior Data Engineer
+db2,176,10580,0.01664,United States,Senior Data Engineer
+tensorflow,171,10580,0.01616,United States,Senior Data Engineer
+qlik,165,10580,0.01560,United States,Senior Data Engineer
+numpy,162,10580,0.01531,United States,Senior Data Engineer
+ssrs,158,10580,0.01493,United States,Senior Data Engineer
+ansible,152,10580,0.01437,United States,Senior Data Engineer
+ruby,144,10580,0.01361,United States,Senior Data Engineer
+spring,129,10580,0.01219,United States,Senior Data Engineer
+bitbucket,128,10580,0.01210,United States,Senior Data Engineer
+perl,128,10580,0.01210,United States,Senior Data Engineer
+react,121,10580,0.01144,United States,Senior Data Engineer
+splunk,118,10580,0.01115,United States,Senior Data Engineer
+jupyter,117,10580,0.01106,United States,Senior Data Engineer
+dax,114,10580,0.01078,United States,Senior Data Engineer
+pytorch,112,10580,0.01059,United States,Senior Data Engineer
+angular,110,10580,0.01040,United States,Senior Data Engineer
+gdpr,105,10580,0.00992,United States,Senior Data Engineer
+no-sql,102,10580,0.00964,United States,Senior Data Engineer
+neo4j,98,10580,0.00926,United States,Senior Data Engineer
+express,95,10580,0.00898,United States,Senior Data Engineer
+flask,89,10580,0.00841,United States,Senior Data Engineer
+graphql,86,10580,0.00813,United States,Senior Data Engineer
+golang,83,10580,0.00784,United States,Senior Data Engineer
+cognos,82,10580,0.00775,United States,Senior Data Engineer
+powerpoint,77,10580,0.00728,United States,Senior Data Engineer
+sharepoint,76,10580,0.00718,United States,Senior Data Engineer
+html,75,10580,0.00709,United States,Senior Data Engineer
+microstrategy,75,10580,0.00709,United States,Senior Data Engineer
+scikit-learn,75,10580,0.00709,United States,Senior Data Engineer
+node.js,74,10580,0.00699,United States,Senior Data Engineer
+typescript,70,10580,0.00662,United States,Senior Data Engineer
+atlassian,68,10580,0.00643,United States,Senior Data Engineer
+css,68,10580,0.00643,United States,Senior Data Engineer
+phoenix,67,10580,0.00633,United States,Senior Data Engineer
+slack,65,10580,0.00614,United States,Senior Data Engineer
+yarn,64,10580,0.00605,United States,Senior Data Engineer
+keras,61,10580,0.00577,United States,Senior Data Engineer
+django,60,10580,0.00567,United States,Senior Data Engineer
+rust,54,10580,0.00510,United States,Senior Data Engineer
+svn,48,10580,0.00454,United States,Senior Data Engineer
+chef,47,10580,0.00444,United States,Senior Data Engineer
+puppet,47,10580,0.00444,United States,Senior Data Engineer
+node,43,10580,0.00406,United States,Senior Data Engineer
+outlook,43,10580,0.00406,United States,Senior Data Engineer
+visio,42,10580,0.00397,United States,Senior Data Engineer
+unity,37,10580,0.00350,United States,Senior Data Engineer
+zoom,35,10580,0.00331,United States,Senior Data Engineer
+kotlin,33,10580,0.00312,United States,Senior Data Engineer
+unify,33,10580,0.00312,United States,Senior Data Engineer
+spss,32,10580,0.00302,United States,Senior Data Engineer
+crystal,29,10580,0.00274,United States,Senior Data Engineer
+matlab,27,10580,0.00255,United States,Senior Data Engineer
+fastapi,26,10580,0.00246,United States,Senior Data Engineer
+mariadb,25,10580,0.00236,United States,Senior Data Engineer
+vmware,23,10580,0.00217,United States,Senior Data Engineer
+assembly,22,10580,0.00208,United States,Senior Data Engineer
+matplotlib,22,10580,0.00208,United States,Senior Data Engineer
+php,21,10580,0.00198,United States,Senior Data Engineer
+vue.js,21,10580,0.00198,United States,Senior Data Engineer
+swift,20,10580,0.00189,United States,Senior Data Engineer
+couchbase,19,10580,0.00180,United States,Senior Data Engineer
+jquery,19,10580,0.00180,United States,Senior Data Engineer
+sqlite,19,10580,0.00180,United States,Senior Data Engineer
+asp.net,18,10580,0.00170,United States,Senior Data Engineer
+vba,18,10580,0.00170,United States,Senior Data Engineer
+mxnet,17,10580,0.00161,United States,Senior Data Engineer
+notion,16,10580,0.00151,United States,Senior Data Engineer
+plotly,16,10580,0.00151,United States,Senior Data Engineer
+react.js,16,10580,0.00151,United States,Senior Data Engineer
+vue,16,10580,0.00151,United States,Senior Data Engineer
+wire,15,10580,0.00142,United States,Senior Data Engineer
+selenium,14,10580,0.00132,United States,Senior Data Engineer
+ms access,13,10580,0.00123,United States,Senior Data Engineer
+dart,12,10580,0.00113,United States,Senior Data Engineer
+firestore,12,10580,0.00113,United States,Senior Data Engineer
+redhat,12,10580,0.00113,United States,Senior Data Engineer
+arch,11,10580,0.00104,United States,Senior Data Engineer
+groovy,11,10580,0.00104,United States,Senior Data Engineer
+pulumi,11,10580,0.00104,United States,Senior Data Engineer
+angular.js,10,10580,0.00095,United States,Senior Data Engineer
+asana,10,10580,0.00095,United States,Senior Data Engineer
+cobol,10,10580,0.00095,United States,Senior Data Engineer
+firebase,10,10580,0.00095,United States,Senior Data Engineer
+vb.net,10,10580,0.00095,United States,Senior Data Engineer
+terminal,9,10580,0.00085,United States,Senior Data Engineer
+visual basic,9,10580,0.00085,United States,Senior Data Engineer
+airtable,8,10580,0.00076,United States,Senior Data Engineer
+couchdb,8,10580,0.00076,United States,Senior Data Engineer
+heroku,8,10580,0.00076,United States,Senior Data Engineer
+centos,7,10580,0.00066,United States,Senior Data Engineer
+clojure,7,10580,0.00066,United States,Senior Data Engineer
+codecommit,7,10580,0.00066,United States,Senior Data Engineer
+planner,7,10580,0.00066,United States,Senior Data Engineer
+ubuntu,7,10580,0.00066,United States,Senior Data Engineer
+unreal,7,10580,0.00066,United States,Senior Data Engineer
+next.js,6,10580,0.00057,United States,Senior Data Engineer
+ruby on rails,6,10580,0.00057,United States,Senior Data Engineer
+seaborn,6,10580,0.00057,United States,Senior Data Engineer
+watson,6,10580,0.00057,United States,Senior Data Engineer
+drupal,5,10580,0.00047,United States,Senior Data Engineer
+microsoft teams,5,10580,0.00047,United States,Senior Data Engineer
+sheets,5,10580,0.00047,United States,Senior Data Engineer
+twilio,5,10580,0.00047,United States,Senior Data Engineer
+flutter,4,10580,0.00038,United States,Senior Data Engineer
+gatsby,4,10580,0.00038,United States,Senior Data Engineer
+ibm cloud,4,10580,0.00038,United States,Senior Data Engineer
+opencv,4,10580,0.00038,United States,Senior Data Engineer
+smartsheet,4,10580,0.00038,United States,Senior Data Engineer
+spreadsheet,4,10580,0.00038,United States,Senior Data Engineer
+dplyr,3,10580,0.00028,United States,Senior Data Engineer
+trello,3,10580,0.00028,United States,Senior Data Engineer
+ggplot2,2,10580,0.00019,United States,Senior Data Engineer
+hugging face,2,10580,0.00019,United States,Senior Data Engineer
+julia,2,10580,0.00019,United States,Senior Data Engineer
+macos,2,10580,0.00019,United States,Senior Data Engineer
+asp.net core,1,10580,0.00009,United States,Senior Data Engineer
+blazor,1,10580,0.00009,United States,Senior Data Engineer
+clickup,1,10580,0.00009,United States,Senior Data Engineer
+colocation,1,10580,0.00009,United States,Senior Data Engineer
+digitalocean,1,10580,0.00009,United States,Senior Data Engineer
+elixir,1,10580,0.00009,United States,Senior Data Engineer
+google chat,1,10580,0.00009,United States,Senior Data Engineer
+laravel,1,10580,0.00009,United States,Senior Data Engineer
+nltk,1,10580,0.00009,United States,Senior Data Engineer
+npm,1,10580,0.00009,United States,Senior Data Engineer
+nuix,1,10580,0.00009,United States,Senior Data Engineer
+openstack,1,10580,0.00009,United States,Senior Data Engineer
+play framework,1,10580,0.00009,United States,Senior Data Engineer
+powerbi,1,10580,0.00009,United States,Senior Data Engineer
+ringcentral,1,10580,0.00009,United States,Senior Data Engineer
+rshiny,1,10580,0.00009,United States,Senior Data Engineer
+sass,1,10580,0.00009,United States,Senior Data Engineer
+solidity,1,10580,0.00009,United States,Senior Data Engineer
+suse,1,10580,0.00009,United States,Senior Data Engineer
+tidyverse,1,10580,0.00009,United States,Senior Data Engineer
+webex,1,10580,0.00009,United States,Senior Data Engineer
+wsl,1,10580,0.00009,United States,Senior Data Engineer
+python,11263,13293,0.84729,United States,Senior Data Scientist
+sql,8481,13293,0.63800,United States,Senior Data Scientist
+r,6594,13293,0.49605,United States,Senior Data Scientist
+sas,3656,13293,0.27503,United States,Senior Data Scientist
+tableau,3186,13293,0.23968,United States,Senior Data Scientist
+aws,3117,13293,0.23448,United States,Senior Data Scientist
+spark,3089,13293,0.23238,United States,Senior Data Scientist
+tensorflow,2256,13293,0.16971,United States,Senior Data Scientist
+azure,1961,13293,0.14752,United States,Senior Data Scientist
+pytorch,1808,13293,0.13601,United States,Senior Data Scientist
+hadoop,1629,13293,0.12255,United States,Senior Data Scientist
+excel,1597,13293,0.12014,United States,Senior Data Scientist
+java,1492,13293,0.11224,United States,Senior Data Scientist
+scala,1489,13293,0.11201,United States,Senior Data Scientist
+pandas,1305,13293,0.09817,United States,Senior Data Scientist
+scikit-learn,1257,13293,0.09456,United States,Senior Data Scientist
+git,1223,13293,0.09200,United States,Senior Data Scientist
+power bi,1188,13293,0.08937,United States,Senior Data Scientist
+go,1119,13293,0.08418,United States,Senior Data Scientist
+snowflake,1026,13293,0.07718,United States,Senior Data Scientist
+databricks,1005,13293,0.07560,United States,Senior Data Scientist
+gcp,932,13293,0.07011,United States,Senior Data Scientist
+numpy,903,13293,0.06793,United States,Senior Data Scientist
+pyspark,815,13293,0.06131,United States,Senior Data Scientist
+docker,736,13293,0.05537,United States,Senior Data Scientist
+keras,720,13293,0.05416,United States,Senior Data Scientist
+nosql,672,13293,0.05055,United States,Senior Data Scientist
+matlab,645,13293,0.04852,United States,Senior Data Scientist
+looker,624,13293,0.04694,United States,Senior Data Scientist
+c++,609,13293,0.04581,United States,Senior Data Scientist
+oracle,575,13293,0.04326,United States,Senior Data Scientist
+matplotlib,529,13293,0.03980,United States,Senior Data Scientist
+kubernetes,504,13293,0.03791,United States,Senior Data Scientist
+linux,493,13293,0.03709,United States,Senior Data Scientist
+c,477,13293,0.03588,United States,Senior Data Scientist
+flow,476,13293,0.03581,United States,Senior Data Scientist
+airflow,470,13293,0.03536,United States,Senior Data Scientist
+powerpoint,469,13293,0.03528,United States,Senior Data Scientist
+jupyter,466,13293,0.03506,United States,Senior Data Scientist
+github,440,13293,0.03310,United States,Senior Data Scientist
+word,439,13293,0.03302,United States,Senior Data Scientist
+bigquery,404,13293,0.03039,United States,Senior Data Scientist
+mongodb,398,13293,0.02994,United States,Senior Data Scientist
+redshift,355,13293,0.02671,United States,Senior Data Scientist
+javascript,353,13293,0.02656,United States,Senior Data Scientist
+sql server,346,13293,0.02603,United States,Senior Data Scientist
+jira,315,13293,0.02370,United States,Senior Data Scientist
+mysql,300,13293,0.02257,United States,Senior Data Scientist
+qlik,297,13293,0.02234,United States,Senior Data Scientist
+kafka,292,13293,0.02197,United States,Senior Data Scientist
+spss,286,13293,0.02152,United States,Senior Data Scientist
+windows,258,13293,0.01941,United States,Senior Data Scientist
+plotly,248,13293,0.01866,United States,Senior Data Scientist
+c#,237,13293,0.01783,United States,Senior Data Scientist
+jenkins,217,13293,0.01632,United States,Senior Data Scientist
+postgresql,209,13293,0.01572,United States,Senior Data Scientist
+express,201,13293,0.01512,United States,Senior Data Scientist
+seaborn,195,13293,0.01467,United States,Senior Data Scientist
+elasticsearch,188,13293,0.01414,United States,Senior Data Scientist
+alteryx,182,13293,0.01369,United States,Senior Data Scientist
+shell,178,13293,0.01339,United States,Senior Data Scientist
+unix,163,13293,0.01226,United States,Senior Data Scientist
+sap,160,13293,0.01204,United States,Senior Data Scientist
+outlook,159,13293,0.01196,United States,Senior Data Scientist
+nltk,141,13293,0.01061,United States,Senior Data Scientist
+opencv,139,13293,0.01046,United States,Senior Data Scientist
+gitlab,136,13293,0.01023,United States,Senior Data Scientist
+splunk,136,13293,0.01023,United States,Senior Data Scientist
+flask,135,13293,0.01016,United States,Senior Data Scientist
+mxnet,133,13293,0.01001,United States,Senior Data Scientist
+confluence,127,13293,0.00955,United States,Senior Data Scientist
+julia,118,13293,0.00888,United States,Senior Data Scientist
+ruby,114,13293,0.00858,United States,Senior Data Scientist
+theano,111,13293,0.00835,United States,Senior Data Scientist
+vba,108,13293,0.00812,United States,Senior Data Scientist
+ggplot2,106,13293,0.00797,United States,Senior Data Scientist
+html,106,13293,0.00797,United States,Senior Data Scientist
+spring,100,13293,0.00752,United States,Senior Data Scientist
+neo4j,98,13293,0.00737,United States,Senior Data Scientist
+bash,91,13293,0.00685,United States,Senior Data Scientist
+gdpr,84,13293,0.00632,United States,Senior Data Scientist
+cassandra,83,13293,0.00624,United States,Senior Data Scientist
+perl,81,13293,0.00609,United States,Senior Data Scientist
+hugging face,80,13293,0.00602,United States,Senior Data Scientist
+react,80,13293,0.00602,United States,Senior Data Scientist
+ssis,75,13293,0.00564,United States,Senior Data Scientist
+dax,73,13293,0.00549,United States,Senior Data Scientist
+visual basic,72,13293,0.00542,United States,Senior Data Scientist
+django,69,13293,0.00519,United States,Senior Data Scientist
+no-sql,69,13293,0.00519,United States,Senior Data Scientist
+phoenix,65,13293,0.00489,United States,Senior Data Scientist
+css,64,13293,0.00481,United States,Senior Data Scientist
+sharepoint,64,13293,0.00481,United States,Senior Data Scientist
+rshiny,62,13293,0.00466,United States,Senior Data Scientist
+redis,60,13293,0.00451,United States,Senior Data Scientist
+terraform,60,13293,0.00451,United States,Senior Data Scientist
+golang,59,13293,0.00444,United States,Senior Data Scientist
+spreadsheet,56,13293,0.00421,United States,Senior Data Scientist
+cognos,51,13293,0.00384,United States,Senior Data Scientist
+dynamodb,51,13293,0.00384,United States,Senior Data Scientist
+datarobot,50,13293,0.00376,United States,Senior Data Scientist
+tidyverse,49,13293,0.00369,United States,Senior Data Scientist
+bitbucket,45,13293,0.00339,United States,Senior Data Scientist
+microstrategy,45,13293,0.00339,United States,Senior Data Scientist
+angular,44,13293,0.00331,United States,Senior Data Scientist
+atlassian,44,13293,0.00331,United States,Senior Data Scientist
+jquery,41,13293,0.00308,United States,Senior Data Scientist
+t-sql,40,13293,0.00301,United States,Senior Data Scientist
+ibm cloud,39,13293,0.00293,United States,Senior Data Scientist
+ssrs,39,13293,0.00293,United States,Senior Data Scientist
+terminal,39,13293,0.00293,United States,Senior Data Scientist
+sheets,36,13293,0.00271,United States,Senior Data Scientist
+zoom,36,13293,0.00271,United States,Senior Data Scientist
+aurora,35,13293,0.00263,United States,Senior Data Scientist
+yarn,35,13293,0.00263,United States,Senior Data Scientist
+fastapi,34,13293,0.00256,United States,Senior Data Scientist
+slack,34,13293,0.00256,United States,Senior Data Scientist
+swift,34,13293,0.00256,United States,Senior Data Scientist
+crystal,33,13293,0.00248,United States,Senior Data Scientist
+php,32,13293,0.00241,United States,Senior Data Scientist
+twilio,32,13293,0.00241,United States,Senior Data Scientist
+visio,32,13293,0.00241,United States,Senior Data Scientist
+rust,31,13293,0.00233,United States,Senior Data Scientist
+dplyr,30,13293,0.00226,United States,Senior Data Scientist
+db2,28,13293,0.00211,United States,Senior Data Scientist
+unify,28,13293,0.00211,United States,Senior Data Scientist
+node.js,26,13293,0.00196,United States,Senior Data Scientist
+symphony,26,13293,0.00196,United States,Senior Data Scientist
+sqlite,25,13293,0.00188,United States,Senior Data Scientist
+assembly,23,13293,0.00173,United States,Senior Data Scientist
+notion,22,13293,0.00166,United States,Senior Data Scientist
+unity,22,13293,0.00166,United States,Senior Data Scientist
+vmware,21,13293,0.00158,United States,Senior Data Scientist
+watson,21,13293,0.00158,United States,Senior Data Scientist
+node,20,13293,0.00150,United States,Senior Data Scientist
+vue,19,13293,0.00143,United States,Senior Data Scientist
+fortran,17,13293,0.00128,United States,Senior Data Scientist
+mongo,17,13293,0.00128,United States,Senior Data Scientist
+arch,16,13293,0.00120,United States,Senior Data Scientist
+centos,16,13293,0.00120,United States,Senior Data Scientist
+svn,16,13293,0.00120,United States,Senior Data Scientist
+graphql,15,13293,0.00113,United States,Senior Data Scientist
+kotlin,15,13293,0.00113,United States,Senior Data Scientist
+selenium,15,13293,0.00113,United States,Senior Data Scientist
+ms access,14,13293,0.00105,United States,Senior Data Scientist
+planner,14,13293,0.00105,United States,Senior Data Scientist
+powershell,14,13293,0.00105,United States,Senior Data Scientist
+ansible,13,13293,0.00098,United States,Senior Data Scientist
+openstack,13,13293,0.00098,United States,Senior Data Scientist
+ubuntu,13,13293,0.00098,United States,Senior Data Scientist
+codecommit,12,13293,0.00090,United States,Senior Data Scientist
+typescript,11,13293,0.00083,United States,Senior Data Scientist
+unreal,11,13293,0.00083,United States,Senior Data Scientist
+airtable,10,13293,0.00075,United States,Senior Data Scientist
+macos,10,13293,0.00075,United States,Senior Data Scientist
+ringcentral,10,13293,0.00075,United States,Senior Data Scientist
+cordova,9,13293,0.00068,United States,Senior Data Scientist
+clickup,8,13293,0.00060,United States,Senior Data Scientist
+asana,7,13293,0.00053,United States,Senior Data Scientist
+npm,7,13293,0.00053,United States,Senior Data Scientist
+chef,6,13293,0.00045,United States,Senior Data Scientist
+digitalocean,6,13293,0.00045,United States,Senior Data Scientist
+apl,5,13293,0.00038,United States,Senior Data Scientist
+tidyr,5,13293,0.00038,United States,Senior Data Scientist
+asp.net,4,13293,0.00030,United States,Senior Data Scientist
+couchdb,4,13293,0.00030,United States,Senior Data Scientist
+dart,4,13293,0.00030,United States,Senior Data Scientist
+electron,4,13293,0.00030,United States,Senior Data Scientist
+flutter,4,13293,0.00030,United States,Senior Data Scientist
+microsoft teams,4,13293,0.00030,United States,Senior Data Scientist
+redhat,4,13293,0.00030,United States,Senior Data Scientist
+smartsheet,4,13293,0.00030,United States,Senior Data Scientist
+haskell,3,13293,0.00023,United States,Senior Data Scientist
+monday.com,3,13293,0.00023,United States,Senior Data Scientist
+wire,3,13293,0.00023,United States,Senior Data Scientist
+clojure,2,13293,0.00015,United States,Senior Data Scientist
+firebase,2,13293,0.00015,United States,Senior Data Scientist
+mlr,2,13293,0.00015,United States,Senior Data Scientist
+nuix,2,13293,0.00015,United States,Senior Data Scientist
+puppet,2,13293,0.00015,United States,Senior Data Scientist
+react.js,2,13293,0.00015,United States,Senior Data Scientist
+sqlserver,2,13293,0.00015,United States,Senior Data Scientist
+asp.net core,1,13293,0.00008,United States,Senior Data Scientist
+drupal,1,13293,0.00008,United States,Senior Data Scientist
+groovy,1,13293,0.00008,United States,Senior Data Scientist
+mariadb,1,13293,0.00008,United States,Senior Data Scientist
+ovh,1,13293,0.00008,United States,Senior Data Scientist
+powerbi,1,13293,0.00008,United States,Senior Data Scientist
+ruby on rails,1,13293,0.00008,United States,Senior Data Scientist
+trello,1,13293,0.00008,United States,Senior Data Scientist
+vb.net,1,13293,0.00008,United States,Senior Data Scientist
+webex,1,13293,0.00008,United States,Senior Data Scientist
+sql,843,1780,0.47360,United States,Software Engineer
+python,821,1780,0.46124,United States,Software Engineer
+java,438,1780,0.24607,United States,Software Engineer
+tableau,380,1780,0.21348,United States,Software Engineer
+aws,368,1780,0.20674,United States,Software Engineer
+excel,332,1780,0.18652,United States,Software Engineer
+spark,275,1780,0.15449,United States,Software Engineer
+sas,274,1780,0.15393,United States,Software Engineer
+azure,256,1780,0.14382,United States,Software Engineer
+oracle,229,1780,0.12865,United States,Software Engineer
+javascript,222,1780,0.12472,United States,Software Engineer
+c++,213,1780,0.11966,United States,Software Engineer
+docker,176,1780,0.09888,United States,Software Engineer
+snowflake,171,1780,0.09607,United States,Software Engineer
+hadoop,167,1780,0.09382,United States,Software Engineer
+go,165,1780,0.09270,United States,Software Engineer
+kubernetes,153,1780,0.08596,United States,Software Engineer
+r,153,1780,0.08596,United States,Software Engineer
+kafka,152,1780,0.08539,United States,Software Engineer
+power bi,148,1780,0.08315,United States,Software Engineer
+sql server,130,1780,0.07303,United States,Software Engineer
+word,129,1780,0.07247,United States,Software Engineer
+scala,121,1780,0.06798,United States,Software Engineer
+flow,118,1780,0.06629,United States,Software Engineer
+git,116,1780,0.06517,United States,Software Engineer
+gcp,112,1780,0.06292,United States,Software Engineer
+jenkins,112,1780,0.06292,United States,Software Engineer
+spring,112,1780,0.06292,United States,Software Engineer
+nosql,109,1780,0.06124,United States,Software Engineer
+linux,105,1780,0.05899,United States,Software Engineer
+powerpoint,104,1780,0.05843,United States,Software Engineer
+airflow,103,1780,0.05787,United States,Software Engineer
+databricks,96,1780,0.05393,United States,Software Engineer
+mongodb,92,1780,0.05169,United States,Software Engineer
+jira,89,1780,0.05000,United States,Software Engineer
+c#,88,1780,0.04944,United States,Software Engineer
+sap,84,1780,0.04719,United States,Software Engineer
+react,78,1780,0.04382,United States,Software Engineer
+mysql,76,1780,0.04270,United States,Software Engineer
+tensorflow,75,1780,0.04213,United States,Software Engineer
+windows,73,1780,0.04101,United States,Software Engineer
+redshift,69,1780,0.03876,United States,Software Engineer
+sharepoint,69,1780,0.03876,United States,Software Engineer
+github,59,1780,0.03315,United States,Software Engineer
+matlab,56,1780,0.03146,United States,Software Engineer
+unix,56,1780,0.03146,United States,Software Engineer
+pandas,53,1780,0.02978,United States,Software Engineer
+shell,53,1780,0.02978,United States,Software Engineer
+html,52,1780,0.02921,United States,Software Engineer
+angular,51,1780,0.02865,United States,Software Engineer
+outlook,51,1780,0.02865,United States,Software Engineer
+pytorch,51,1780,0.02865,United States,Software Engineer
+postgresql,49,1780,0.02753,United States,Software Engineer
+bigquery,48,1780,0.02697,United States,Software Engineer
+c,48,1780,0.02697,United States,Software Engineer
+ssis,47,1780,0.02640,United States,Software Engineer
+ruby,44,1780,0.02472,United States,Software Engineer
+confluence,39,1780,0.02191,United States,Software Engineer
+looker,39,1780,0.02191,United States,Software Engineer
+terraform,39,1780,0.02191,United States,Software Engineer
+typescript,39,1780,0.02191,United States,Software Engineer
+css,38,1780,0.02135,United States,Software Engineer
+django,38,1780,0.02135,United States,Software Engineer
+cassandra,35,1780,0.01966,United States,Software Engineer
+elasticsearch,32,1780,0.01798,United States,Software Engineer
+numpy,32,1780,0.01798,United States,Software Engineer
+ansible,29,1780,0.01629,United States,Software Engineer
+perl,29,1780,0.01629,United States,Software Engineer
+powershell,29,1780,0.01629,United States,Software Engineer
+alteryx,28,1780,0.01573,United States,Software Engineer
+bash,28,1780,0.01573,United States,Software Engineer
+cognos,27,1780,0.01517,United States,Software Engineer
+splunk,27,1780,0.01517,United States,Software Engineer
+ssrs,27,1780,0.01517,United States,Software Engineer
+gitlab,26,1780,0.01461,United States,Software Engineer
+pyspark,26,1780,0.01461,United States,Software Engineer
+scikit-learn,25,1780,0.01404,United States,Software Engineer
+jquery,24,1780,0.01348,United States,Software Engineer
+visio,24,1780,0.01348,United States,Software Engineer
+golang,23,1780,0.01292,United States,Software Engineer
+node.js,23,1780,0.01292,United States,Software Engineer
+jupyter,22,1780,0.01236,United States,Software Engineer
+sheets,22,1780,0.01236,United States,Software Engineer
+unify,22,1780,0.01236,United States,Software Engineer
+dynamodb,21,1780,0.01180,United States,Software Engineer
+flask,21,1780,0.01180,United States,Software Engineer
+redis,21,1780,0.01180,United States,Software Engineer
+neo4j,20,1780,0.01124,United States,Software Engineer
+zoom,20,1780,0.01124,United States,Software Engineer
+asp.net,18,1780,0.01011,United States,Software Engineer
+crystal,18,1780,0.01011,United States,Software Engineer
+dax,18,1780,0.01011,United States,Software Engineer
+microstrategy,18,1780,0.01011,United States,Software Engineer
+t-sql,18,1780,0.01011,United States,Software Engineer
+vmware,18,1780,0.01011,United States,Software Engineer
+db2,17,1780,0.00955,United States,Software Engineer
+mongo,16,1780,0.00899,United States,Software Engineer
+spreadsheet,16,1780,0.00899,United States,Software Engineer
+spss,16,1780,0.00899,United States,Software Engineer
+bitbucket,15,1780,0.00843,United States,Software Engineer
+php,15,1780,0.00843,United States,Software Engineer
+qlik,15,1780,0.00843,United States,Software Engineer
+keras,14,1780,0.00787,United States,Software Engineer
+express,13,1780,0.00730,United States,Software Engineer
+rust,13,1780,0.00730,United States,Software Engineer
+slack,13,1780,0.00730,United States,Software Engineer
+atlassian,12,1780,0.00674,United States,Software Engineer
+aurora,12,1780,0.00674,United States,Software Engineer
+macos,12,1780,0.00674,United States,Software Engineer
+ms access,12,1780,0.00674,United States,Software Engineer
+vba,12,1780,0.00674,United States,Software Engineer
+laravel,11,1780,0.00618,United States,Software Engineer
+opencv,11,1780,0.00618,United States,Software Engineer
+openstack,9,1780,0.00506,United States,Software Engineer
+visual basic,9,1780,0.00506,United States,Software Engineer
+assembly,8,1780,0.00449,United States,Software Engineer
+chef,8,1780,0.00449,United States,Software Engineer
+cobol,8,1780,0.00449,United States,Software Engineer
+fastapi,8,1780,0.00449,United States,Software Engineer
+groovy,8,1780,0.00449,United States,Software Engineer
+julia,8,1780,0.00449,United States,Software Engineer
+matplotlib,8,1780,0.00449,United States,Software Engineer
+node,8,1780,0.00449,United States,Software Engineer
+phoenix,8,1780,0.00449,United States,Software Engineer
+selenium,8,1780,0.00449,United States,Software Engineer
+svn,8,1780,0.00449,United States,Software Engineer
+datarobot,7,1780,0.00393,United States,Software Engineer
+graphql,7,1780,0.00393,United States,Software Engineer
+no-sql,7,1780,0.00393,United States,Software Engineer
+terminal,7,1780,0.00393,United States,Software Engineer
+microsoft teams,6,1780,0.00337,United States,Software Engineer
+watson,6,1780,0.00337,United States,Software Engineer
+yarn,6,1780,0.00337,United States,Software Engineer
+fortran,5,1780,0.00281,United States,Software Engineer
+nltk,5,1780,0.00281,United States,Software Engineer
+redhat,5,1780,0.00281,United States,Software Engineer
+smartsheet,5,1780,0.00281,United States,Software Engineer
+ubuntu,5,1780,0.00281,United States,Software Engineer
+centos,4,1780,0.00225,United States,Software Engineer
+couchbase,4,1780,0.00225,United States,Software Engineer
+mxnet,4,1780,0.00225,United States,Software Engineer
+notion,4,1780,0.00225,United States,Software Engineer
+react.js,4,1780,0.00225,United States,Software Engineer
+ruby on rails,4,1780,0.00225,United States,Software Engineer
+swift,4,1780,0.00225,United States,Software Engineer
+vb.net,4,1780,0.00225,United States,Software Engineer
+vue,4,1780,0.00225,United States,Software Engineer
+vue.js,4,1780,0.00225,United States,Software Engineer
+wire,4,1780,0.00225,United States,Software Engineer
+clojure,3,1780,0.00169,United States,Software Engineer
+cordova,3,1780,0.00169,United States,Software Engineer
+mariadb,3,1780,0.00169,United States,Software Engineer
+objective-c,3,1780,0.00169,United States,Software Engineer
+unity,3,1780,0.00169,United States,Software Engineer
+apl,2,1780,0.00112,United States,Software Engineer
+asana,2,1780,0.00112,United States,Software Engineer
+asp.net core,2,1780,0.00112,United States,Software Engineer
+dart,2,1780,0.00112,United States,Software Engineer
+electron,2,1780,0.00112,United States,Software Engineer
+ibm cloud,2,1780,0.00112,United States,Software Engineer
+kotlin,2,1780,0.00112,United States,Software Engineer
+qt,2,1780,0.00112,United States,Software Engineer
+seaborn,2,1780,0.00112,United States,Software Engineer
+workfront,2,1780,0.00112,United States,Software Engineer
+dplyr,1,1780,0.00056,United States,Software Engineer
+drupal,1,1780,0.00056,United States,Software Engineer
+erlang,1,1780,0.00056,United States,Software Engineer
+flutter,1,1780,0.00056,United States,Software Engineer
+gdpr,1,1780,0.00056,United States,Software Engineer
+heroku,1,1780,0.00056,United States,Software Engineer
+hugging face,1,1780,0.00056,United States,Software Engineer
+lisp,1,1780,0.00056,United States,Software Engineer
+next.js,1,1780,0.00056,United States,Software Engineer
+planner,1,1780,0.00056,United States,Software Engineer
+plotly,1,1780,0.00056,United States,Software Engineer
+puppet,1,1780,0.00056,United States,Software Engineer
+ringcentral,1,1780,0.00056,United States,Software Engineer
+rshiny,1,1780,0.00056,United States,Software Engineer
+sass,1,1780,0.00056,United States,Software Engineer
+sqlite,1,1780,0.00056,United States,Software Engineer
+theano,1,1780,0.00056,United States,Software Engineer
+trello,1,1780,0.00056,United States,Software Engineer
+twilio,1,1780,0.00056,United States,Software Engineer
+unreal,1,1780,0.00056,United States,Software Engineer
+webex,1,1780,0.00056,United States,Software Engineer

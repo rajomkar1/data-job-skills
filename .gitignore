@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.env
+.streamlit/secrets.toml
+# the raw csv is 230 MB (over GitHub's 100 MB limit); scripts/build_dataset.py downloads it
+data/raw/
